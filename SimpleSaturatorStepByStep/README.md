@@ -2,7 +2,7 @@
 
 This is the live-coding teaching version of `SimpleSaturator`.
 
-It has the same 3 controls (`Drive`, `Dry/Wet`, `Output`) and the same minimal `tanh` saturator, but the DSP is intentionally split into clearly named steps:
+It has the same 3 controls (`Drive`, `Dry/Wet`, `Output`) creating minimal `tanh` saturator, but the DSP is intentionally split into clearly named steps:
 
 - `updateTargetsFromParameters()`
 - `copyDrySignal()`
@@ -12,11 +12,37 @@ It has the same 3 controls (`Drive`, `Dry/Wet`, `Output`) and the same minimal `
 
 Use this version when presenting the logic one function at a time.
 
-## Build
+## Prerequisites
+
+### Install CMake (macOS)
 
 ```bash
-cmake -B build -S . -DCMAKE_PREFIX_PATH=/path/to/JUCE
-cmake --build build
+brew install cmake
+```
+
+Or install [CMake](https://cmake.org/download/) manually. You need **CMake 3.22+**.
+
+Verify:
+
+```bash
+cmake --version
+```
+
+### Clone JUCE
+
+```bash
+git clone https://github.com/juce-framework/JUCE.git ~/JUCE
+```
+
+The build scripts expect a JUCE source tree at `~/JUCE` by default (must contain `modules/` and root `CMakeLists.txt`).
+
+## Build
+
+From `SimpleSaturatorStepByStep`:
+
+```bash
+cmake -B build -S . -DJUCE_SOURCE_DIR=~/JUCE -DCMAKE_PREFIX_PATH=~/JUCE
+cmake --build build --config Release --target SimpleSaturatorStepByStep_VST3
 ```
 
 ### One-command build script
@@ -25,12 +51,13 @@ cmake --build build
 ./build.sh
 ./build.sh --build-host
 ./build.sh /path/to/JUCE
+./build.sh /path/to/JUCE --build-host
 ```
 
-- Default JUCE path is `/Users/dessy/JUCE`.
+- Default JUCE path is `~/JUCE`.
 - Script builds **VST3** target only (fast + lesson-friendly).
-- Add `--build-host` to also build and auto-launch JUCE `AudioPluginHost` from JUCE root.
-- Plugin files remain in local `build/` artefacts (no auto-copy step).
+- After a successful build, the script copies the `.vst3` to `~/Library/Audio/Plug-Ins/VST3/`.
+- Add `--build-host` to also build and auto-launch JUCE `AudioPluginHost` from the JUCE root.
 
 ## Run in JUCE AudioPluginHost
 
@@ -39,4 +66,3 @@ cmake --build build
 3. Scan for new plugins and include:
    - `SimpleSaturatorStepByStep/build/SimpleSaturatorStepByStep_artefacts/VST3`
 4. Add `SimpleSaturatorStepByStep` to your graph and open its editor.
-

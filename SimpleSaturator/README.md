@@ -25,16 +25,40 @@ This project follows the core steps from your lecture presentation, but keeps im
 - `Source/PluginProcessor.cpp` - all DSP and plugin logic
 - `Source/PluginEditor.h` + `Source/PluginEditor.cpp` - simple editor wrapper around JUCE Generic GUI
 
+## Prerequisites
+
+### Install CMake (macOS)
+
+```bash
+brew install cmake
+```
+
+Or install [CMake](https://cmake.org/download/) manually. You need **CMake 3.22+**.
+
+Verify:
+
+```bash
+cmake --version
+```
+
+### Clone JUCE
+
+```bash
+git clone https://github.com/juce-framework/JUCE.git ~/JUCE
+```
+
+The build scripts expect a JUCE source tree at `~/JUCE` by default (must contain `modules/` and root `CMakeLists.txt`).
+
 ## Build (CMake)
 
 From `SimpleSaturator`:
 
 ```bash
-cmake -B build -S . -DCMAKE_PREFIX_PATH=/path/to/JUCE
-cmake --build build
+cmake -B build -S . -DJUCE_SOURCE_DIR=~/JUCE -DCMAKE_PREFIX_PATH=~/JUCE
+cmake --build build --config Release --target SimpleSaturator_VST3
 ```
 
-Then open your plugin host (or the Standalone target) and test the 3 controls.
+Then open your plugin host (or the Standalone target) and test the controls.
 
 ### One-command build script
 
@@ -42,12 +66,13 @@ Then open your plugin host (or the Standalone target) and test the 3 controls.
 ./build.sh
 ./build.sh --build-host
 ./build.sh /path/to/JUCE
+./build.sh /path/to/JUCE --build-host
 ```
 
-- Default JUCE path is `/Users/dessy/JUCE`.
+- Default JUCE path is `~/JUCE`.
 - Script builds **VST3** target only (fast + lesson-friendly).
-- Add `--build-host` to also build and auto-launch JUCE `AudioPluginHost` from JUCE root.
-- Plugin files remain in local `build/` artefacts (no auto-copy step).
+- After a successful build, the script copies the `.vst3` to `~/Library/Audio/Plug-Ins/VST3/`.
+- Add `--build-host` to also build and auto-launch JUCE `AudioPluginHost` from the JUCE root.
 
 ## Open In JUCE AudioPluginHost
 
