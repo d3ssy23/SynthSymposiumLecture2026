@@ -60,7 +60,7 @@ EQUALS = =
 CMAKE_SOURCE_DIR = /Users/dessy/JUCE
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost
+CMAKE_BINARY_DIR = /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -132,14 +132,14 @@ install/strip/fast: preinstall/fast
 
 # The main all target
 all: cmake_check_build_system
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/extras/BinaryBuilder//CMakeFiles/progress.marks
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/BinaryBuilder/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles 0
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/extras/BinaryBuilder//CMakeFiles/progress.marks
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/BinaryBuilder/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
 clean:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/BinaryBuilder/clean
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/BinaryBuilder/clean
 .PHONY : clean
 
 # The main clean target
@@ -148,23 +148,23 @@ clean/fast: clean
 
 # Prepare targets for installation.
 preinstall: all
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/BinaryBuilder/preinstall
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/BinaryBuilder/preinstall
 .PHONY : preinstall
 
 # Prepare targets for installation.
 preinstall/fast:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/BinaryBuilder/preinstall
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/BinaryBuilder/preinstall
 .PHONY : preinstall/fast
 
 # clear depends
 depend:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -P /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles/VerifyGlobs.cmake
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -P /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles/VerifyGlobs.cmake
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
 .PHONY : depend
 
 # Convenience name for target.
 extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/rule:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/rule
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/rule
 .PHONY : extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/rule
 
 # Convenience name for target.
@@ -173,7 +173,7 @@ BinaryBuilder: extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/rule
 
 # fast build rule for target.
 BinaryBuilder/fast:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/build.make extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/build
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/build.make extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/build
 .PHONY : BinaryBuilder/fast
 
 Source/Main.o: Source/Main.cpp.o
@@ -181,7 +181,7 @@ Source/Main.o: Source/Main.cpp.o
 
 # target to build an object file
 Source/Main.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/build.make extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/Source/Main.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/build.make extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/Source/Main.cpp.o
 .PHONY : Source/Main.cpp.o
 
 Source/Main.i: Source/Main.cpp.i
@@ -189,7 +189,7 @@ Source/Main.i: Source/Main.cpp.i
 
 # target to preprocess a source file
 Source/Main.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/build.make extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/Source/Main.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/build.make extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/Source/Main.cpp.i
 .PHONY : Source/Main.cpp.i
 
 Source/Main.s: Source/Main.cpp.s
@@ -197,7 +197,7 @@ Source/Main.s: Source/Main.cpp.s
 
 # target to generate assembly for a file
 Source/Main.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/build.make extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/Source/Main.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/build.make extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/Source/Main.cpp.s
 .PHONY : Source/Main.cpp.s
 
 __/__/modules/juce_core/juce_core.o: __/__/modules/juce_core/juce_core.mm.o
@@ -205,7 +205,7 @@ __/__/modules/juce_core/juce_core.o: __/__/modules/juce_core/juce_core.mm.o
 
 # target to build an object file
 __/__/modules/juce_core/juce_core.mm.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/build.make extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core.mm.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/build.make extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core.mm.o
 .PHONY : __/__/modules/juce_core/juce_core.mm.o
 
 __/__/modules/juce_core/juce_core.i: __/__/modules/juce_core/juce_core.mm.i
@@ -213,7 +213,7 @@ __/__/modules/juce_core/juce_core.i: __/__/modules/juce_core/juce_core.mm.i
 
 # target to preprocess a source file
 __/__/modules/juce_core/juce_core.mm.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/build.make extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core.mm.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/build.make extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core.mm.i
 .PHONY : __/__/modules/juce_core/juce_core.mm.i
 
 __/__/modules/juce_core/juce_core.s: __/__/modules/juce_core/juce_core.mm.s
@@ -221,7 +221,7 @@ __/__/modules/juce_core/juce_core.s: __/__/modules/juce_core/juce_core.mm.s
 
 # target to generate assembly for a file
 __/__/modules/juce_core/juce_core.mm.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/build.make extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core.mm.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/build.make extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core.mm.s
 .PHONY : __/__/modules/juce_core/juce_core.mm.s
 
 __/__/modules/juce_core/juce_core_CompilationTime.o: __/__/modules/juce_core/juce_core_CompilationTime.cpp.o
@@ -229,7 +229,7 @@ __/__/modules/juce_core/juce_core_CompilationTime.o: __/__/modules/juce_core/juc
 
 # target to build an object file
 __/__/modules/juce_core/juce_core_CompilationTime.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/build.make extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core_CompilationTime.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/build.make extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core_CompilationTime.cpp.o
 .PHONY : __/__/modules/juce_core/juce_core_CompilationTime.cpp.o
 
 __/__/modules/juce_core/juce_core_CompilationTime.i: __/__/modules/juce_core/juce_core_CompilationTime.cpp.i
@@ -237,7 +237,7 @@ __/__/modules/juce_core/juce_core_CompilationTime.i: __/__/modules/juce_core/juc
 
 # target to preprocess a source file
 __/__/modules/juce_core/juce_core_CompilationTime.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/build.make extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core_CompilationTime.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/build.make extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core_CompilationTime.cpp.i
 .PHONY : __/__/modules/juce_core/juce_core_CompilationTime.cpp.i
 
 __/__/modules/juce_core/juce_core_CompilationTime.s: __/__/modules/juce_core/juce_core_CompilationTime.cpp.s
@@ -245,7 +245,7 @@ __/__/modules/juce_core/juce_core_CompilationTime.s: __/__/modules/juce_core/juc
 
 # target to generate assembly for a file
 __/__/modules/juce_core/juce_core_CompilationTime.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/build.make extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core_CompilationTime.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/build.make extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core_CompilationTime.cpp.s
 .PHONY : __/__/modules/juce_core/juce_core_CompilationTime.cpp.s
 
 # Help Target
@@ -281,7 +281,7 @@ help:
 # No rule that depends on this can have commands that come from listfiles
 # because they might be regenerated.
 cmake_check_build_system:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -P /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles/VerifyGlobs.cmake
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -P /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles/VerifyGlobs.cmake
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
 .PHONY : cmake_check_build_system
 

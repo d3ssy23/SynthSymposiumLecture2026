@@ -60,7 +60,7 @@ EQUALS = =
 CMAKE_SOURCE_DIR = /Users/dessy/JUCE
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost
+CMAKE_BINARY_DIR = /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -132,14 +132,14 @@ install/strip/fast: preinstall/fast
 
 # The main all target
 all: cmake_check_build_system
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/extras/Build//CMakeFiles/progress.marks
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/Build/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles 0
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/extras/Build//CMakeFiles/progress.marks
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/Build/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
 clean:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/Build/clean
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/Build/clean
 .PHONY : clean
 
 # The main clean target
@@ -148,18 +148,18 @@ clean/fast: clean
 
 # Prepare targets for installation.
 preinstall: all
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/Build/preinstall
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/Build/preinstall
 .PHONY : preinstall
 
 # Prepare targets for installation.
 preinstall/fast:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/Build/preinstall
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/Build/preinstall
 .PHONY : preinstall/fast
 
 # clear depends
 depend:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -P /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles/VerifyGlobs.cmake
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -P /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles/VerifyGlobs.cmake
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
 .PHONY : depend
 
 # Help Target
@@ -185,7 +185,7 @@ help:
 # No rule that depends on this can have commands that come from listfiles
 # because they might be regenerated.
 cmake_check_build_system:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -P /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles/VerifyGlobs.cmake
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -P /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles/VerifyGlobs.cmake
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
 .PHONY : cmake_check_build_system
 

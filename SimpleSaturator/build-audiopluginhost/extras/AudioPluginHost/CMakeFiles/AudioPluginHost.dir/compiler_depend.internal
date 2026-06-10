@@ -853,8 +853,8 @@ extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/HostStartup.cpp.o
  /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdbool.h
  /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stddef.h
  /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdint.h
- /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/extras/AudioPluginHost/AudioPluginHost_artefacts/JuceLibraryCode/JuceHeader.h
- /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/extras/AudioPluginHost/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData.h
+ /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/extras/AudioPluginHost/AudioPluginHost_artefacts/JuceLibraryCode/JuceHeader.h
+ /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/extras/AudioPluginHost/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData.h
  /Users/dessy/JUCE/extras/AudioPluginHost/Source/Plugins/InternalPlugins.h
  /Users/dessy/JUCE/extras/AudioPluginHost/Source/Plugins/PluginGraph.h
  /Users/dessy/JUCE/extras/AudioPluginHost/Source/Plugins/ARAPlugin.h
@@ -2323,8 +2323,8 @@ extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/Plugins/IOConfigura
  /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdbool.h
  /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stddef.h
  /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdint.h
- /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/extras/AudioPluginHost/AudioPluginHost_artefacts/JuceLibraryCode/JuceHeader.h
- /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/extras/AudioPluginHost/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData.h
+ /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/extras/AudioPluginHost/AudioPluginHost_artefacts/JuceLibraryCode/JuceHeader.h
+ /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/extras/AudioPluginHost/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData.h
  /Users/dessy/JUCE/extras/AudioPluginHost/Source/Plugins/ARAPlugin.h
  /Users/dessy/JUCE/extras/AudioPluginHost/Source/Plugins/IOConfigurationWindow.h
  /Users/dessy/JUCE/extras/AudioPluginHost/Source/UI/PluginWindow.h
@@ -3783,8 +3783,8 @@ extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/Plugins/InternalPlu
  /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdbool.h
  /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stddef.h
  /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdint.h
- /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/extras/AudioPluginHost/AudioPluginHost_artefacts/JuceLibraryCode/JuceHeader.h
- /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/extras/AudioPluginHost/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData.h
+ /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/extras/AudioPluginHost/AudioPluginHost_artefacts/JuceLibraryCode/JuceHeader.h
+ /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/extras/AudioPluginHost/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData.h
  /Users/dessy/JUCE/examples/Assets/DemoUtilities.h
  /Users/dessy/JUCE/examples/Plugins/AUv3SynthPluginDemo.h
  /Users/dessy/JUCE/examples/Plugins/ArpeggiatorPluginDemo.h
@@ -5252,8 +5252,8 @@ extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/Plugins/PluginGraph
  /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdbool.h
  /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stddef.h
  /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdint.h
- /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/extras/AudioPluginHost/AudioPluginHost_artefacts/JuceLibraryCode/JuceHeader.h
- /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/extras/AudioPluginHost/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData.h
+ /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/extras/AudioPluginHost/AudioPluginHost_artefacts/JuceLibraryCode/JuceHeader.h
+ /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/extras/AudioPluginHost/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData.h
  /Users/dessy/JUCE/extras/AudioPluginHost/Source/Plugins/ARAPlugin.h
  /Users/dessy/JUCE/extras/AudioPluginHost/Source/Plugins/IOConfigurationWindow.h
  /Users/dessy/JUCE/extras/AudioPluginHost/Source/UI/PluginWindow.h
@@ -6711,8 +6711,8 @@ extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/UI/GraphEditorPanel
  /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdbool.h
  /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stddef.h
  /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdint.h
- /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/extras/AudioPluginHost/AudioPluginHost_artefacts/JuceLibraryCode/JuceHeader.h
- /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/extras/AudioPluginHost/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData.h
+ /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/extras/AudioPluginHost/AudioPluginHost_artefacts/JuceLibraryCode/JuceHeader.h
+ /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/extras/AudioPluginHost/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData.h
  /Users/dessy/JUCE/extras/AudioPluginHost/Source/Plugins/ARAPlugin.h
  /Users/dessy/JUCE/extras/AudioPluginHost/Source/Plugins/IOConfigurationWindow.h
  /Users/dessy/JUCE/extras/AudioPluginHost/Source/UI/PluginWindow.h
@@ -8169,8 +8169,8 @@ extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/UI/MainHostWindow.c
  /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdbool.h
  /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stddef.h
  /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdint.h
- /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/extras/AudioPluginHost/AudioPluginHost_artefacts/JuceLibraryCode/JuceHeader.h
- /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/extras/AudioPluginHost/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData.h
+ /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/extras/AudioPluginHost/AudioPluginHost_artefacts/JuceLibraryCode/JuceHeader.h
+ /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/extras/AudioPluginHost/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData.h
  /Users/dessy/JUCE/extras/AudioPluginHost/Source/Plugins/ARAPlugin.h
  /Users/dessy/JUCE/extras/AudioPluginHost/Source/Plugins/IOConfigurationWindow.h
  /Users/dessy/JUCE/extras/AudioPluginHost/Source/UI/PluginWindow.h

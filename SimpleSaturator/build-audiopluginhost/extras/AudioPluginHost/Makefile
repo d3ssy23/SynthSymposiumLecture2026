@@ -60,7 +60,7 @@ EQUALS = =
 CMAKE_SOURCE_DIR = /Users/dessy/JUCE
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost
+CMAKE_BINARY_DIR = /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -132,14 +132,14 @@ install/strip/fast: preinstall/fast
 
 # The main all target
 all: cmake_check_build_system
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/extras/AudioPluginHost//CMakeFiles/progress.marks
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/AudioPluginHost/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles 0
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/extras/AudioPluginHost//CMakeFiles/progress.marks
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/AudioPluginHost/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
 clean:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/AudioPluginHost/clean
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/AudioPluginHost/clean
 .PHONY : clean
 
 # The main clean target
@@ -148,23 +148,23 @@ clean/fast: clean
 
 # Prepare targets for installation.
 preinstall: all
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/AudioPluginHost/preinstall
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/AudioPluginHost/preinstall
 .PHONY : preinstall
 
 # Prepare targets for installation.
 preinstall/fast:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/AudioPluginHost/preinstall
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/AudioPluginHost/preinstall
 .PHONY : preinstall/fast
 
 # clear depends
 depend:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -P /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles/VerifyGlobs.cmake
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -P /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles/VerifyGlobs.cmake
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
 .PHONY : depend
 
 # Convenience name for target.
 extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/rule:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/rule
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/rule
 .PHONY : extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/rule
 
 # Convenience name for target.
@@ -173,12 +173,12 @@ AudioPluginHost: extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/rule
 
 # fast build rule for target.
 AudioPluginHost/fast:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build
 .PHONY : AudioPluginHost/fast
 
 # Convenience name for target.
 extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/rule:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/rule
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/rule
 .PHONY : extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/rule
 
 # Convenience name for target.
@@ -187,7 +187,7 @@ AudioPluginHostData: extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/r
 
 # fast build rule for target.
 AudioPluginHostData/fast:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build
 .PHONY : AudioPluginHostData/fast
 
 Source/HostStartup.o: Source/HostStartup.cpp.o
@@ -195,7 +195,7 @@ Source/HostStartup.o: Source/HostStartup.cpp.o
 
 # target to build an object file
 Source/HostStartup.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/HostStartup.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/HostStartup.cpp.o
 .PHONY : Source/HostStartup.cpp.o
 
 Source/HostStartup.i: Source/HostStartup.cpp.i
@@ -203,7 +203,7 @@ Source/HostStartup.i: Source/HostStartup.cpp.i
 
 # target to preprocess a source file
 Source/HostStartup.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/HostStartup.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/HostStartup.cpp.i
 .PHONY : Source/HostStartup.cpp.i
 
 Source/HostStartup.s: Source/HostStartup.cpp.s
@@ -211,7 +211,7 @@ Source/HostStartup.s: Source/HostStartup.cpp.s
 
 # target to generate assembly for a file
 Source/HostStartup.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/HostStartup.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/HostStartup.cpp.s
 .PHONY : Source/HostStartup.cpp.s
 
 Source/Plugins/ARAPlugin.o: Source/Plugins/ARAPlugin.cpp.o
@@ -219,7 +219,7 @@ Source/Plugins/ARAPlugin.o: Source/Plugins/ARAPlugin.cpp.o
 
 # target to build an object file
 Source/Plugins/ARAPlugin.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/Plugins/ARAPlugin.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/Plugins/ARAPlugin.cpp.o
 .PHONY : Source/Plugins/ARAPlugin.cpp.o
 
 Source/Plugins/ARAPlugin.i: Source/Plugins/ARAPlugin.cpp.i
@@ -227,7 +227,7 @@ Source/Plugins/ARAPlugin.i: Source/Plugins/ARAPlugin.cpp.i
 
 # target to preprocess a source file
 Source/Plugins/ARAPlugin.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/Plugins/ARAPlugin.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/Plugins/ARAPlugin.cpp.i
 .PHONY : Source/Plugins/ARAPlugin.cpp.i
 
 Source/Plugins/ARAPlugin.s: Source/Plugins/ARAPlugin.cpp.s
@@ -235,7 +235,7 @@ Source/Plugins/ARAPlugin.s: Source/Plugins/ARAPlugin.cpp.s
 
 # target to generate assembly for a file
 Source/Plugins/ARAPlugin.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/Plugins/ARAPlugin.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/Plugins/ARAPlugin.cpp.s
 .PHONY : Source/Plugins/ARAPlugin.cpp.s
 
 Source/Plugins/IOConfigurationWindow.o: Source/Plugins/IOConfigurationWindow.cpp.o
@@ -243,7 +243,7 @@ Source/Plugins/IOConfigurationWindow.o: Source/Plugins/IOConfigurationWindow.cpp
 
 # target to build an object file
 Source/Plugins/IOConfigurationWindow.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/Plugins/IOConfigurationWindow.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/Plugins/IOConfigurationWindow.cpp.o
 .PHONY : Source/Plugins/IOConfigurationWindow.cpp.o
 
 Source/Plugins/IOConfigurationWindow.i: Source/Plugins/IOConfigurationWindow.cpp.i
@@ -251,7 +251,7 @@ Source/Plugins/IOConfigurationWindow.i: Source/Plugins/IOConfigurationWindow.cpp
 
 # target to preprocess a source file
 Source/Plugins/IOConfigurationWindow.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/Plugins/IOConfigurationWindow.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/Plugins/IOConfigurationWindow.cpp.i
 .PHONY : Source/Plugins/IOConfigurationWindow.cpp.i
 
 Source/Plugins/IOConfigurationWindow.s: Source/Plugins/IOConfigurationWindow.cpp.s
@@ -259,7 +259,7 @@ Source/Plugins/IOConfigurationWindow.s: Source/Plugins/IOConfigurationWindow.cpp
 
 # target to generate assembly for a file
 Source/Plugins/IOConfigurationWindow.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/Plugins/IOConfigurationWindow.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/Plugins/IOConfigurationWindow.cpp.s
 .PHONY : Source/Plugins/IOConfigurationWindow.cpp.s
 
 Source/Plugins/InternalPlugins.o: Source/Plugins/InternalPlugins.cpp.o
@@ -267,7 +267,7 @@ Source/Plugins/InternalPlugins.o: Source/Plugins/InternalPlugins.cpp.o
 
 # target to build an object file
 Source/Plugins/InternalPlugins.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/Plugins/InternalPlugins.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/Plugins/InternalPlugins.cpp.o
 .PHONY : Source/Plugins/InternalPlugins.cpp.o
 
 Source/Plugins/InternalPlugins.i: Source/Plugins/InternalPlugins.cpp.i
@@ -275,7 +275,7 @@ Source/Plugins/InternalPlugins.i: Source/Plugins/InternalPlugins.cpp.i
 
 # target to preprocess a source file
 Source/Plugins/InternalPlugins.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/Plugins/InternalPlugins.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/Plugins/InternalPlugins.cpp.i
 .PHONY : Source/Plugins/InternalPlugins.cpp.i
 
 Source/Plugins/InternalPlugins.s: Source/Plugins/InternalPlugins.cpp.s
@@ -283,7 +283,7 @@ Source/Plugins/InternalPlugins.s: Source/Plugins/InternalPlugins.cpp.s
 
 # target to generate assembly for a file
 Source/Plugins/InternalPlugins.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/Plugins/InternalPlugins.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/Plugins/InternalPlugins.cpp.s
 .PHONY : Source/Plugins/InternalPlugins.cpp.s
 
 Source/Plugins/PluginGraph.o: Source/Plugins/PluginGraph.cpp.o
@@ -291,7 +291,7 @@ Source/Plugins/PluginGraph.o: Source/Plugins/PluginGraph.cpp.o
 
 # target to build an object file
 Source/Plugins/PluginGraph.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/Plugins/PluginGraph.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/Plugins/PluginGraph.cpp.o
 .PHONY : Source/Plugins/PluginGraph.cpp.o
 
 Source/Plugins/PluginGraph.i: Source/Plugins/PluginGraph.cpp.i
@@ -299,7 +299,7 @@ Source/Plugins/PluginGraph.i: Source/Plugins/PluginGraph.cpp.i
 
 # target to preprocess a source file
 Source/Plugins/PluginGraph.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/Plugins/PluginGraph.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/Plugins/PluginGraph.cpp.i
 .PHONY : Source/Plugins/PluginGraph.cpp.i
 
 Source/Plugins/PluginGraph.s: Source/Plugins/PluginGraph.cpp.s
@@ -307,7 +307,7 @@ Source/Plugins/PluginGraph.s: Source/Plugins/PluginGraph.cpp.s
 
 # target to generate assembly for a file
 Source/Plugins/PluginGraph.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/Plugins/PluginGraph.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/Plugins/PluginGraph.cpp.s
 .PHONY : Source/Plugins/PluginGraph.cpp.s
 
 Source/UI/GraphEditorPanel.o: Source/UI/GraphEditorPanel.cpp.o
@@ -315,7 +315,7 @@ Source/UI/GraphEditorPanel.o: Source/UI/GraphEditorPanel.cpp.o
 
 # target to build an object file
 Source/UI/GraphEditorPanel.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/UI/GraphEditorPanel.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/UI/GraphEditorPanel.cpp.o
 .PHONY : Source/UI/GraphEditorPanel.cpp.o
 
 Source/UI/GraphEditorPanel.i: Source/UI/GraphEditorPanel.cpp.i
@@ -323,7 +323,7 @@ Source/UI/GraphEditorPanel.i: Source/UI/GraphEditorPanel.cpp.i
 
 # target to preprocess a source file
 Source/UI/GraphEditorPanel.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/UI/GraphEditorPanel.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/UI/GraphEditorPanel.cpp.i
 .PHONY : Source/UI/GraphEditorPanel.cpp.i
 
 Source/UI/GraphEditorPanel.s: Source/UI/GraphEditorPanel.cpp.s
@@ -331,7 +331,7 @@ Source/UI/GraphEditorPanel.s: Source/UI/GraphEditorPanel.cpp.s
 
 # target to generate assembly for a file
 Source/UI/GraphEditorPanel.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/UI/GraphEditorPanel.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/UI/GraphEditorPanel.cpp.s
 .PHONY : Source/UI/GraphEditorPanel.cpp.s
 
 Source/UI/MainHostWindow.o: Source/UI/MainHostWindow.cpp.o
@@ -339,7 +339,7 @@ Source/UI/MainHostWindow.o: Source/UI/MainHostWindow.cpp.o
 
 # target to build an object file
 Source/UI/MainHostWindow.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/UI/MainHostWindow.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/UI/MainHostWindow.cpp.o
 .PHONY : Source/UI/MainHostWindow.cpp.o
 
 Source/UI/MainHostWindow.i: Source/UI/MainHostWindow.cpp.i
@@ -347,7 +347,7 @@ Source/UI/MainHostWindow.i: Source/UI/MainHostWindow.cpp.i
 
 # target to preprocess a source file
 Source/UI/MainHostWindow.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/UI/MainHostWindow.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/UI/MainHostWindow.cpp.i
 .PHONY : Source/UI/MainHostWindow.cpp.i
 
 Source/UI/MainHostWindow.s: Source/UI/MainHostWindow.cpp.s
@@ -355,7 +355,7 @@ Source/UI/MainHostWindow.s: Source/UI/MainHostWindow.cpp.s
 
 # target to generate assembly for a file
 Source/UI/MainHostWindow.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/UI/MainHostWindow.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/UI/MainHostWindow.cpp.s
 .PHONY : Source/UI/MainHostWindow.cpp.s
 
 __/__/modules/juce_audio_basics/juce_audio_basics.o: __/__/modules/juce_audio_basics/juce_audio_basics.mm.o
@@ -363,7 +363,7 @@ __/__/modules/juce_audio_basics/juce_audio_basics.o: __/__/modules/juce_audio_ba
 
 # target to build an object file
 __/__/modules/juce_audio_basics/juce_audio_basics.mm.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_audio_basics/juce_audio_basics.mm.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_audio_basics/juce_audio_basics.mm.o
 .PHONY : __/__/modules/juce_audio_basics/juce_audio_basics.mm.o
 
 __/__/modules/juce_audio_basics/juce_audio_basics.i: __/__/modules/juce_audio_basics/juce_audio_basics.mm.i
@@ -371,7 +371,7 @@ __/__/modules/juce_audio_basics/juce_audio_basics.i: __/__/modules/juce_audio_ba
 
 # target to preprocess a source file
 __/__/modules/juce_audio_basics/juce_audio_basics.mm.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_audio_basics/juce_audio_basics.mm.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_audio_basics/juce_audio_basics.mm.i
 .PHONY : __/__/modules/juce_audio_basics/juce_audio_basics.mm.i
 
 __/__/modules/juce_audio_basics/juce_audio_basics.s: __/__/modules/juce_audio_basics/juce_audio_basics.mm.s
@@ -379,7 +379,7 @@ __/__/modules/juce_audio_basics/juce_audio_basics.s: __/__/modules/juce_audio_ba
 
 # target to generate assembly for a file
 __/__/modules/juce_audio_basics/juce_audio_basics.mm.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_audio_basics/juce_audio_basics.mm.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_audio_basics/juce_audio_basics.mm.s
 .PHONY : __/__/modules/juce_audio_basics/juce_audio_basics.mm.s
 
 __/__/modules/juce_audio_devices/juce_audio_devices.o: __/__/modules/juce_audio_devices/juce_audio_devices.mm.o
@@ -387,7 +387,7 @@ __/__/modules/juce_audio_devices/juce_audio_devices.o: __/__/modules/juce_audio_
 
 # target to build an object file
 __/__/modules/juce_audio_devices/juce_audio_devices.mm.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_audio_devices/juce_audio_devices.mm.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_audio_devices/juce_audio_devices.mm.o
 .PHONY : __/__/modules/juce_audio_devices/juce_audio_devices.mm.o
 
 __/__/modules/juce_audio_devices/juce_audio_devices.i: __/__/modules/juce_audio_devices/juce_audio_devices.mm.i
@@ -395,7 +395,7 @@ __/__/modules/juce_audio_devices/juce_audio_devices.i: __/__/modules/juce_audio_
 
 # target to preprocess a source file
 __/__/modules/juce_audio_devices/juce_audio_devices.mm.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_audio_devices/juce_audio_devices.mm.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_audio_devices/juce_audio_devices.mm.i
 .PHONY : __/__/modules/juce_audio_devices/juce_audio_devices.mm.i
 
 __/__/modules/juce_audio_devices/juce_audio_devices.s: __/__/modules/juce_audio_devices/juce_audio_devices.mm.s
@@ -403,7 +403,7 @@ __/__/modules/juce_audio_devices/juce_audio_devices.s: __/__/modules/juce_audio_
 
 # target to generate assembly for a file
 __/__/modules/juce_audio_devices/juce_audio_devices.mm.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_audio_devices/juce_audio_devices.mm.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_audio_devices/juce_audio_devices.mm.s
 .PHONY : __/__/modules/juce_audio_devices/juce_audio_devices.mm.s
 
 __/__/modules/juce_audio_formats/juce_audio_formats.o: __/__/modules/juce_audio_formats/juce_audio_formats.mm.o
@@ -411,7 +411,7 @@ __/__/modules/juce_audio_formats/juce_audio_formats.o: __/__/modules/juce_audio_
 
 # target to build an object file
 __/__/modules/juce_audio_formats/juce_audio_formats.mm.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_audio_formats/juce_audio_formats.mm.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_audio_formats/juce_audio_formats.mm.o
 .PHONY : __/__/modules/juce_audio_formats/juce_audio_formats.mm.o
 
 __/__/modules/juce_audio_formats/juce_audio_formats.i: __/__/modules/juce_audio_formats/juce_audio_formats.mm.i
@@ -419,7 +419,7 @@ __/__/modules/juce_audio_formats/juce_audio_formats.i: __/__/modules/juce_audio_
 
 # target to preprocess a source file
 __/__/modules/juce_audio_formats/juce_audio_formats.mm.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_audio_formats/juce_audio_formats.mm.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_audio_formats/juce_audio_formats.mm.i
 .PHONY : __/__/modules/juce_audio_formats/juce_audio_formats.mm.i
 
 __/__/modules/juce_audio_formats/juce_audio_formats.s: __/__/modules/juce_audio_formats/juce_audio_formats.mm.s
@@ -427,7 +427,7 @@ __/__/modules/juce_audio_formats/juce_audio_formats.s: __/__/modules/juce_audio_
 
 # target to generate assembly for a file
 __/__/modules/juce_audio_formats/juce_audio_formats.mm.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_audio_formats/juce_audio_formats.mm.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_audio_formats/juce_audio_formats.mm.s
 .PHONY : __/__/modules/juce_audio_formats/juce_audio_formats.mm.s
 
 __/__/modules/juce_audio_processors/juce_audio_processors.o: __/__/modules/juce_audio_processors/juce_audio_processors.mm.o
@@ -435,7 +435,7 @@ __/__/modules/juce_audio_processors/juce_audio_processors.o: __/__/modules/juce_
 
 # target to build an object file
 __/__/modules/juce_audio_processors/juce_audio_processors.mm.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_audio_processors/juce_audio_processors.mm.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_audio_processors/juce_audio_processors.mm.o
 .PHONY : __/__/modules/juce_audio_processors/juce_audio_processors.mm.o
 
 __/__/modules/juce_audio_processors/juce_audio_processors.i: __/__/modules/juce_audio_processors/juce_audio_processors.mm.i
@@ -443,7 +443,7 @@ __/__/modules/juce_audio_processors/juce_audio_processors.i: __/__/modules/juce_
 
 # target to preprocess a source file
 __/__/modules/juce_audio_processors/juce_audio_processors.mm.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_audio_processors/juce_audio_processors.mm.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_audio_processors/juce_audio_processors.mm.i
 .PHONY : __/__/modules/juce_audio_processors/juce_audio_processors.mm.i
 
 __/__/modules/juce_audio_processors/juce_audio_processors.s: __/__/modules/juce_audio_processors/juce_audio_processors.mm.s
@@ -451,7 +451,7 @@ __/__/modules/juce_audio_processors/juce_audio_processors.s: __/__/modules/juce_
 
 # target to generate assembly for a file
 __/__/modules/juce_audio_processors/juce_audio_processors.mm.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_audio_processors/juce_audio_processors.mm.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_audio_processors/juce_audio_processors.mm.s
 .PHONY : __/__/modules/juce_audio_processors/juce_audio_processors.mm.s
 
 __/__/modules/juce_audio_processors/juce_audio_processors_ara.o: __/__/modules/juce_audio_processors/juce_audio_processors_ara.cpp.o
@@ -459,7 +459,7 @@ __/__/modules/juce_audio_processors/juce_audio_processors_ara.o: __/__/modules/j
 
 # target to build an object file
 __/__/modules/juce_audio_processors/juce_audio_processors_ara.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_audio_processors/juce_audio_processors_ara.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_audio_processors/juce_audio_processors_ara.cpp.o
 .PHONY : __/__/modules/juce_audio_processors/juce_audio_processors_ara.cpp.o
 
 __/__/modules/juce_audio_processors/juce_audio_processors_ara.i: __/__/modules/juce_audio_processors/juce_audio_processors_ara.cpp.i
@@ -467,7 +467,7 @@ __/__/modules/juce_audio_processors/juce_audio_processors_ara.i: __/__/modules/j
 
 # target to preprocess a source file
 __/__/modules/juce_audio_processors/juce_audio_processors_ara.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_audio_processors/juce_audio_processors_ara.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_audio_processors/juce_audio_processors_ara.cpp.i
 .PHONY : __/__/modules/juce_audio_processors/juce_audio_processors_ara.cpp.i
 
 __/__/modules/juce_audio_processors/juce_audio_processors_ara.s: __/__/modules/juce_audio_processors/juce_audio_processors_ara.cpp.s
@@ -475,7 +475,7 @@ __/__/modules/juce_audio_processors/juce_audio_processors_ara.s: __/__/modules/j
 
 # target to generate assembly for a file
 __/__/modules/juce_audio_processors/juce_audio_processors_ara.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_audio_processors/juce_audio_processors_ara.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_audio_processors/juce_audio_processors_ara.cpp.s
 .PHONY : __/__/modules/juce_audio_processors/juce_audio_processors_ara.cpp.s
 
 __/__/modules/juce_audio_processors/juce_audio_processors_lv2_libs.o: __/__/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.o
@@ -483,7 +483,7 @@ __/__/modules/juce_audio_processors/juce_audio_processors_lv2_libs.o: __/__/modu
 
 # target to build an object file
 __/__/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.o
 .PHONY : __/__/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.o
 
 __/__/modules/juce_audio_processors/juce_audio_processors_lv2_libs.i: __/__/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.i
@@ -491,7 +491,7 @@ __/__/modules/juce_audio_processors/juce_audio_processors_lv2_libs.i: __/__/modu
 
 # target to preprocess a source file
 __/__/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.i
 .PHONY : __/__/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.i
 
 __/__/modules/juce_audio_processors/juce_audio_processors_lv2_libs.s: __/__/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.s
@@ -499,7 +499,7 @@ __/__/modules/juce_audio_processors/juce_audio_processors_lv2_libs.s: __/__/modu
 
 # target to generate assembly for a file
 __/__/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.s
 .PHONY : __/__/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.s
 
 __/__/modules/juce_audio_utils/juce_audio_utils.o: __/__/modules/juce_audio_utils/juce_audio_utils.mm.o
@@ -507,7 +507,7 @@ __/__/modules/juce_audio_utils/juce_audio_utils.o: __/__/modules/juce_audio_util
 
 # target to build an object file
 __/__/modules/juce_audio_utils/juce_audio_utils.mm.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_audio_utils/juce_audio_utils.mm.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_audio_utils/juce_audio_utils.mm.o
 .PHONY : __/__/modules/juce_audio_utils/juce_audio_utils.mm.o
 
 __/__/modules/juce_audio_utils/juce_audio_utils.i: __/__/modules/juce_audio_utils/juce_audio_utils.mm.i
@@ -515,7 +515,7 @@ __/__/modules/juce_audio_utils/juce_audio_utils.i: __/__/modules/juce_audio_util
 
 # target to preprocess a source file
 __/__/modules/juce_audio_utils/juce_audio_utils.mm.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_audio_utils/juce_audio_utils.mm.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_audio_utils/juce_audio_utils.mm.i
 .PHONY : __/__/modules/juce_audio_utils/juce_audio_utils.mm.i
 
 __/__/modules/juce_audio_utils/juce_audio_utils.s: __/__/modules/juce_audio_utils/juce_audio_utils.mm.s
@@ -523,7 +523,7 @@ __/__/modules/juce_audio_utils/juce_audio_utils.s: __/__/modules/juce_audio_util
 
 # target to generate assembly for a file
 __/__/modules/juce_audio_utils/juce_audio_utils.mm.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_audio_utils/juce_audio_utils.mm.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_audio_utils/juce_audio_utils.mm.s
 .PHONY : __/__/modules/juce_audio_utils/juce_audio_utils.mm.s
 
 __/__/modules/juce_core/juce_core.o: __/__/modules/juce_core/juce_core.mm.o
@@ -531,7 +531,7 @@ __/__/modules/juce_core/juce_core.o: __/__/modules/juce_core/juce_core.mm.o
 
 # target to build an object file
 __/__/modules/juce_core/juce_core.mm.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_core/juce_core.mm.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_core/juce_core.mm.o
 .PHONY : __/__/modules/juce_core/juce_core.mm.o
 
 __/__/modules/juce_core/juce_core.i: __/__/modules/juce_core/juce_core.mm.i
@@ -539,7 +539,7 @@ __/__/modules/juce_core/juce_core.i: __/__/modules/juce_core/juce_core.mm.i
 
 # target to preprocess a source file
 __/__/modules/juce_core/juce_core.mm.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_core/juce_core.mm.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_core/juce_core.mm.i
 .PHONY : __/__/modules/juce_core/juce_core.mm.i
 
 __/__/modules/juce_core/juce_core.s: __/__/modules/juce_core/juce_core.mm.s
@@ -547,7 +547,7 @@ __/__/modules/juce_core/juce_core.s: __/__/modules/juce_core/juce_core.mm.s
 
 # target to generate assembly for a file
 __/__/modules/juce_core/juce_core.mm.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_core/juce_core.mm.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_core/juce_core.mm.s
 .PHONY : __/__/modules/juce_core/juce_core.mm.s
 
 __/__/modules/juce_core/juce_core_CompilationTime.o: __/__/modules/juce_core/juce_core_CompilationTime.cpp.o
@@ -555,7 +555,7 @@ __/__/modules/juce_core/juce_core_CompilationTime.o: __/__/modules/juce_core/juc
 
 # target to build an object file
 __/__/modules/juce_core/juce_core_CompilationTime.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_core/juce_core_CompilationTime.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_core/juce_core_CompilationTime.cpp.o
 .PHONY : __/__/modules/juce_core/juce_core_CompilationTime.cpp.o
 
 __/__/modules/juce_core/juce_core_CompilationTime.i: __/__/modules/juce_core/juce_core_CompilationTime.cpp.i
@@ -563,7 +563,7 @@ __/__/modules/juce_core/juce_core_CompilationTime.i: __/__/modules/juce_core/juc
 
 # target to preprocess a source file
 __/__/modules/juce_core/juce_core_CompilationTime.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_core/juce_core_CompilationTime.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_core/juce_core_CompilationTime.cpp.i
 .PHONY : __/__/modules/juce_core/juce_core_CompilationTime.cpp.i
 
 __/__/modules/juce_core/juce_core_CompilationTime.s: __/__/modules/juce_core/juce_core_CompilationTime.cpp.s
@@ -571,7 +571,7 @@ __/__/modules/juce_core/juce_core_CompilationTime.s: __/__/modules/juce_core/juc
 
 # target to generate assembly for a file
 __/__/modules/juce_core/juce_core_CompilationTime.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_core/juce_core_CompilationTime.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_core/juce_core_CompilationTime.cpp.s
 .PHONY : __/__/modules/juce_core/juce_core_CompilationTime.cpp.s
 
 __/__/modules/juce_cryptography/juce_cryptography.o: __/__/modules/juce_cryptography/juce_cryptography.mm.o
@@ -579,7 +579,7 @@ __/__/modules/juce_cryptography/juce_cryptography.o: __/__/modules/juce_cryptogr
 
 # target to build an object file
 __/__/modules/juce_cryptography/juce_cryptography.mm.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_cryptography/juce_cryptography.mm.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_cryptography/juce_cryptography.mm.o
 .PHONY : __/__/modules/juce_cryptography/juce_cryptography.mm.o
 
 __/__/modules/juce_cryptography/juce_cryptography.i: __/__/modules/juce_cryptography/juce_cryptography.mm.i
@@ -587,7 +587,7 @@ __/__/modules/juce_cryptography/juce_cryptography.i: __/__/modules/juce_cryptogr
 
 # target to preprocess a source file
 __/__/modules/juce_cryptography/juce_cryptography.mm.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_cryptography/juce_cryptography.mm.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_cryptography/juce_cryptography.mm.i
 .PHONY : __/__/modules/juce_cryptography/juce_cryptography.mm.i
 
 __/__/modules/juce_cryptography/juce_cryptography.s: __/__/modules/juce_cryptography/juce_cryptography.mm.s
@@ -595,7 +595,7 @@ __/__/modules/juce_cryptography/juce_cryptography.s: __/__/modules/juce_cryptogr
 
 # target to generate assembly for a file
 __/__/modules/juce_cryptography/juce_cryptography.mm.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_cryptography/juce_cryptography.mm.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_cryptography/juce_cryptography.mm.s
 .PHONY : __/__/modules/juce_cryptography/juce_cryptography.mm.s
 
 __/__/modules/juce_data_structures/juce_data_structures.o: __/__/modules/juce_data_structures/juce_data_structures.mm.o
@@ -603,7 +603,7 @@ __/__/modules/juce_data_structures/juce_data_structures.o: __/__/modules/juce_da
 
 # target to build an object file
 __/__/modules/juce_data_structures/juce_data_structures.mm.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_data_structures/juce_data_structures.mm.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_data_structures/juce_data_structures.mm.o
 .PHONY : __/__/modules/juce_data_structures/juce_data_structures.mm.o
 
 __/__/modules/juce_data_structures/juce_data_structures.i: __/__/modules/juce_data_structures/juce_data_structures.mm.i
@@ -611,7 +611,7 @@ __/__/modules/juce_data_structures/juce_data_structures.i: __/__/modules/juce_da
 
 # target to preprocess a source file
 __/__/modules/juce_data_structures/juce_data_structures.mm.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_data_structures/juce_data_structures.mm.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_data_structures/juce_data_structures.mm.i
 .PHONY : __/__/modules/juce_data_structures/juce_data_structures.mm.i
 
 __/__/modules/juce_data_structures/juce_data_structures.s: __/__/modules/juce_data_structures/juce_data_structures.mm.s
@@ -619,7 +619,7 @@ __/__/modules/juce_data_structures/juce_data_structures.s: __/__/modules/juce_da
 
 # target to generate assembly for a file
 __/__/modules/juce_data_structures/juce_data_structures.mm.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_data_structures/juce_data_structures.mm.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_data_structures/juce_data_structures.mm.s
 .PHONY : __/__/modules/juce_data_structures/juce_data_structures.mm.s
 
 __/__/modules/juce_dsp/juce_dsp.o: __/__/modules/juce_dsp/juce_dsp.mm.o
@@ -627,7 +627,7 @@ __/__/modules/juce_dsp/juce_dsp.o: __/__/modules/juce_dsp/juce_dsp.mm.o
 
 # target to build an object file
 __/__/modules/juce_dsp/juce_dsp.mm.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_dsp/juce_dsp.mm.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_dsp/juce_dsp.mm.o
 .PHONY : __/__/modules/juce_dsp/juce_dsp.mm.o
 
 __/__/modules/juce_dsp/juce_dsp.i: __/__/modules/juce_dsp/juce_dsp.mm.i
@@ -635,7 +635,7 @@ __/__/modules/juce_dsp/juce_dsp.i: __/__/modules/juce_dsp/juce_dsp.mm.i
 
 # target to preprocess a source file
 __/__/modules/juce_dsp/juce_dsp.mm.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_dsp/juce_dsp.mm.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_dsp/juce_dsp.mm.i
 .PHONY : __/__/modules/juce_dsp/juce_dsp.mm.i
 
 __/__/modules/juce_dsp/juce_dsp.s: __/__/modules/juce_dsp/juce_dsp.mm.s
@@ -643,7 +643,7 @@ __/__/modules/juce_dsp/juce_dsp.s: __/__/modules/juce_dsp/juce_dsp.mm.s
 
 # target to generate assembly for a file
 __/__/modules/juce_dsp/juce_dsp.mm.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_dsp/juce_dsp.mm.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_dsp/juce_dsp.mm.s
 .PHONY : __/__/modules/juce_dsp/juce_dsp.mm.s
 
 __/__/modules/juce_events/juce_events.o: __/__/modules/juce_events/juce_events.mm.o
@@ -651,7 +651,7 @@ __/__/modules/juce_events/juce_events.o: __/__/modules/juce_events/juce_events.m
 
 # target to build an object file
 __/__/modules/juce_events/juce_events.mm.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_events/juce_events.mm.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_events/juce_events.mm.o
 .PHONY : __/__/modules/juce_events/juce_events.mm.o
 
 __/__/modules/juce_events/juce_events.i: __/__/modules/juce_events/juce_events.mm.i
@@ -659,7 +659,7 @@ __/__/modules/juce_events/juce_events.i: __/__/modules/juce_events/juce_events.m
 
 # target to preprocess a source file
 __/__/modules/juce_events/juce_events.mm.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_events/juce_events.mm.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_events/juce_events.mm.i
 .PHONY : __/__/modules/juce_events/juce_events.mm.i
 
 __/__/modules/juce_events/juce_events.s: __/__/modules/juce_events/juce_events.mm.s
@@ -667,7 +667,7 @@ __/__/modules/juce_events/juce_events.s: __/__/modules/juce_events/juce_events.m
 
 # target to generate assembly for a file
 __/__/modules/juce_events/juce_events.mm.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_events/juce_events.mm.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_events/juce_events.mm.s
 .PHONY : __/__/modules/juce_events/juce_events.mm.s
 
 __/__/modules/juce_graphics/juce_graphics.o: __/__/modules/juce_graphics/juce_graphics.mm.o
@@ -675,7 +675,7 @@ __/__/modules/juce_graphics/juce_graphics.o: __/__/modules/juce_graphics/juce_gr
 
 # target to build an object file
 __/__/modules/juce_graphics/juce_graphics.mm.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_graphics/juce_graphics.mm.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_graphics/juce_graphics.mm.o
 .PHONY : __/__/modules/juce_graphics/juce_graphics.mm.o
 
 __/__/modules/juce_graphics/juce_graphics.i: __/__/modules/juce_graphics/juce_graphics.mm.i
@@ -683,7 +683,7 @@ __/__/modules/juce_graphics/juce_graphics.i: __/__/modules/juce_graphics/juce_gr
 
 # target to preprocess a source file
 __/__/modules/juce_graphics/juce_graphics.mm.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_graphics/juce_graphics.mm.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_graphics/juce_graphics.mm.i
 .PHONY : __/__/modules/juce_graphics/juce_graphics.mm.i
 
 __/__/modules/juce_graphics/juce_graphics.s: __/__/modules/juce_graphics/juce_graphics.mm.s
@@ -691,7 +691,7 @@ __/__/modules/juce_graphics/juce_graphics.s: __/__/modules/juce_graphics/juce_gr
 
 # target to generate assembly for a file
 __/__/modules/juce_graphics/juce_graphics.mm.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_graphics/juce_graphics.mm.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_graphics/juce_graphics.mm.s
 .PHONY : __/__/modules/juce_graphics/juce_graphics.mm.s
 
 __/__/modules/juce_graphics/juce_graphics_Harfbuzz.o: __/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.o
@@ -699,7 +699,7 @@ __/__/modules/juce_graphics/juce_graphics_Harfbuzz.o: __/__/modules/juce_graphic
 
 # target to build an object file
 __/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.o
 .PHONY : __/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.o
 
 __/__/modules/juce_graphics/juce_graphics_Harfbuzz.i: __/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.i
@@ -707,7 +707,7 @@ __/__/modules/juce_graphics/juce_graphics_Harfbuzz.i: __/__/modules/juce_graphic
 
 # target to preprocess a source file
 __/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.i
 .PHONY : __/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.i
 
 __/__/modules/juce_graphics/juce_graphics_Harfbuzz.s: __/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.s
@@ -715,7 +715,7 @@ __/__/modules/juce_graphics/juce_graphics_Harfbuzz.s: __/__/modules/juce_graphic
 
 # target to generate assembly for a file
 __/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.s
 .PHONY : __/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.s
 
 __/__/modules/juce_graphics/juce_graphics_Sheenbidi.o: __/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.o
@@ -723,7 +723,7 @@ __/__/modules/juce_graphics/juce_graphics_Sheenbidi.o: __/__/modules/juce_graphi
 
 # target to build an object file
 __/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.o
 .PHONY : __/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.o
 
 __/__/modules/juce_graphics/juce_graphics_Sheenbidi.i: __/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.i
@@ -731,7 +731,7 @@ __/__/modules/juce_graphics/juce_graphics_Sheenbidi.i: __/__/modules/juce_graphi
 
 # target to preprocess a source file
 __/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.i
 .PHONY : __/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.i
 
 __/__/modules/juce_graphics/juce_graphics_Sheenbidi.s: __/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.s
@@ -739,7 +739,7 @@ __/__/modules/juce_graphics/juce_graphics_Sheenbidi.s: __/__/modules/juce_graphi
 
 # target to generate assembly for a file
 __/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.s
 .PHONY : __/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.s
 
 __/__/modules/juce_gui_basics/juce_gui_basics.o: __/__/modules/juce_gui_basics/juce_gui_basics.mm.o
@@ -747,7 +747,7 @@ __/__/modules/juce_gui_basics/juce_gui_basics.o: __/__/modules/juce_gui_basics/j
 
 # target to build an object file
 __/__/modules/juce_gui_basics/juce_gui_basics.mm.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_gui_basics/juce_gui_basics.mm.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_gui_basics/juce_gui_basics.mm.o
 .PHONY : __/__/modules/juce_gui_basics/juce_gui_basics.mm.o
 
 __/__/modules/juce_gui_basics/juce_gui_basics.i: __/__/modules/juce_gui_basics/juce_gui_basics.mm.i
@@ -755,7 +755,7 @@ __/__/modules/juce_gui_basics/juce_gui_basics.i: __/__/modules/juce_gui_basics/j
 
 # target to preprocess a source file
 __/__/modules/juce_gui_basics/juce_gui_basics.mm.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_gui_basics/juce_gui_basics.mm.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_gui_basics/juce_gui_basics.mm.i
 .PHONY : __/__/modules/juce_gui_basics/juce_gui_basics.mm.i
 
 __/__/modules/juce_gui_basics/juce_gui_basics.s: __/__/modules/juce_gui_basics/juce_gui_basics.mm.s
@@ -763,7 +763,7 @@ __/__/modules/juce_gui_basics/juce_gui_basics.s: __/__/modules/juce_gui_basics/j
 
 # target to generate assembly for a file
 __/__/modules/juce_gui_basics/juce_gui_basics.mm.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_gui_basics/juce_gui_basics.mm.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_gui_basics/juce_gui_basics.mm.s
 .PHONY : __/__/modules/juce_gui_basics/juce_gui_basics.mm.s
 
 __/__/modules/juce_gui_extra/juce_gui_extra.o: __/__/modules/juce_gui_extra/juce_gui_extra.mm.o
@@ -771,7 +771,7 @@ __/__/modules/juce_gui_extra/juce_gui_extra.o: __/__/modules/juce_gui_extra/juce
 
 # target to build an object file
 __/__/modules/juce_gui_extra/juce_gui_extra.mm.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_gui_extra/juce_gui_extra.mm.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_gui_extra/juce_gui_extra.mm.o
 .PHONY : __/__/modules/juce_gui_extra/juce_gui_extra.mm.o
 
 __/__/modules/juce_gui_extra/juce_gui_extra.i: __/__/modules/juce_gui_extra/juce_gui_extra.mm.i
@@ -779,7 +779,7 @@ __/__/modules/juce_gui_extra/juce_gui_extra.i: __/__/modules/juce_gui_extra/juce
 
 # target to preprocess a source file
 __/__/modules/juce_gui_extra/juce_gui_extra.mm.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_gui_extra/juce_gui_extra.mm.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_gui_extra/juce_gui_extra.mm.i
 .PHONY : __/__/modules/juce_gui_extra/juce_gui_extra.mm.i
 
 __/__/modules/juce_gui_extra/juce_gui_extra.s: __/__/modules/juce_gui_extra/juce_gui_extra.mm.s
@@ -787,7 +787,7 @@ __/__/modules/juce_gui_extra/juce_gui_extra.s: __/__/modules/juce_gui_extra/juce
 
 # target to generate assembly for a file
 __/__/modules/juce_gui_extra/juce_gui_extra.mm.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_gui_extra/juce_gui_extra.mm.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_gui_extra/juce_gui_extra.mm.s
 .PHONY : __/__/modules/juce_gui_extra/juce_gui_extra.mm.s
 
 __/__/modules/juce_opengl/juce_opengl.o: __/__/modules/juce_opengl/juce_opengl.mm.o
@@ -795,7 +795,7 @@ __/__/modules/juce_opengl/juce_opengl.o: __/__/modules/juce_opengl/juce_opengl.m
 
 # target to build an object file
 __/__/modules/juce_opengl/juce_opengl.mm.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_opengl/juce_opengl.mm.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_opengl/juce_opengl.mm.o
 .PHONY : __/__/modules/juce_opengl/juce_opengl.mm.o
 
 __/__/modules/juce_opengl/juce_opengl.i: __/__/modules/juce_opengl/juce_opengl.mm.i
@@ -803,7 +803,7 @@ __/__/modules/juce_opengl/juce_opengl.i: __/__/modules/juce_opengl/juce_opengl.m
 
 # target to preprocess a source file
 __/__/modules/juce_opengl/juce_opengl.mm.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_opengl/juce_opengl.mm.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_opengl/juce_opengl.mm.i
 .PHONY : __/__/modules/juce_opengl/juce_opengl.mm.i
 
 __/__/modules/juce_opengl/juce_opengl.s: __/__/modules/juce_opengl/juce_opengl.mm.s
@@ -811,7 +811,7 @@ __/__/modules/juce_opengl/juce_opengl.s: __/__/modules/juce_opengl/juce_opengl.m
 
 # target to generate assembly for a file
 __/__/modules/juce_opengl/juce_opengl.mm.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_opengl/juce_opengl.mm.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/__/__/modules/juce_opengl/juce_opengl.mm.s
 .PHONY : __/__/modules/juce_opengl/juce_opengl.mm.s
 
 juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData1.o: juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData1.cpp.o
@@ -819,7 +819,7 @@ juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData1.o: juce_binaryda
 
 # target to build an object file
 juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData1.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData1.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData1.cpp.o
 .PHONY : juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData1.cpp.o
 
 juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData1.i: juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData1.cpp.i
@@ -827,7 +827,7 @@ juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData1.i: juce_binaryda
 
 # target to preprocess a source file
 juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData1.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData1.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData1.cpp.i
 .PHONY : juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData1.cpp.i
 
 juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData1.s: juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData1.cpp.s
@@ -835,7 +835,7 @@ juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData1.s: juce_binaryda
 
 # target to generate assembly for a file
 juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData1.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData1.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData1.cpp.s
 .PHONY : juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData1.cpp.s
 
 juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData2.o: juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData2.cpp.o
@@ -843,7 +843,7 @@ juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData2.o: juce_binaryda
 
 # target to build an object file
 juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData2.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData2.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData2.cpp.o
 .PHONY : juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData2.cpp.o
 
 juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData2.i: juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData2.cpp.i
@@ -851,7 +851,7 @@ juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData2.i: juce_binaryda
 
 # target to preprocess a source file
 juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData2.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData2.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData2.cpp.i
 .PHONY : juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData2.cpp.i
 
 juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData2.s: juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData2.cpp.s
@@ -859,7 +859,7 @@ juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData2.s: juce_binaryda
 
 # target to generate assembly for a file
 juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData2.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData2.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData2.cpp.s
 .PHONY : juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData2.cpp.s
 
 juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData3.o: juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData3.cpp.o
@@ -867,7 +867,7 @@ juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData3.o: juce_binaryda
 
 # target to build an object file
 juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData3.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData3.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData3.cpp.o
 .PHONY : juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData3.cpp.o
 
 juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData3.i: juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData3.cpp.i
@@ -875,7 +875,7 @@ juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData3.i: juce_binaryda
 
 # target to preprocess a source file
 juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData3.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData3.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData3.cpp.i
 .PHONY : juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData3.cpp.i
 
 juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData3.s: juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData3.cpp.s
@@ -883,7 +883,7 @@ juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData3.s: juce_binaryda
 
 # target to generate assembly for a file
 juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData3.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData3.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData3.cpp.s
 .PHONY : juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData3.cpp.s
 
 juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData4.o: juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData4.cpp.o
@@ -891,7 +891,7 @@ juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData4.o: juce_binaryda
 
 # target to build an object file
 juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData4.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData4.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData4.cpp.o
 .PHONY : juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData4.cpp.o
 
 juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData4.i: juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData4.cpp.i
@@ -899,7 +899,7 @@ juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData4.i: juce_binaryda
 
 # target to preprocess a source file
 juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData4.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData4.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData4.cpp.i
 .PHONY : juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData4.cpp.i
 
 juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData4.s: juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData4.cpp.s
@@ -907,7 +907,7 @@ juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData4.s: juce_binaryda
 
 # target to generate assembly for a file
 juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData4.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData4.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData4.cpp.s
 .PHONY : juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData4.cpp.s
 
 juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData5.o: juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData5.cpp.o
@@ -915,7 +915,7 @@ juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData5.o: juce_binaryda
 
 # target to build an object file
 juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData5.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData5.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData5.cpp.o
 .PHONY : juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData5.cpp.o
 
 juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData5.i: juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData5.cpp.i
@@ -923,7 +923,7 @@ juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData5.i: juce_binaryda
 
 # target to preprocess a source file
 juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData5.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData5.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData5.cpp.i
 .PHONY : juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData5.cpp.i
 
 juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData5.s: juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData5.cpp.s
@@ -931,7 +931,7 @@ juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData5.s: juce_binaryda
 
 # target to generate assembly for a file
 juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData5.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData5.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData5.cpp.s
 .PHONY : juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData5.cpp.s
 
 juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData6.o: juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData6.cpp.o
@@ -939,7 +939,7 @@ juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData6.o: juce_binaryda
 
 # target to build an object file
 juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData6.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData6.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData6.cpp.o
 .PHONY : juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData6.cpp.o
 
 juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData6.i: juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData6.cpp.i
@@ -947,7 +947,7 @@ juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData6.i: juce_binaryda
 
 # target to preprocess a source file
 juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData6.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData6.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData6.cpp.i
 .PHONY : juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData6.cpp.i
 
 juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData6.s: juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData6.cpp.s
@@ -955,7 +955,7 @@ juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData6.s: juce_binaryda
 
 # target to generate assembly for a file
 juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData6.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData6.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData6.cpp.s
 .PHONY : juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData6.cpp.s
 
 # Help Target
@@ -1079,7 +1079,7 @@ help:
 # No rule that depends on this can have commands that come from listfiles
 # because they might be regenerated.
 cmake_check_build_system:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -P /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles/VerifyGlobs.cmake
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -P /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles/VerifyGlobs.cmake
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
 .PHONY : cmake_check_build_system
 

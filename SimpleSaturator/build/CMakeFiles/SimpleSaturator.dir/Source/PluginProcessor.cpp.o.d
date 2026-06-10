@@ -1,7 +1,7 @@
 CMakeFiles/SimpleSaturator.dir/Source/PluginProcessor.cpp.o: \
-  /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/Source/PluginProcessor.cpp \
-  /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/Source/PluginProcessor.h \
-  /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/SimpleSaturator_artefacts/JuceLibraryCode/JuceHeader.h \
+  /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/Source/PluginProcessor.cpp \
+  /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/Source/PluginProcessor.h \
+  /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/SimpleSaturator_artefacts/JuceLibraryCode/JuceHeader.h \
   /Users/dessy/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client.h \
   /Users/dessy/JUCE/modules/juce_gui_basics/juce_gui_basics.h \
   /Users/dessy/JUCE/modules/juce_graphics/juce_graphics.h \
@@ -1426,4 +1426,4 @@ CMakeFiles/SimpleSaturator.dir/Source/PluginProcessor.cpp.o: \
   /Users/dessy/JUCE/modules/juce_dsp/widgets/juce_Limiter.h \
   /Users/dessy/JUCE/modules/juce_dsp/widgets/juce_Phaser.h \
   /Users/dessy/JUCE/modules/juce_dsp/widgets/juce_Chorus.h \
-  /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/Source/PluginEditor.h
+  /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/Source/PluginEditor.h

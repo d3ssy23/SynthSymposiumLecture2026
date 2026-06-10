@@ -9,8 +9,8 @@ set(CMAKE_DEPENDS_LANGUAGES
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/Users/dessy/JUCE/modules/juce_graphics/juce_graphics_Sheenbidi.c" "CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_graphics/juce_graphics_Sheenbidi.c.o" "gcc" "CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_graphics/juce_graphics_Sheenbidi.c.o.d"
-  "/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/Source/PluginEditor.cpp" "CMakeFiles/SimpleSaturator.dir/Source/PluginEditor.cpp.o" "gcc" "CMakeFiles/SimpleSaturator.dir/Source/PluginEditor.cpp.o.d"
-  "/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/Source/PluginProcessor.cpp" "CMakeFiles/SimpleSaturator.dir/Source/PluginProcessor.cpp.o" "gcc" "CMakeFiles/SimpleSaturator.dir/Source/PluginProcessor.cpp.o.d"
+  "/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/Source/PluginEditor.cpp" "CMakeFiles/SimpleSaturator.dir/Source/PluginEditor.cpp.o" "gcc" "CMakeFiles/SimpleSaturator.dir/Source/PluginEditor.cpp.o.d"
+  "/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/Source/PluginProcessor.cpp" "CMakeFiles/SimpleSaturator.dir/Source/PluginProcessor.cpp.o" "gcc" "CMakeFiles/SimpleSaturator.dir/Source/PluginProcessor.cpp.o.d"
   "/Users/dessy/JUCE/modules/juce_audio_basics/juce_audio_basics.mm" "CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_basics/juce_audio_basics.mm.o" "gcc" "CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_basics/juce_audio_basics.mm.o.d"
   "/Users/dessy/JUCE/modules/juce_audio_devices/juce_audio_devices.mm" "CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_devices/juce_audio_devices.mm.o" "gcc" "CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_devices/juce_audio_devices.mm.o.d"
   "/Users/dessy/JUCE/modules/juce_audio_formats/juce_audio_formats.mm" "CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_formats/juce_audio_formats.mm.o" "gcc" "CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_formats/juce_audio_formats.mm.o.d"

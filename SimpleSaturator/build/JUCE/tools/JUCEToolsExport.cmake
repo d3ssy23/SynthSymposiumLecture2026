@@ -52,7 +52,7 @@ add_executable(juce_tools::juceaide IMPORTED)
 # Import target "juce_tools::juceaide" for configuration "Custom"
 set_property(TARGET juce_tools::juceaide APPEND PROPERTY IMPORTED_CONFIGURATIONS CUSTOM)
 set_target_properties(juce_tools::juceaide PROPERTIES
-  IMPORTED_LOCATION_CUSTOM "/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/JUCE/tools/extras/Build/juceaide/juceaide_artefacts/Custom/juceaide"
+  IMPORTED_LOCATION_CUSTOM "/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/JUCE/tools/extras/Build/juceaide/juceaide_artefacts/Custom/juceaide"
   )
 
 # This file does not depend on other imported targets which have

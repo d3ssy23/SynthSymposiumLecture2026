@@ -1,6 +1,6 @@
 extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/HostStartup.cpp.o: \
   /Users/dessy/JUCE/extras/AudioPluginHost/Source/HostStartup.cpp \
-  /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/extras/AudioPluginHost/AudioPluginHost_artefacts/JuceLibraryCode/JuceHeader.h \
+  /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/extras/AudioPluginHost/AudioPluginHost_artefacts/JuceLibraryCode/JuceHeader.h \
   /Users/dessy/JUCE/modules/juce_audio_utils/juce_audio_utils.h \
   /Users/dessy/JUCE/modules/juce_gui_basics/juce_gui_basics.h \
   /Users/dessy/JUCE/modules/juce_graphics/juce_graphics.h \
@@ -1447,7 +1447,7 @@ extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/Source/HostStartup.cpp.o: 
   /Users/dessy/JUCE/modules/juce_opengl/opengl/juce_OpenGLShaderProgram.h \
   /Users/dessy/JUCE/modules/juce_opengl/opengl/juce_OpenGLTexture.h \
   /Users/dessy/JUCE/modules/juce_opengl/utils/juce_OpenGLAppComponent.h \
-  /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/extras/AudioPluginHost/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData.h \
+  /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/extras/AudioPluginHost/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData.h \
   /Users/dessy/JUCE/extras/AudioPluginHost/Source/UI/MainHostWindow.h \
   /Users/dessy/JUCE/extras/AudioPluginHost/Source/UI/../Plugins/PluginGraph.h \
   /Users/dessy/JUCE/extras/AudioPluginHost/Source/UI/../Plugins/../UI/PluginWindow.h \

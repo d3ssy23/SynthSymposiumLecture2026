@@ -53,10 +53,10 @@ RM = /opt/homebrew/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator
+CMAKE_SOURCE_DIR = /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build
+CMAKE_BINARY_DIR = /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build
 
 # Utility rule file for SimpleSaturator_All.
 
@@ -81,6 +81,6 @@ CMakeFiles/SimpleSaturator_All.dir/clean:
 .PHONY : CMakeFiles/SimpleSaturator_All.dir/clean
 
 CMakeFiles/SimpleSaturator_All.dir/depend:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles/SimpleSaturator_All.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles/SimpleSaturator_All.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/SimpleSaturator_All.dir/depend
 

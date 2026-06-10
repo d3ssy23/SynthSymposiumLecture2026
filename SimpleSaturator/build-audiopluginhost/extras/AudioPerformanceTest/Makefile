@@ -60,7 +60,7 @@ EQUALS = =
 CMAKE_SOURCE_DIR = /Users/dessy/JUCE
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost
+CMAKE_BINARY_DIR = /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -132,14 +132,14 @@ install/strip/fast: preinstall/fast
 
 # The main all target
 all: cmake_check_build_system
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/extras/AudioPerformanceTest//CMakeFiles/progress.marks
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/AudioPerformanceTest/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles 0
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/extras/AudioPerformanceTest//CMakeFiles/progress.marks
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/AudioPerformanceTest/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
 clean:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/AudioPerformanceTest/clean
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/AudioPerformanceTest/clean
 .PHONY : clean
 
 # The main clean target
@@ -148,23 +148,23 @@ clean/fast: clean
 
 # Prepare targets for installation.
 preinstall: all
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/AudioPerformanceTest/preinstall
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/AudioPerformanceTest/preinstall
 .PHONY : preinstall
 
 # Prepare targets for installation.
 preinstall/fast:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/AudioPerformanceTest/preinstall
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/AudioPerformanceTest/preinstall
 .PHONY : preinstall/fast
 
 # clear depends
 depend:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -P /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles/VerifyGlobs.cmake
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -P /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles/VerifyGlobs.cmake
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
 .PHONY : depend
 
 # Convenience name for target.
 extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/rule:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/rule
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/rule
 .PHONY : extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/rule
 
 # Convenience name for target.
@@ -173,7 +173,7 @@ AudioPerformanceTest: extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTes
 
 # fast build rule for target.
 AudioPerformanceTest/fast:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build
 .PHONY : AudioPerformanceTest/fast
 
 Source/Main.o: Source/Main.cpp.o
@@ -181,7 +181,7 @@ Source/Main.o: Source/Main.cpp.o
 
 # target to build an object file
 Source/Main.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/Source/Main.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/Source/Main.cpp.o
 .PHONY : Source/Main.cpp.o
 
 Source/Main.i: Source/Main.cpp.i
@@ -189,7 +189,7 @@ Source/Main.i: Source/Main.cpp.i
 
 # target to preprocess a source file
 Source/Main.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/Source/Main.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/Source/Main.cpp.i
 .PHONY : Source/Main.cpp.i
 
 Source/Main.s: Source/Main.cpp.s
@@ -197,7 +197,7 @@ Source/Main.s: Source/Main.cpp.s
 
 # target to generate assembly for a file
 Source/Main.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/Source/Main.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/Source/Main.cpp.s
 .PHONY : Source/Main.cpp.s
 
 __/__/modules/juce_audio_basics/juce_audio_basics.o: __/__/modules/juce_audio_basics/juce_audio_basics.mm.o
@@ -205,7 +205,7 @@ __/__/modules/juce_audio_basics/juce_audio_basics.o: __/__/modules/juce_audio_ba
 
 # target to build an object file
 __/__/modules/juce_audio_basics/juce_audio_basics.mm.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_audio_basics/juce_audio_basics.mm.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_audio_basics/juce_audio_basics.mm.o
 .PHONY : __/__/modules/juce_audio_basics/juce_audio_basics.mm.o
 
 __/__/modules/juce_audio_basics/juce_audio_basics.i: __/__/modules/juce_audio_basics/juce_audio_basics.mm.i
@@ -213,7 +213,7 @@ __/__/modules/juce_audio_basics/juce_audio_basics.i: __/__/modules/juce_audio_ba
 
 # target to preprocess a source file
 __/__/modules/juce_audio_basics/juce_audio_basics.mm.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_audio_basics/juce_audio_basics.mm.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_audio_basics/juce_audio_basics.mm.i
 .PHONY : __/__/modules/juce_audio_basics/juce_audio_basics.mm.i
 
 __/__/modules/juce_audio_basics/juce_audio_basics.s: __/__/modules/juce_audio_basics/juce_audio_basics.mm.s
@@ -221,7 +221,7 @@ __/__/modules/juce_audio_basics/juce_audio_basics.s: __/__/modules/juce_audio_ba
 
 # target to generate assembly for a file
 __/__/modules/juce_audio_basics/juce_audio_basics.mm.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_audio_basics/juce_audio_basics.mm.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_audio_basics/juce_audio_basics.mm.s
 .PHONY : __/__/modules/juce_audio_basics/juce_audio_basics.mm.s
 
 __/__/modules/juce_audio_devices/juce_audio_devices.o: __/__/modules/juce_audio_devices/juce_audio_devices.mm.o
@@ -229,7 +229,7 @@ __/__/modules/juce_audio_devices/juce_audio_devices.o: __/__/modules/juce_audio_
 
 # target to build an object file
 __/__/modules/juce_audio_devices/juce_audio_devices.mm.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_audio_devices/juce_audio_devices.mm.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_audio_devices/juce_audio_devices.mm.o
 .PHONY : __/__/modules/juce_audio_devices/juce_audio_devices.mm.o
 
 __/__/modules/juce_audio_devices/juce_audio_devices.i: __/__/modules/juce_audio_devices/juce_audio_devices.mm.i
@@ -237,7 +237,7 @@ __/__/modules/juce_audio_devices/juce_audio_devices.i: __/__/modules/juce_audio_
 
 # target to preprocess a source file
 __/__/modules/juce_audio_devices/juce_audio_devices.mm.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_audio_devices/juce_audio_devices.mm.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_audio_devices/juce_audio_devices.mm.i
 .PHONY : __/__/modules/juce_audio_devices/juce_audio_devices.mm.i
 
 __/__/modules/juce_audio_devices/juce_audio_devices.s: __/__/modules/juce_audio_devices/juce_audio_devices.mm.s
@@ -245,7 +245,7 @@ __/__/modules/juce_audio_devices/juce_audio_devices.s: __/__/modules/juce_audio_
 
 # target to generate assembly for a file
 __/__/modules/juce_audio_devices/juce_audio_devices.mm.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_audio_devices/juce_audio_devices.mm.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_audio_devices/juce_audio_devices.mm.s
 .PHONY : __/__/modules/juce_audio_devices/juce_audio_devices.mm.s
 
 __/__/modules/juce_audio_formats/juce_audio_formats.o: __/__/modules/juce_audio_formats/juce_audio_formats.mm.o
@@ -253,7 +253,7 @@ __/__/modules/juce_audio_formats/juce_audio_formats.o: __/__/modules/juce_audio_
 
 # target to build an object file
 __/__/modules/juce_audio_formats/juce_audio_formats.mm.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_audio_formats/juce_audio_formats.mm.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_audio_formats/juce_audio_formats.mm.o
 .PHONY : __/__/modules/juce_audio_formats/juce_audio_formats.mm.o
 
 __/__/modules/juce_audio_formats/juce_audio_formats.i: __/__/modules/juce_audio_formats/juce_audio_formats.mm.i
@@ -261,7 +261,7 @@ __/__/modules/juce_audio_formats/juce_audio_formats.i: __/__/modules/juce_audio_
 
 # target to preprocess a source file
 __/__/modules/juce_audio_formats/juce_audio_formats.mm.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_audio_formats/juce_audio_formats.mm.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_audio_formats/juce_audio_formats.mm.i
 .PHONY : __/__/modules/juce_audio_formats/juce_audio_formats.mm.i
 
 __/__/modules/juce_audio_formats/juce_audio_formats.s: __/__/modules/juce_audio_formats/juce_audio_formats.mm.s
@@ -269,7 +269,7 @@ __/__/modules/juce_audio_formats/juce_audio_formats.s: __/__/modules/juce_audio_
 
 # target to generate assembly for a file
 __/__/modules/juce_audio_formats/juce_audio_formats.mm.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_audio_formats/juce_audio_formats.mm.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_audio_formats/juce_audio_formats.mm.s
 .PHONY : __/__/modules/juce_audio_formats/juce_audio_formats.mm.s
 
 __/__/modules/juce_audio_processors/juce_audio_processors.o: __/__/modules/juce_audio_processors/juce_audio_processors.mm.o
@@ -277,7 +277,7 @@ __/__/modules/juce_audio_processors/juce_audio_processors.o: __/__/modules/juce_
 
 # target to build an object file
 __/__/modules/juce_audio_processors/juce_audio_processors.mm.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_audio_processors/juce_audio_processors.mm.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_audio_processors/juce_audio_processors.mm.o
 .PHONY : __/__/modules/juce_audio_processors/juce_audio_processors.mm.o
 
 __/__/modules/juce_audio_processors/juce_audio_processors.i: __/__/modules/juce_audio_processors/juce_audio_processors.mm.i
@@ -285,7 +285,7 @@ __/__/modules/juce_audio_processors/juce_audio_processors.i: __/__/modules/juce_
 
 # target to preprocess a source file
 __/__/modules/juce_audio_processors/juce_audio_processors.mm.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_audio_processors/juce_audio_processors.mm.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_audio_processors/juce_audio_processors.mm.i
 .PHONY : __/__/modules/juce_audio_processors/juce_audio_processors.mm.i
 
 __/__/modules/juce_audio_processors/juce_audio_processors.s: __/__/modules/juce_audio_processors/juce_audio_processors.mm.s
@@ -293,7 +293,7 @@ __/__/modules/juce_audio_processors/juce_audio_processors.s: __/__/modules/juce_
 
 # target to generate assembly for a file
 __/__/modules/juce_audio_processors/juce_audio_processors.mm.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_audio_processors/juce_audio_processors.mm.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_audio_processors/juce_audio_processors.mm.s
 .PHONY : __/__/modules/juce_audio_processors/juce_audio_processors.mm.s
 
 __/__/modules/juce_audio_processors/juce_audio_processors_ara.o: __/__/modules/juce_audio_processors/juce_audio_processors_ara.cpp.o
@@ -301,7 +301,7 @@ __/__/modules/juce_audio_processors/juce_audio_processors_ara.o: __/__/modules/j
 
 # target to build an object file
 __/__/modules/juce_audio_processors/juce_audio_processors_ara.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_audio_processors/juce_audio_processors_ara.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_audio_processors/juce_audio_processors_ara.cpp.o
 .PHONY : __/__/modules/juce_audio_processors/juce_audio_processors_ara.cpp.o
 
 __/__/modules/juce_audio_processors/juce_audio_processors_ara.i: __/__/modules/juce_audio_processors/juce_audio_processors_ara.cpp.i
@@ -309,7 +309,7 @@ __/__/modules/juce_audio_processors/juce_audio_processors_ara.i: __/__/modules/j
 
 # target to preprocess a source file
 __/__/modules/juce_audio_processors/juce_audio_processors_ara.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_audio_processors/juce_audio_processors_ara.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_audio_processors/juce_audio_processors_ara.cpp.i
 .PHONY : __/__/modules/juce_audio_processors/juce_audio_processors_ara.cpp.i
 
 __/__/modules/juce_audio_processors/juce_audio_processors_ara.s: __/__/modules/juce_audio_processors/juce_audio_processors_ara.cpp.s
@@ -317,7 +317,7 @@ __/__/modules/juce_audio_processors/juce_audio_processors_ara.s: __/__/modules/j
 
 # target to generate assembly for a file
 __/__/modules/juce_audio_processors/juce_audio_processors_ara.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_audio_processors/juce_audio_processors_ara.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_audio_processors/juce_audio_processors_ara.cpp.s
 .PHONY : __/__/modules/juce_audio_processors/juce_audio_processors_ara.cpp.s
 
 __/__/modules/juce_audio_processors/juce_audio_processors_lv2_libs.o: __/__/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.o
@@ -325,7 +325,7 @@ __/__/modules/juce_audio_processors/juce_audio_processors_lv2_libs.o: __/__/modu
 
 # target to build an object file
 __/__/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.o
 .PHONY : __/__/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.o
 
 __/__/modules/juce_audio_processors/juce_audio_processors_lv2_libs.i: __/__/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.i
@@ -333,7 +333,7 @@ __/__/modules/juce_audio_processors/juce_audio_processors_lv2_libs.i: __/__/modu
 
 # target to preprocess a source file
 __/__/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.i
 .PHONY : __/__/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.i
 
 __/__/modules/juce_audio_processors/juce_audio_processors_lv2_libs.s: __/__/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.s
@@ -341,7 +341,7 @@ __/__/modules/juce_audio_processors/juce_audio_processors_lv2_libs.s: __/__/modu
 
 # target to generate assembly for a file
 __/__/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.s
 .PHONY : __/__/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.s
 
 __/__/modules/juce_audio_utils/juce_audio_utils.o: __/__/modules/juce_audio_utils/juce_audio_utils.mm.o
@@ -349,7 +349,7 @@ __/__/modules/juce_audio_utils/juce_audio_utils.o: __/__/modules/juce_audio_util
 
 # target to build an object file
 __/__/modules/juce_audio_utils/juce_audio_utils.mm.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_audio_utils/juce_audio_utils.mm.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_audio_utils/juce_audio_utils.mm.o
 .PHONY : __/__/modules/juce_audio_utils/juce_audio_utils.mm.o
 
 __/__/modules/juce_audio_utils/juce_audio_utils.i: __/__/modules/juce_audio_utils/juce_audio_utils.mm.i
@@ -357,7 +357,7 @@ __/__/modules/juce_audio_utils/juce_audio_utils.i: __/__/modules/juce_audio_util
 
 # target to preprocess a source file
 __/__/modules/juce_audio_utils/juce_audio_utils.mm.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_audio_utils/juce_audio_utils.mm.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_audio_utils/juce_audio_utils.mm.i
 .PHONY : __/__/modules/juce_audio_utils/juce_audio_utils.mm.i
 
 __/__/modules/juce_audio_utils/juce_audio_utils.s: __/__/modules/juce_audio_utils/juce_audio_utils.mm.s
@@ -365,7 +365,7 @@ __/__/modules/juce_audio_utils/juce_audio_utils.s: __/__/modules/juce_audio_util
 
 # target to generate assembly for a file
 __/__/modules/juce_audio_utils/juce_audio_utils.mm.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_audio_utils/juce_audio_utils.mm.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_audio_utils/juce_audio_utils.mm.s
 .PHONY : __/__/modules/juce_audio_utils/juce_audio_utils.mm.s
 
 __/__/modules/juce_core/juce_core.o: __/__/modules/juce_core/juce_core.mm.o
@@ -373,7 +373,7 @@ __/__/modules/juce_core/juce_core.o: __/__/modules/juce_core/juce_core.mm.o
 
 # target to build an object file
 __/__/modules/juce_core/juce_core.mm.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_core/juce_core.mm.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_core/juce_core.mm.o
 .PHONY : __/__/modules/juce_core/juce_core.mm.o
 
 __/__/modules/juce_core/juce_core.i: __/__/modules/juce_core/juce_core.mm.i
@@ -381,7 +381,7 @@ __/__/modules/juce_core/juce_core.i: __/__/modules/juce_core/juce_core.mm.i
 
 # target to preprocess a source file
 __/__/modules/juce_core/juce_core.mm.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_core/juce_core.mm.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_core/juce_core.mm.i
 .PHONY : __/__/modules/juce_core/juce_core.mm.i
 
 __/__/modules/juce_core/juce_core.s: __/__/modules/juce_core/juce_core.mm.s
@@ -389,7 +389,7 @@ __/__/modules/juce_core/juce_core.s: __/__/modules/juce_core/juce_core.mm.s
 
 # target to generate assembly for a file
 __/__/modules/juce_core/juce_core.mm.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_core/juce_core.mm.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_core/juce_core.mm.s
 .PHONY : __/__/modules/juce_core/juce_core.mm.s
 
 __/__/modules/juce_core/juce_core_CompilationTime.o: __/__/modules/juce_core/juce_core_CompilationTime.cpp.o
@@ -397,7 +397,7 @@ __/__/modules/juce_core/juce_core_CompilationTime.o: __/__/modules/juce_core/juc
 
 # target to build an object file
 __/__/modules/juce_core/juce_core_CompilationTime.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_core/juce_core_CompilationTime.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_core/juce_core_CompilationTime.cpp.o
 .PHONY : __/__/modules/juce_core/juce_core_CompilationTime.cpp.o
 
 __/__/modules/juce_core/juce_core_CompilationTime.i: __/__/modules/juce_core/juce_core_CompilationTime.cpp.i
@@ -405,7 +405,7 @@ __/__/modules/juce_core/juce_core_CompilationTime.i: __/__/modules/juce_core/juc
 
 # target to preprocess a source file
 __/__/modules/juce_core/juce_core_CompilationTime.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_core/juce_core_CompilationTime.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_core/juce_core_CompilationTime.cpp.i
 .PHONY : __/__/modules/juce_core/juce_core_CompilationTime.cpp.i
 
 __/__/modules/juce_core/juce_core_CompilationTime.s: __/__/modules/juce_core/juce_core_CompilationTime.cpp.s
@@ -413,7 +413,7 @@ __/__/modules/juce_core/juce_core_CompilationTime.s: __/__/modules/juce_core/juc
 
 # target to generate assembly for a file
 __/__/modules/juce_core/juce_core_CompilationTime.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_core/juce_core_CompilationTime.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_core/juce_core_CompilationTime.cpp.s
 .PHONY : __/__/modules/juce_core/juce_core_CompilationTime.cpp.s
 
 __/__/modules/juce_data_structures/juce_data_structures.o: __/__/modules/juce_data_structures/juce_data_structures.mm.o
@@ -421,7 +421,7 @@ __/__/modules/juce_data_structures/juce_data_structures.o: __/__/modules/juce_da
 
 # target to build an object file
 __/__/modules/juce_data_structures/juce_data_structures.mm.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_data_structures/juce_data_structures.mm.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_data_structures/juce_data_structures.mm.o
 .PHONY : __/__/modules/juce_data_structures/juce_data_structures.mm.o
 
 __/__/modules/juce_data_structures/juce_data_structures.i: __/__/modules/juce_data_structures/juce_data_structures.mm.i
@@ -429,7 +429,7 @@ __/__/modules/juce_data_structures/juce_data_structures.i: __/__/modules/juce_da
 
 # target to preprocess a source file
 __/__/modules/juce_data_structures/juce_data_structures.mm.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_data_structures/juce_data_structures.mm.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_data_structures/juce_data_structures.mm.i
 .PHONY : __/__/modules/juce_data_structures/juce_data_structures.mm.i
 
 __/__/modules/juce_data_structures/juce_data_structures.s: __/__/modules/juce_data_structures/juce_data_structures.mm.s
@@ -437,7 +437,7 @@ __/__/modules/juce_data_structures/juce_data_structures.s: __/__/modules/juce_da
 
 # target to generate assembly for a file
 __/__/modules/juce_data_structures/juce_data_structures.mm.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_data_structures/juce_data_structures.mm.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_data_structures/juce_data_structures.mm.s
 .PHONY : __/__/modules/juce_data_structures/juce_data_structures.mm.s
 
 __/__/modules/juce_events/juce_events.o: __/__/modules/juce_events/juce_events.mm.o
@@ -445,7 +445,7 @@ __/__/modules/juce_events/juce_events.o: __/__/modules/juce_events/juce_events.m
 
 # target to build an object file
 __/__/modules/juce_events/juce_events.mm.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_events/juce_events.mm.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_events/juce_events.mm.o
 .PHONY : __/__/modules/juce_events/juce_events.mm.o
 
 __/__/modules/juce_events/juce_events.i: __/__/modules/juce_events/juce_events.mm.i
@@ -453,7 +453,7 @@ __/__/modules/juce_events/juce_events.i: __/__/modules/juce_events/juce_events.m
 
 # target to preprocess a source file
 __/__/modules/juce_events/juce_events.mm.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_events/juce_events.mm.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_events/juce_events.mm.i
 .PHONY : __/__/modules/juce_events/juce_events.mm.i
 
 __/__/modules/juce_events/juce_events.s: __/__/modules/juce_events/juce_events.mm.s
@@ -461,7 +461,7 @@ __/__/modules/juce_events/juce_events.s: __/__/modules/juce_events/juce_events.m
 
 # target to generate assembly for a file
 __/__/modules/juce_events/juce_events.mm.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_events/juce_events.mm.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_events/juce_events.mm.s
 .PHONY : __/__/modules/juce_events/juce_events.mm.s
 
 __/__/modules/juce_graphics/juce_graphics.o: __/__/modules/juce_graphics/juce_graphics.mm.o
@@ -469,7 +469,7 @@ __/__/modules/juce_graphics/juce_graphics.o: __/__/modules/juce_graphics/juce_gr
 
 # target to build an object file
 __/__/modules/juce_graphics/juce_graphics.mm.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_graphics/juce_graphics.mm.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_graphics/juce_graphics.mm.o
 .PHONY : __/__/modules/juce_graphics/juce_graphics.mm.o
 
 __/__/modules/juce_graphics/juce_graphics.i: __/__/modules/juce_graphics/juce_graphics.mm.i
@@ -477,7 +477,7 @@ __/__/modules/juce_graphics/juce_graphics.i: __/__/modules/juce_graphics/juce_gr
 
 # target to preprocess a source file
 __/__/modules/juce_graphics/juce_graphics.mm.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_graphics/juce_graphics.mm.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_graphics/juce_graphics.mm.i
 .PHONY : __/__/modules/juce_graphics/juce_graphics.mm.i
 
 __/__/modules/juce_graphics/juce_graphics.s: __/__/modules/juce_graphics/juce_graphics.mm.s
@@ -485,7 +485,7 @@ __/__/modules/juce_graphics/juce_graphics.s: __/__/modules/juce_graphics/juce_gr
 
 # target to generate assembly for a file
 __/__/modules/juce_graphics/juce_graphics.mm.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_graphics/juce_graphics.mm.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_graphics/juce_graphics.mm.s
 .PHONY : __/__/modules/juce_graphics/juce_graphics.mm.s
 
 __/__/modules/juce_graphics/juce_graphics_Harfbuzz.o: __/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.o
@@ -493,7 +493,7 @@ __/__/modules/juce_graphics/juce_graphics_Harfbuzz.o: __/__/modules/juce_graphic
 
 # target to build an object file
 __/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.o
 .PHONY : __/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.o
 
 __/__/modules/juce_graphics/juce_graphics_Harfbuzz.i: __/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.i
@@ -501,7 +501,7 @@ __/__/modules/juce_graphics/juce_graphics_Harfbuzz.i: __/__/modules/juce_graphic
 
 # target to preprocess a source file
 __/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.i
 .PHONY : __/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.i
 
 __/__/modules/juce_graphics/juce_graphics_Harfbuzz.s: __/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.s
@@ -509,7 +509,7 @@ __/__/modules/juce_graphics/juce_graphics_Harfbuzz.s: __/__/modules/juce_graphic
 
 # target to generate assembly for a file
 __/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.s
 .PHONY : __/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.s
 
 __/__/modules/juce_graphics/juce_graphics_Sheenbidi.o: __/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.o
@@ -517,7 +517,7 @@ __/__/modules/juce_graphics/juce_graphics_Sheenbidi.o: __/__/modules/juce_graphi
 
 # target to build an object file
 __/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.o
 .PHONY : __/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.o
 
 __/__/modules/juce_graphics/juce_graphics_Sheenbidi.i: __/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.i
@@ -525,7 +525,7 @@ __/__/modules/juce_graphics/juce_graphics_Sheenbidi.i: __/__/modules/juce_graphi
 
 # target to preprocess a source file
 __/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.i
 .PHONY : __/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.i
 
 __/__/modules/juce_graphics/juce_graphics_Sheenbidi.s: __/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.s
@@ -533,7 +533,7 @@ __/__/modules/juce_graphics/juce_graphics_Sheenbidi.s: __/__/modules/juce_graphi
 
 # target to generate assembly for a file
 __/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.s
 .PHONY : __/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.s
 
 __/__/modules/juce_gui_basics/juce_gui_basics.o: __/__/modules/juce_gui_basics/juce_gui_basics.mm.o
@@ -541,7 +541,7 @@ __/__/modules/juce_gui_basics/juce_gui_basics.o: __/__/modules/juce_gui_basics/j
 
 # target to build an object file
 __/__/modules/juce_gui_basics/juce_gui_basics.mm.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_gui_basics/juce_gui_basics.mm.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_gui_basics/juce_gui_basics.mm.o
 .PHONY : __/__/modules/juce_gui_basics/juce_gui_basics.mm.o
 
 __/__/modules/juce_gui_basics/juce_gui_basics.i: __/__/modules/juce_gui_basics/juce_gui_basics.mm.i
@@ -549,7 +549,7 @@ __/__/modules/juce_gui_basics/juce_gui_basics.i: __/__/modules/juce_gui_basics/j
 
 # target to preprocess a source file
 __/__/modules/juce_gui_basics/juce_gui_basics.mm.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_gui_basics/juce_gui_basics.mm.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_gui_basics/juce_gui_basics.mm.i
 .PHONY : __/__/modules/juce_gui_basics/juce_gui_basics.mm.i
 
 __/__/modules/juce_gui_basics/juce_gui_basics.s: __/__/modules/juce_gui_basics/juce_gui_basics.mm.s
@@ -557,7 +557,7 @@ __/__/modules/juce_gui_basics/juce_gui_basics.s: __/__/modules/juce_gui_basics/j
 
 # target to generate assembly for a file
 __/__/modules/juce_gui_basics/juce_gui_basics.mm.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_gui_basics/juce_gui_basics.mm.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_gui_basics/juce_gui_basics.mm.s
 .PHONY : __/__/modules/juce_gui_basics/juce_gui_basics.mm.s
 
 __/__/modules/juce_gui_extra/juce_gui_extra.o: __/__/modules/juce_gui_extra/juce_gui_extra.mm.o
@@ -565,7 +565,7 @@ __/__/modules/juce_gui_extra/juce_gui_extra.o: __/__/modules/juce_gui_extra/juce
 
 # target to build an object file
 __/__/modules/juce_gui_extra/juce_gui_extra.mm.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_gui_extra/juce_gui_extra.mm.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_gui_extra/juce_gui_extra.mm.o
 .PHONY : __/__/modules/juce_gui_extra/juce_gui_extra.mm.o
 
 __/__/modules/juce_gui_extra/juce_gui_extra.i: __/__/modules/juce_gui_extra/juce_gui_extra.mm.i
@@ -573,7 +573,7 @@ __/__/modules/juce_gui_extra/juce_gui_extra.i: __/__/modules/juce_gui_extra/juce
 
 # target to preprocess a source file
 __/__/modules/juce_gui_extra/juce_gui_extra.mm.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_gui_extra/juce_gui_extra.mm.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_gui_extra/juce_gui_extra.mm.i
 .PHONY : __/__/modules/juce_gui_extra/juce_gui_extra.mm.i
 
 __/__/modules/juce_gui_extra/juce_gui_extra.s: __/__/modules/juce_gui_extra/juce_gui_extra.mm.s
@@ -581,7 +581,7 @@ __/__/modules/juce_gui_extra/juce_gui_extra.s: __/__/modules/juce_gui_extra/juce
 
 # target to generate assembly for a file
 __/__/modules/juce_gui_extra/juce_gui_extra.mm.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_gui_extra/juce_gui_extra.mm.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/__/__/modules/juce_gui_extra/juce_gui_extra.mm.s
 .PHONY : __/__/modules/juce_gui_extra/juce_gui_extra.mm.s
 
 # Help Target
@@ -659,7 +659,7 @@ help:
 # No rule that depends on this can have commands that come from listfiles
 # because they might be regenerated.
 cmake_check_build_system:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -P /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles/VerifyGlobs.cmake
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -P /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles/VerifyGlobs.cmake
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
 .PHONY : cmake_check_build_system
 

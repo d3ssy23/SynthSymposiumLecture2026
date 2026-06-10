@@ -1,5 +1,6 @@
 #include "PluginProcessor.h"
 #include "PluginEditor.h"
+#include <cmath>
 
 SimpleSaturatorAudioProcessor::SimpleSaturatorAudioProcessor()
 #ifndef JucePlugin_PreferredChannelConfigurations
@@ -12,7 +13,8 @@ SimpleSaturatorAudioProcessor::SimpleSaturatorAudioProcessor()
               .withOutput("Output", juce::AudioChannelSet::stereo(), true)
 #endif
               ),
-#endif
+#endif // Step 4: add apvts to the initializer list with the
+       // createParameterLayout function
       apvts(*this, nullptr, "PARAMETERS", createParameterLayout()) {
 }
 
@@ -36,10 +38,11 @@ const juce::String SimpleSaturatorAudioProcessor::getProgramName(int) {
 void SimpleSaturatorAudioProcessor::changeProgramName(int,
                                                       const juce::String &) {}
 
-void SimpleSaturatorAudioProcessor::prepareToPlay(double sampleRate, int) {
-  // SmoothedValue avoids zipper noise when moving knobs quickly.
-  // For teaching: we use a short time constant so the effect is audible but
-  // clean.
+void SimpleSaturatorAudioProcessor::prepareToPlay(double sampleRate,
+                                                  int samplesPerBlock) {
+  // STEP 5: prepare the plugin for playback (ProcessSpec) and set the smoothing
+  // values
+  //  SmoothedValue avoids zipper noise when moving knobs quickly.
   const double smoothingSeconds = 0.03;
   driveSmoothed.reset(sampleRate, smoothingSeconds);
   dryWetSmoothed.reset(sampleRate, smoothingSeconds);
@@ -51,9 +54,37 @@ void SimpleSaturatorAudioProcessor::prepareToPlay(double sampleRate, int) {
       apvts.getRawParameterValue("dryWet")->load());
   outputSmoothed.setCurrentAndTargetValue(
       apvts.getRawParameterValue("output")->load());
+
+  juce::dsp::ProcessSpec spec;
+  spec.sampleRate = sampleRate;
+  spec.maximumBlockSize = static_cast<juce::uint32>(samplesPerBlock);
+  spec.numChannels = static_cast<juce::uint32>(getMainBusNumOutputChannels());
+
+  driveGain.prepare(spec);
+  saturator.prepare(spec);
+  outputGain.prepare(spec);
+  dryWetMixer.prepare(spec);
+
+  // STEP 6: set the function to use for the saturator and the dry wet mixer
+  saturator.functionToUse = [](float x) {
+    return saturationTypeReturned(x, 0);
+  };
+  dryWetMixer.setMixingRule(juce::dsp::DryWetMixingRule::linear);
+  driveGain.setRampDurationSeconds(0.03);
+  outputGain.setRampDurationSeconds(0.03);
+
+  driveGain.setGainLinear(driveSmoothed.getCurrentValue());
+  outputGain.setGainLinear(outputSmoothed.getCurrentValue());
+  dryWetMixer.setWetMixProportion(dryWetSmoothed.getCurrentValue());
 }
 
-void SimpleSaturatorAudioProcessor::releaseResources() {}
+void SimpleSaturatorAudioProcessor::releaseResources() {
+  // STEP 7: release the resources when the plugin is stopped
+  driveGain.reset();
+  saturator.reset();
+  outputGain.reset();
+  dryWetMixer.reset();
+}
 
 #ifndef JucePlugin_PreferredChannelConfigurations
 bool SimpleSaturatorAudioProcessor::isBusesLayoutSupported(
@@ -75,48 +106,55 @@ void SimpleSaturatorAudioProcessor::processBlock(
     juce::AudioBuffer<float> &buffer, juce::MidiBuffer &) {
   juce::ScopedNoDenormals noDenormals;
 
-  // Step 1: Read current target values from APVTS parameters.
+  for (int channel = getTotalNumInputChannels();
+       channel < getTotalNumOutputChannels(); ++channel)
+    buffer.clear(channel, 0, buffer.getNumSamples());
+
+  // Step 8: Read current target values from APVTS parameters in process block.
   driveSmoothed.setTargetValue(apvts.getRawParameterValue("drive")->load());
   dryWetSmoothed.setTargetValue(apvts.getRawParameterValue("dryWet")->load());
   outputSmoothed.setTargetValue(apvts.getRawParameterValue("output")->load());
+  currentSaturationType = juce::jlimit(
+      0, 1,
+      static_cast<int>(
+          std::lround(apvts.getRawParameterValue("saturationType")->load())));
+  saturator.functionToUse =
+      (currentSaturationType == 1)
+          ? [](float x) { return saturationTypeReturned(x, 1); }
+          : [](float x) { return saturationTypeReturned(x, 0); };
 
-  // Step 2: Make a dry copy for the parallel dry/wet blend.
-  juce::AudioBuffer<float> dryBuffer;
-  dryBuffer.makeCopyOf(buffer);
+  // STEP 9: process the audio block and create a context for it
+  auto block = juce::dsp::AudioBlock<float>(buffer);
+  const auto numSamples = static_cast<int>(block.getNumSamples());
+  const float driveValue = driveSmoothed.skip(numSamples);
+  const float outputValue = outputSmoothed.skip(numSamples);
+  const float dryWetValue = dryWetSmoothed.skip(numSamples);
 
-  const int numChannels = buffer.getNumChannels();
-  const int numSamples = buffer.getNumSamples();
+  driveGain.setGainLinear(driveValue);
+  outputGain.setGainLinear(outputValue);
+  dryWetMixer.setWetMixProportion(dryWetValue);
 
-  // Step 3: Wet path = simple tanh saturator.
-  // y = tanh(drive * x), then output gain.
-  for (int sample = 0; sample < numSamples; ++sample) {
-    const float drive = driveSmoothed.getNextValue();
-    const float output = outputSmoothed.getNextValue();
+  dryWetMixer.pushDrySamples(block);
 
-    for (int ch = 0; ch < numChannels; ++ch) {
-      const float x = buffer.getSample(ch, sample);
-      const float y = std::tanh(drive * x);
-      buffer.setSample(ch, sample, y * output);
-    }
-  }
-
-  // Step 4: Blend wet path with original dry signal.
-  const float wet = dryWetSmoothed.getNextValue();
-  const float dry = 1.0f - wet;
-
-  buffer.applyGain(wet);
-  for (int ch = 0; ch < numChannels; ++ch)
-    buffer.addFrom(ch, 0, dryBuffer, ch, 0, numSamples, dry);
+  juce::dsp::ProcessContextReplacing<float> context(block);
+  driveGain.process(context);
+  saturator.process(context);
+  outputGain.process(context);
+  dryWetMixer.mixWetSamples(block);
 }
 
 bool SimpleSaturatorAudioProcessor::hasEditor() const { return true; }
 
 juce::AudioProcessorEditor *SimpleSaturatorAudioProcessor::createEditor() {
-  return new SimpleSaturatorAudioProcessorEditor(*this);
+  // return new SimpleSaturatorAudioProcessorEditor(*this);
+
+  // STEP 10: return the generic editor instead of the custom editor
+  return new juce::GenericAudioProcessorEditor(*this);
 }
 
 void SimpleSaturatorAudioProcessor::getStateInformation(
     juce::MemoryBlock &destData) {
+  // STEP 11: get the state of the plugin and save it to the memory block
   auto state = apvts.copyState();
   std::unique_ptr<juce::XmlElement> xml(state.createXml());
   copyXmlToBinary(*xml, destData);
@@ -124,12 +162,15 @@ void SimpleSaturatorAudioProcessor::getStateInformation(
 
 void SimpleSaturatorAudioProcessor::setStateInformation(const void *data,
                                                         int sizeInBytes) {
+
+  // STEP 12: get the state of the plugin and load it from the memory block
   std::unique_ptr<juce::XmlElement> xmlState(
       getXmlFromBinary(data, sizeInBytes));
   if (xmlState != nullptr && xmlState->hasTagName(apvts.state.getType()))
     apvts.replaceState(juce::ValueTree::fromXml(*xmlState));
 }
 
+// STEP 3: create the parameter layout for the APVTS
 juce::AudioProcessorValueTreeState::ParameterLayout
 SimpleSaturatorAudioProcessor::createParameterLayout() {
   std::vector<std::unique_ptr<juce::RangedAudioParameter>> params;
@@ -148,7 +189,19 @@ SimpleSaturatorAudioProcessor::createParameterLayout() {
       juce::ParameterID("output", 1), "Output",
       juce::NormalisableRange<float>(0.0f, 1.5f, 0.001f), 0.7f));
 
+  params.push_back(std::make_unique<juce::AudioParameterChoice>(
+      juce::ParameterID("saturationType", 1), "Saturation Type",
+      juce::StringArray{"Tanh", "ArcTan"}, 0));
+
   return {params.begin(), params.end()};
+}
+
+float SimpleSaturatorAudioProcessor::saturationTypeReturned(float x,
+                                                            int saturationType) {
+  if (saturationType == 1)
+    return (2.0f / juce::MathConstants<float>::pi) * std::atan(x);
+
+  return std::tanh(x);
 }
 
 juce::AudioProcessor *JUCE_CALLTYPE createPluginFilter() {

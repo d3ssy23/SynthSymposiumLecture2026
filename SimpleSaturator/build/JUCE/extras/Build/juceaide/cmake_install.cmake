@@ -38,12 +38,12 @@ if(NOT DEFINED CMAKE_OBJDUMP)
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/bin/JUCE-8.0.8" TYPE PROGRAM FILES "/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/JUCE/tools/extras/Build/juceaide/juceaide_artefacts/Custom/juceaide")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/bin/JUCE-8.0.8" TYPE PROGRAM FILES "/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/JUCE/tools/extras/Build/juceaide/juceaide_artefacts/Custom/juceaide")
 endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
 if(CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/JUCE/extras/Build/juceaide/install_local_manifest.txt"
+  file(WRITE "/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/JUCE/extras/Build/juceaide/install_local_manifest.txt"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()

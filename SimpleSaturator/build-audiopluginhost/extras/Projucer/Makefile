@@ -60,7 +60,7 @@ EQUALS = =
 CMAKE_SOURCE_DIR = /Users/dessy/JUCE
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost
+CMAKE_BINARY_DIR = /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -132,14 +132,14 @@ install/strip/fast: preinstall/fast
 
 # The main all target
 all: cmake_check_build_system
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/extras/Projucer//CMakeFiles/progress.marks
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/Projucer/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles 0
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/extras/Projucer//CMakeFiles/progress.marks
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/Projucer/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
 clean:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/Projucer/clean
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/Projucer/clean
 .PHONY : clean
 
 # The main clean target
@@ -148,23 +148,23 @@ clean/fast: clean
 
 # Prepare targets for installation.
 preinstall: all
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/Projucer/preinstall
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/Projucer/preinstall
 .PHONY : preinstall
 
 # Prepare targets for installation.
 preinstall/fast:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/Projucer/preinstall
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/Projucer/preinstall
 .PHONY : preinstall/fast
 
 # clear depends
 depend:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -P /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles/VerifyGlobs.cmake
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -P /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles/VerifyGlobs.cmake
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
 .PHONY : depend
 
 # Convenience name for target.
 extras/Projucer/CMakeFiles/Projucer.dir/rule:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/Projucer/CMakeFiles/Projucer.dir/rule
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/Projucer/CMakeFiles/Projucer.dir/rule
 .PHONY : extras/Projucer/CMakeFiles/Projucer.dir/rule
 
 # Convenience name for target.
@@ -173,12 +173,12 @@ Projucer: extras/Projucer/CMakeFiles/Projucer.dir/rule
 
 # fast build rule for target.
 Projucer/fast:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/build
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/build
 .PHONY : Projucer/fast
 
 # Convenience name for target.
 extras/Projucer/CMakeFiles/ProjucerData.dir/rule:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/Projucer/CMakeFiles/ProjucerData.dir/rule
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/Projucer/CMakeFiles/ProjucerData.dir/rule
 .PHONY : extras/Projucer/CMakeFiles/ProjucerData.dir/rule
 
 # Convenience name for target.
@@ -187,7 +187,7 @@ ProjucerData: extras/Projucer/CMakeFiles/ProjucerData.dir/rule
 
 # fast build rule for target.
 ProjucerData/fast:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/build
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/build
 .PHONY : ProjucerData/fast
 
 Source/Application/StartPage/jucer_NewProjectWizard.o: Source/Application/StartPage/jucer_NewProjectWizard.cpp.o
@@ -195,7 +195,7 @@ Source/Application/StartPage/jucer_NewProjectWizard.o: Source/Application/StartP
 
 # target to build an object file
 Source/Application/StartPage/jucer_NewProjectWizard.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Application/StartPage/jucer_NewProjectWizard.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Application/StartPage/jucer_NewProjectWizard.cpp.o
 .PHONY : Source/Application/StartPage/jucer_NewProjectWizard.cpp.o
 
 Source/Application/StartPage/jucer_NewProjectWizard.i: Source/Application/StartPage/jucer_NewProjectWizard.cpp.i
@@ -203,7 +203,7 @@ Source/Application/StartPage/jucer_NewProjectWizard.i: Source/Application/StartP
 
 # target to preprocess a source file
 Source/Application/StartPage/jucer_NewProjectWizard.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Application/StartPage/jucer_NewProjectWizard.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Application/StartPage/jucer_NewProjectWizard.cpp.i
 .PHONY : Source/Application/StartPage/jucer_NewProjectWizard.cpp.i
 
 Source/Application/StartPage/jucer_NewProjectWizard.s: Source/Application/StartPage/jucer_NewProjectWizard.cpp.s
@@ -211,7 +211,7 @@ Source/Application/StartPage/jucer_NewProjectWizard.s: Source/Application/StartP
 
 # target to generate assembly for a file
 Source/Application/StartPage/jucer_NewProjectWizard.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Application/StartPage/jucer_NewProjectWizard.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Application/StartPage/jucer_NewProjectWizard.cpp.s
 .PHONY : Source/Application/StartPage/jucer_NewProjectWizard.cpp.s
 
 Source/Application/StartPage/jucer_StartPageComponent.o: Source/Application/StartPage/jucer_StartPageComponent.cpp.o
@@ -219,7 +219,7 @@ Source/Application/StartPage/jucer_StartPageComponent.o: Source/Application/Star
 
 # target to build an object file
 Source/Application/StartPage/jucer_StartPageComponent.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Application/StartPage/jucer_StartPageComponent.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Application/StartPage/jucer_StartPageComponent.cpp.o
 .PHONY : Source/Application/StartPage/jucer_StartPageComponent.cpp.o
 
 Source/Application/StartPage/jucer_StartPageComponent.i: Source/Application/StartPage/jucer_StartPageComponent.cpp.i
@@ -227,7 +227,7 @@ Source/Application/StartPage/jucer_StartPageComponent.i: Source/Application/Star
 
 # target to preprocess a source file
 Source/Application/StartPage/jucer_StartPageComponent.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Application/StartPage/jucer_StartPageComponent.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Application/StartPage/jucer_StartPageComponent.cpp.i
 .PHONY : Source/Application/StartPage/jucer_StartPageComponent.cpp.i
 
 Source/Application/StartPage/jucer_StartPageComponent.s: Source/Application/StartPage/jucer_StartPageComponent.cpp.s
@@ -235,7 +235,7 @@ Source/Application/StartPage/jucer_StartPageComponent.s: Source/Application/Star
 
 # target to generate assembly for a file
 Source/Application/StartPage/jucer_StartPageComponent.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Application/StartPage/jucer_StartPageComponent.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Application/StartPage/jucer_StartPageComponent.cpp.s
 .PHONY : Source/Application/StartPage/jucer_StartPageComponent.cpp.s
 
 Source/Application/jucer_AutoUpdater.o: Source/Application/jucer_AutoUpdater.cpp.o
@@ -243,7 +243,7 @@ Source/Application/jucer_AutoUpdater.o: Source/Application/jucer_AutoUpdater.cpp
 
 # target to build an object file
 Source/Application/jucer_AutoUpdater.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Application/jucer_AutoUpdater.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Application/jucer_AutoUpdater.cpp.o
 .PHONY : Source/Application/jucer_AutoUpdater.cpp.o
 
 Source/Application/jucer_AutoUpdater.i: Source/Application/jucer_AutoUpdater.cpp.i
@@ -251,7 +251,7 @@ Source/Application/jucer_AutoUpdater.i: Source/Application/jucer_AutoUpdater.cpp
 
 # target to preprocess a source file
 Source/Application/jucer_AutoUpdater.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Application/jucer_AutoUpdater.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Application/jucer_AutoUpdater.cpp.i
 .PHONY : Source/Application/jucer_AutoUpdater.cpp.i
 
 Source/Application/jucer_AutoUpdater.s: Source/Application/jucer_AutoUpdater.cpp.s
@@ -259,7 +259,7 @@ Source/Application/jucer_AutoUpdater.s: Source/Application/jucer_AutoUpdater.cpp
 
 # target to generate assembly for a file
 Source/Application/jucer_AutoUpdater.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Application/jucer_AutoUpdater.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Application/jucer_AutoUpdater.cpp.s
 .PHONY : Source/Application/jucer_AutoUpdater.cpp.s
 
 Source/Application/jucer_CommandLine.o: Source/Application/jucer_CommandLine.cpp.o
@@ -267,7 +267,7 @@ Source/Application/jucer_CommandLine.o: Source/Application/jucer_CommandLine.cpp
 
 # target to build an object file
 Source/Application/jucer_CommandLine.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Application/jucer_CommandLine.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Application/jucer_CommandLine.cpp.o
 .PHONY : Source/Application/jucer_CommandLine.cpp.o
 
 Source/Application/jucer_CommandLine.i: Source/Application/jucer_CommandLine.cpp.i
@@ -275,7 +275,7 @@ Source/Application/jucer_CommandLine.i: Source/Application/jucer_CommandLine.cpp
 
 # target to preprocess a source file
 Source/Application/jucer_CommandLine.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Application/jucer_CommandLine.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Application/jucer_CommandLine.cpp.i
 .PHONY : Source/Application/jucer_CommandLine.cpp.i
 
 Source/Application/jucer_CommandLine.s: Source/Application/jucer_CommandLine.cpp.s
@@ -283,7 +283,7 @@ Source/Application/jucer_CommandLine.s: Source/Application/jucer_CommandLine.cpp
 
 # target to generate assembly for a file
 Source/Application/jucer_CommandLine.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Application/jucer_CommandLine.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Application/jucer_CommandLine.cpp.s
 .PHONY : Source/Application/jucer_CommandLine.cpp.s
 
 Source/Application/jucer_Main.o: Source/Application/jucer_Main.cpp.o
@@ -291,7 +291,7 @@ Source/Application/jucer_Main.o: Source/Application/jucer_Main.cpp.o
 
 # target to build an object file
 Source/Application/jucer_Main.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Application/jucer_Main.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Application/jucer_Main.cpp.o
 .PHONY : Source/Application/jucer_Main.cpp.o
 
 Source/Application/jucer_Main.i: Source/Application/jucer_Main.cpp.i
@@ -299,7 +299,7 @@ Source/Application/jucer_Main.i: Source/Application/jucer_Main.cpp.i
 
 # target to preprocess a source file
 Source/Application/jucer_Main.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Application/jucer_Main.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Application/jucer_Main.cpp.i
 .PHONY : Source/Application/jucer_Main.cpp.i
 
 Source/Application/jucer_Main.s: Source/Application/jucer_Main.cpp.s
@@ -307,7 +307,7 @@ Source/Application/jucer_Main.s: Source/Application/jucer_Main.cpp.s
 
 # target to generate assembly for a file
 Source/Application/jucer_Main.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Application/jucer_Main.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Application/jucer_Main.cpp.s
 .PHONY : Source/Application/jucer_Main.cpp.s
 
 Source/Application/jucer_MainWindow.o: Source/Application/jucer_MainWindow.cpp.o
@@ -315,7 +315,7 @@ Source/Application/jucer_MainWindow.o: Source/Application/jucer_MainWindow.cpp.o
 
 # target to build an object file
 Source/Application/jucer_MainWindow.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Application/jucer_MainWindow.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Application/jucer_MainWindow.cpp.o
 .PHONY : Source/Application/jucer_MainWindow.cpp.o
 
 Source/Application/jucer_MainWindow.i: Source/Application/jucer_MainWindow.cpp.i
@@ -323,7 +323,7 @@ Source/Application/jucer_MainWindow.i: Source/Application/jucer_MainWindow.cpp.i
 
 # target to preprocess a source file
 Source/Application/jucer_MainWindow.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Application/jucer_MainWindow.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Application/jucer_MainWindow.cpp.i
 .PHONY : Source/Application/jucer_MainWindow.cpp.i
 
 Source/Application/jucer_MainWindow.s: Source/Application/jucer_MainWindow.cpp.s
@@ -331,7 +331,7 @@ Source/Application/jucer_MainWindow.s: Source/Application/jucer_MainWindow.cpp.s
 
 # target to generate assembly for a file
 Source/Application/jucer_MainWindow.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Application/jucer_MainWindow.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Application/jucer_MainWindow.cpp.s
 .PHONY : Source/Application/jucer_MainWindow.cpp.s
 
 Source/CodeEditor/jucer_DocumentEditorComponent.o: Source/CodeEditor/jucer_DocumentEditorComponent.cpp.o
@@ -339,7 +339,7 @@ Source/CodeEditor/jucer_DocumentEditorComponent.o: Source/CodeEditor/jucer_Docum
 
 # target to build an object file
 Source/CodeEditor/jucer_DocumentEditorComponent.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/CodeEditor/jucer_DocumentEditorComponent.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/CodeEditor/jucer_DocumentEditorComponent.cpp.o
 .PHONY : Source/CodeEditor/jucer_DocumentEditorComponent.cpp.o
 
 Source/CodeEditor/jucer_DocumentEditorComponent.i: Source/CodeEditor/jucer_DocumentEditorComponent.cpp.i
@@ -347,7 +347,7 @@ Source/CodeEditor/jucer_DocumentEditorComponent.i: Source/CodeEditor/jucer_Docum
 
 # target to preprocess a source file
 Source/CodeEditor/jucer_DocumentEditorComponent.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/CodeEditor/jucer_DocumentEditorComponent.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/CodeEditor/jucer_DocumentEditorComponent.cpp.i
 .PHONY : Source/CodeEditor/jucer_DocumentEditorComponent.cpp.i
 
 Source/CodeEditor/jucer_DocumentEditorComponent.s: Source/CodeEditor/jucer_DocumentEditorComponent.cpp.s
@@ -355,7 +355,7 @@ Source/CodeEditor/jucer_DocumentEditorComponent.s: Source/CodeEditor/jucer_Docum
 
 # target to generate assembly for a file
 Source/CodeEditor/jucer_DocumentEditorComponent.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/CodeEditor/jucer_DocumentEditorComponent.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/CodeEditor/jucer_DocumentEditorComponent.cpp.s
 .PHONY : Source/CodeEditor/jucer_DocumentEditorComponent.cpp.s
 
 Source/CodeEditor/jucer_OpenDocumentManager.o: Source/CodeEditor/jucer_OpenDocumentManager.cpp.o
@@ -363,7 +363,7 @@ Source/CodeEditor/jucer_OpenDocumentManager.o: Source/CodeEditor/jucer_OpenDocum
 
 # target to build an object file
 Source/CodeEditor/jucer_OpenDocumentManager.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/CodeEditor/jucer_OpenDocumentManager.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/CodeEditor/jucer_OpenDocumentManager.cpp.o
 .PHONY : Source/CodeEditor/jucer_OpenDocumentManager.cpp.o
 
 Source/CodeEditor/jucer_OpenDocumentManager.i: Source/CodeEditor/jucer_OpenDocumentManager.cpp.i
@@ -371,7 +371,7 @@ Source/CodeEditor/jucer_OpenDocumentManager.i: Source/CodeEditor/jucer_OpenDocum
 
 # target to preprocess a source file
 Source/CodeEditor/jucer_OpenDocumentManager.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/CodeEditor/jucer_OpenDocumentManager.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/CodeEditor/jucer_OpenDocumentManager.cpp.i
 .PHONY : Source/CodeEditor/jucer_OpenDocumentManager.cpp.i
 
 Source/CodeEditor/jucer_OpenDocumentManager.s: Source/CodeEditor/jucer_OpenDocumentManager.cpp.s
@@ -379,7 +379,7 @@ Source/CodeEditor/jucer_OpenDocumentManager.s: Source/CodeEditor/jucer_OpenDocum
 
 # target to generate assembly for a file
 Source/CodeEditor/jucer_OpenDocumentManager.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/CodeEditor/jucer_OpenDocumentManager.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/CodeEditor/jucer_OpenDocumentManager.cpp.s
 .PHONY : Source/CodeEditor/jucer_OpenDocumentManager.cpp.s
 
 Source/CodeEditor/jucer_SourceCodeEditor.o: Source/CodeEditor/jucer_SourceCodeEditor.cpp.o
@@ -387,7 +387,7 @@ Source/CodeEditor/jucer_SourceCodeEditor.o: Source/CodeEditor/jucer_SourceCodeEd
 
 # target to build an object file
 Source/CodeEditor/jucer_SourceCodeEditor.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/CodeEditor/jucer_SourceCodeEditor.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/CodeEditor/jucer_SourceCodeEditor.cpp.o
 .PHONY : Source/CodeEditor/jucer_SourceCodeEditor.cpp.o
 
 Source/CodeEditor/jucer_SourceCodeEditor.i: Source/CodeEditor/jucer_SourceCodeEditor.cpp.i
@@ -395,7 +395,7 @@ Source/CodeEditor/jucer_SourceCodeEditor.i: Source/CodeEditor/jucer_SourceCodeEd
 
 # target to preprocess a source file
 Source/CodeEditor/jucer_SourceCodeEditor.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/CodeEditor/jucer_SourceCodeEditor.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/CodeEditor/jucer_SourceCodeEditor.cpp.i
 .PHONY : Source/CodeEditor/jucer_SourceCodeEditor.cpp.i
 
 Source/CodeEditor/jucer_SourceCodeEditor.s: Source/CodeEditor/jucer_SourceCodeEditor.cpp.s
@@ -403,7 +403,7 @@ Source/CodeEditor/jucer_SourceCodeEditor.s: Source/CodeEditor/jucer_SourceCodeEd
 
 # target to generate assembly for a file
 Source/CodeEditor/jucer_SourceCodeEditor.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/CodeEditor/jucer_SourceCodeEditor.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/CodeEditor/jucer_SourceCodeEditor.cpp.s
 .PHONY : Source/CodeEditor/jucer_SourceCodeEditor.cpp.s
 
 Source/Project/Modules/jucer_Modules.o: Source/Project/Modules/jucer_Modules.cpp.o
@@ -411,7 +411,7 @@ Source/Project/Modules/jucer_Modules.o: Source/Project/Modules/jucer_Modules.cpp
 
 # target to build an object file
 Source/Project/Modules/jucer_Modules.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Project/Modules/jucer_Modules.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Project/Modules/jucer_Modules.cpp.o
 .PHONY : Source/Project/Modules/jucer_Modules.cpp.o
 
 Source/Project/Modules/jucer_Modules.i: Source/Project/Modules/jucer_Modules.cpp.i
@@ -419,7 +419,7 @@ Source/Project/Modules/jucer_Modules.i: Source/Project/Modules/jucer_Modules.cpp
 
 # target to preprocess a source file
 Source/Project/Modules/jucer_Modules.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Project/Modules/jucer_Modules.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Project/Modules/jucer_Modules.cpp.i
 .PHONY : Source/Project/Modules/jucer_Modules.cpp.i
 
 Source/Project/Modules/jucer_Modules.s: Source/Project/Modules/jucer_Modules.cpp.s
@@ -427,7 +427,7 @@ Source/Project/Modules/jucer_Modules.s: Source/Project/Modules/jucer_Modules.cpp
 
 # target to generate assembly for a file
 Source/Project/Modules/jucer_Modules.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Project/Modules/jucer_Modules.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Project/Modules/jucer_Modules.cpp.s
 .PHONY : Source/Project/Modules/jucer_Modules.cpp.s
 
 Source/Project/UI/jucer_HeaderComponent.o: Source/Project/UI/jucer_HeaderComponent.cpp.o
@@ -435,7 +435,7 @@ Source/Project/UI/jucer_HeaderComponent.o: Source/Project/UI/jucer_HeaderCompone
 
 # target to build an object file
 Source/Project/UI/jucer_HeaderComponent.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Project/UI/jucer_HeaderComponent.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Project/UI/jucer_HeaderComponent.cpp.o
 .PHONY : Source/Project/UI/jucer_HeaderComponent.cpp.o
 
 Source/Project/UI/jucer_HeaderComponent.i: Source/Project/UI/jucer_HeaderComponent.cpp.i
@@ -443,7 +443,7 @@ Source/Project/UI/jucer_HeaderComponent.i: Source/Project/UI/jucer_HeaderCompone
 
 # target to preprocess a source file
 Source/Project/UI/jucer_HeaderComponent.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Project/UI/jucer_HeaderComponent.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Project/UI/jucer_HeaderComponent.cpp.i
 .PHONY : Source/Project/UI/jucer_HeaderComponent.cpp.i
 
 Source/Project/UI/jucer_HeaderComponent.s: Source/Project/UI/jucer_HeaderComponent.cpp.s
@@ -451,7 +451,7 @@ Source/Project/UI/jucer_HeaderComponent.s: Source/Project/UI/jucer_HeaderCompone
 
 # target to generate assembly for a file
 Source/Project/UI/jucer_HeaderComponent.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Project/UI/jucer_HeaderComponent.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Project/UI/jucer_HeaderComponent.cpp.s
 .PHONY : Source/Project/UI/jucer_HeaderComponent.cpp.s
 
 Source/Project/jucer_Project.o: Source/Project/jucer_Project.cpp.o
@@ -459,7 +459,7 @@ Source/Project/jucer_Project.o: Source/Project/jucer_Project.cpp.o
 
 # target to build an object file
 Source/Project/jucer_Project.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Project/jucer_Project.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Project/jucer_Project.cpp.o
 .PHONY : Source/Project/jucer_Project.cpp.o
 
 Source/Project/jucer_Project.i: Source/Project/jucer_Project.cpp.i
@@ -467,7 +467,7 @@ Source/Project/jucer_Project.i: Source/Project/jucer_Project.cpp.i
 
 # target to preprocess a source file
 Source/Project/jucer_Project.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Project/jucer_Project.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Project/jucer_Project.cpp.i
 .PHONY : Source/Project/jucer_Project.cpp.i
 
 Source/Project/jucer_Project.s: Source/Project/jucer_Project.cpp.s
@@ -475,7 +475,7 @@ Source/Project/jucer_Project.s: Source/Project/jucer_Project.cpp.s
 
 # target to generate assembly for a file
 Source/Project/jucer_Project.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Project/jucer_Project.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Project/jucer_Project.cpp.s
 .PHONY : Source/Project/jucer_Project.cpp.s
 
 Source/ProjectSaving/jucer_ProjectExporter.o: Source/ProjectSaving/jucer_ProjectExporter.cpp.o
@@ -483,7 +483,7 @@ Source/ProjectSaving/jucer_ProjectExporter.o: Source/ProjectSaving/jucer_Project
 
 # target to build an object file
 Source/ProjectSaving/jucer_ProjectExporter.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/ProjectSaving/jucer_ProjectExporter.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/ProjectSaving/jucer_ProjectExporter.cpp.o
 .PHONY : Source/ProjectSaving/jucer_ProjectExporter.cpp.o
 
 Source/ProjectSaving/jucer_ProjectExporter.i: Source/ProjectSaving/jucer_ProjectExporter.cpp.i
@@ -491,7 +491,7 @@ Source/ProjectSaving/jucer_ProjectExporter.i: Source/ProjectSaving/jucer_Project
 
 # target to preprocess a source file
 Source/ProjectSaving/jucer_ProjectExporter.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/ProjectSaving/jucer_ProjectExporter.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/ProjectSaving/jucer_ProjectExporter.cpp.i
 .PHONY : Source/ProjectSaving/jucer_ProjectExporter.cpp.i
 
 Source/ProjectSaving/jucer_ProjectExporter.s: Source/ProjectSaving/jucer_ProjectExporter.cpp.s
@@ -499,7 +499,7 @@ Source/ProjectSaving/jucer_ProjectExporter.s: Source/ProjectSaving/jucer_Project
 
 # target to generate assembly for a file
 Source/ProjectSaving/jucer_ProjectExporter.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/ProjectSaving/jucer_ProjectExporter.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/ProjectSaving/jucer_ProjectExporter.cpp.s
 .PHONY : Source/ProjectSaving/jucer_ProjectExporter.cpp.s
 
 Source/ProjectSaving/jucer_ProjectSaver.o: Source/ProjectSaving/jucer_ProjectSaver.cpp.o
@@ -507,7 +507,7 @@ Source/ProjectSaving/jucer_ProjectSaver.o: Source/ProjectSaving/jucer_ProjectSav
 
 # target to build an object file
 Source/ProjectSaving/jucer_ProjectSaver.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/ProjectSaving/jucer_ProjectSaver.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/ProjectSaving/jucer_ProjectSaver.cpp.o
 .PHONY : Source/ProjectSaving/jucer_ProjectSaver.cpp.o
 
 Source/ProjectSaving/jucer_ProjectSaver.i: Source/ProjectSaving/jucer_ProjectSaver.cpp.i
@@ -515,7 +515,7 @@ Source/ProjectSaving/jucer_ProjectSaver.i: Source/ProjectSaving/jucer_ProjectSav
 
 # target to preprocess a source file
 Source/ProjectSaving/jucer_ProjectSaver.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/ProjectSaving/jucer_ProjectSaver.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/ProjectSaving/jucer_ProjectSaver.cpp.i
 .PHONY : Source/ProjectSaving/jucer_ProjectSaver.cpp.i
 
 Source/ProjectSaving/jucer_ProjectSaver.s: Source/ProjectSaving/jucer_ProjectSaver.cpp.s
@@ -523,7 +523,7 @@ Source/ProjectSaving/jucer_ProjectSaver.s: Source/ProjectSaving/jucer_ProjectSav
 
 # target to generate assembly for a file
 Source/ProjectSaving/jucer_ProjectSaver.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/ProjectSaving/jucer_ProjectSaver.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/ProjectSaving/jucer_ProjectSaver.cpp.s
 .PHONY : Source/ProjectSaving/jucer_ProjectSaver.cpp.s
 
 Source/ProjectSaving/jucer_ResourceFile.o: Source/ProjectSaving/jucer_ResourceFile.cpp.o
@@ -531,7 +531,7 @@ Source/ProjectSaving/jucer_ResourceFile.o: Source/ProjectSaving/jucer_ResourceFi
 
 # target to build an object file
 Source/ProjectSaving/jucer_ResourceFile.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/ProjectSaving/jucer_ResourceFile.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/ProjectSaving/jucer_ResourceFile.cpp.o
 .PHONY : Source/ProjectSaving/jucer_ResourceFile.cpp.o
 
 Source/ProjectSaving/jucer_ResourceFile.i: Source/ProjectSaving/jucer_ResourceFile.cpp.i
@@ -539,7 +539,7 @@ Source/ProjectSaving/jucer_ResourceFile.i: Source/ProjectSaving/jucer_ResourceFi
 
 # target to preprocess a source file
 Source/ProjectSaving/jucer_ResourceFile.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/ProjectSaving/jucer_ResourceFile.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/ProjectSaving/jucer_ResourceFile.cpp.i
 .PHONY : Source/ProjectSaving/jucer_ResourceFile.cpp.i
 
 Source/ProjectSaving/jucer_ResourceFile.s: Source/ProjectSaving/jucer_ResourceFile.cpp.s
@@ -547,7 +547,7 @@ Source/ProjectSaving/jucer_ResourceFile.s: Source/ProjectSaving/jucer_ResourceFi
 
 # target to generate assembly for a file
 Source/ProjectSaving/jucer_ResourceFile.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/ProjectSaving/jucer_ResourceFile.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/ProjectSaving/jucer_ResourceFile.cpp.s
 .PHONY : Source/ProjectSaving/jucer_ResourceFile.cpp.s
 
 Source/Settings/jucer_AppearanceSettings.o: Source/Settings/jucer_AppearanceSettings.cpp.o
@@ -555,7 +555,7 @@ Source/Settings/jucer_AppearanceSettings.o: Source/Settings/jucer_AppearanceSett
 
 # target to build an object file
 Source/Settings/jucer_AppearanceSettings.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Settings/jucer_AppearanceSettings.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Settings/jucer_AppearanceSettings.cpp.o
 .PHONY : Source/Settings/jucer_AppearanceSettings.cpp.o
 
 Source/Settings/jucer_AppearanceSettings.i: Source/Settings/jucer_AppearanceSettings.cpp.i
@@ -563,7 +563,7 @@ Source/Settings/jucer_AppearanceSettings.i: Source/Settings/jucer_AppearanceSett
 
 # target to preprocess a source file
 Source/Settings/jucer_AppearanceSettings.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Settings/jucer_AppearanceSettings.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Settings/jucer_AppearanceSettings.cpp.i
 .PHONY : Source/Settings/jucer_AppearanceSettings.cpp.i
 
 Source/Settings/jucer_AppearanceSettings.s: Source/Settings/jucer_AppearanceSettings.cpp.s
@@ -571,7 +571,7 @@ Source/Settings/jucer_AppearanceSettings.s: Source/Settings/jucer_AppearanceSett
 
 # target to generate assembly for a file
 Source/Settings/jucer_AppearanceSettings.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Settings/jucer_AppearanceSettings.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Settings/jucer_AppearanceSettings.cpp.s
 .PHONY : Source/Settings/jucer_AppearanceSettings.cpp.s
 
 Source/Settings/jucer_StoredSettings.o: Source/Settings/jucer_StoredSettings.cpp.o
@@ -579,7 +579,7 @@ Source/Settings/jucer_StoredSettings.o: Source/Settings/jucer_StoredSettings.cpp
 
 # target to build an object file
 Source/Settings/jucer_StoredSettings.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Settings/jucer_StoredSettings.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Settings/jucer_StoredSettings.cpp.o
 .PHONY : Source/Settings/jucer_StoredSettings.cpp.o
 
 Source/Settings/jucer_StoredSettings.i: Source/Settings/jucer_StoredSettings.cpp.i
@@ -587,7 +587,7 @@ Source/Settings/jucer_StoredSettings.i: Source/Settings/jucer_StoredSettings.cpp
 
 # target to preprocess a source file
 Source/Settings/jucer_StoredSettings.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Settings/jucer_StoredSettings.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Settings/jucer_StoredSettings.cpp.i
 .PHONY : Source/Settings/jucer_StoredSettings.cpp.i
 
 Source/Settings/jucer_StoredSettings.s: Source/Settings/jucer_StoredSettings.cpp.s
@@ -595,7 +595,7 @@ Source/Settings/jucer_StoredSettings.s: Source/Settings/jucer_StoredSettings.cpp
 
 # target to generate assembly for a file
 Source/Settings/jucer_StoredSettings.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Settings/jucer_StoredSettings.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Settings/jucer_StoredSettings.cpp.s
 .PHONY : Source/Settings/jucer_StoredSettings.cpp.s
 
 Source/Utility/Helpers/jucer_CodeHelpers.o: Source/Utility/Helpers/jucer_CodeHelpers.cpp.o
@@ -603,7 +603,7 @@ Source/Utility/Helpers/jucer_CodeHelpers.o: Source/Utility/Helpers/jucer_CodeHel
 
 # target to build an object file
 Source/Utility/Helpers/jucer_CodeHelpers.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/Helpers/jucer_CodeHelpers.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/Helpers/jucer_CodeHelpers.cpp.o
 .PHONY : Source/Utility/Helpers/jucer_CodeHelpers.cpp.o
 
 Source/Utility/Helpers/jucer_CodeHelpers.i: Source/Utility/Helpers/jucer_CodeHelpers.cpp.i
@@ -611,7 +611,7 @@ Source/Utility/Helpers/jucer_CodeHelpers.i: Source/Utility/Helpers/jucer_CodeHel
 
 # target to preprocess a source file
 Source/Utility/Helpers/jucer_CodeHelpers.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/Helpers/jucer_CodeHelpers.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/Helpers/jucer_CodeHelpers.cpp.i
 .PHONY : Source/Utility/Helpers/jucer_CodeHelpers.cpp.i
 
 Source/Utility/Helpers/jucer_CodeHelpers.s: Source/Utility/Helpers/jucer_CodeHelpers.cpp.s
@@ -619,7 +619,7 @@ Source/Utility/Helpers/jucer_CodeHelpers.s: Source/Utility/Helpers/jucer_CodeHel
 
 # target to generate assembly for a file
 Source/Utility/Helpers/jucer_CodeHelpers.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/Helpers/jucer_CodeHelpers.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/Helpers/jucer_CodeHelpers.cpp.s
 .PHONY : Source/Utility/Helpers/jucer_CodeHelpers.cpp.s
 
 Source/Utility/Helpers/jucer_FileHelpers.o: Source/Utility/Helpers/jucer_FileHelpers.cpp.o
@@ -627,7 +627,7 @@ Source/Utility/Helpers/jucer_FileHelpers.o: Source/Utility/Helpers/jucer_FileHel
 
 # target to build an object file
 Source/Utility/Helpers/jucer_FileHelpers.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/Helpers/jucer_FileHelpers.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/Helpers/jucer_FileHelpers.cpp.o
 .PHONY : Source/Utility/Helpers/jucer_FileHelpers.cpp.o
 
 Source/Utility/Helpers/jucer_FileHelpers.i: Source/Utility/Helpers/jucer_FileHelpers.cpp.i
@@ -635,7 +635,7 @@ Source/Utility/Helpers/jucer_FileHelpers.i: Source/Utility/Helpers/jucer_FileHel
 
 # target to preprocess a source file
 Source/Utility/Helpers/jucer_FileHelpers.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/Helpers/jucer_FileHelpers.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/Helpers/jucer_FileHelpers.cpp.i
 .PHONY : Source/Utility/Helpers/jucer_FileHelpers.cpp.i
 
 Source/Utility/Helpers/jucer_FileHelpers.s: Source/Utility/Helpers/jucer_FileHelpers.cpp.s
@@ -643,7 +643,7 @@ Source/Utility/Helpers/jucer_FileHelpers.s: Source/Utility/Helpers/jucer_FileHel
 
 # target to generate assembly for a file
 Source/Utility/Helpers/jucer_FileHelpers.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/Helpers/jucer_FileHelpers.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/Helpers/jucer_FileHelpers.cpp.s
 .PHONY : Source/Utility/Helpers/jucer_FileHelpers.cpp.s
 
 Source/Utility/Helpers/jucer_MiscUtilities.o: Source/Utility/Helpers/jucer_MiscUtilities.cpp.o
@@ -651,7 +651,7 @@ Source/Utility/Helpers/jucer_MiscUtilities.o: Source/Utility/Helpers/jucer_MiscU
 
 # target to build an object file
 Source/Utility/Helpers/jucer_MiscUtilities.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/Helpers/jucer_MiscUtilities.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/Helpers/jucer_MiscUtilities.cpp.o
 .PHONY : Source/Utility/Helpers/jucer_MiscUtilities.cpp.o
 
 Source/Utility/Helpers/jucer_MiscUtilities.i: Source/Utility/Helpers/jucer_MiscUtilities.cpp.i
@@ -659,7 +659,7 @@ Source/Utility/Helpers/jucer_MiscUtilities.i: Source/Utility/Helpers/jucer_MiscU
 
 # target to preprocess a source file
 Source/Utility/Helpers/jucer_MiscUtilities.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/Helpers/jucer_MiscUtilities.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/Helpers/jucer_MiscUtilities.cpp.i
 .PHONY : Source/Utility/Helpers/jucer_MiscUtilities.cpp.i
 
 Source/Utility/Helpers/jucer_MiscUtilities.s: Source/Utility/Helpers/jucer_MiscUtilities.cpp.s
@@ -667,7 +667,7 @@ Source/Utility/Helpers/jucer_MiscUtilities.s: Source/Utility/Helpers/jucer_MiscU
 
 # target to generate assembly for a file
 Source/Utility/Helpers/jucer_MiscUtilities.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/Helpers/jucer_MiscUtilities.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/Helpers/jucer_MiscUtilities.cpp.s
 .PHONY : Source/Utility/Helpers/jucer_MiscUtilities.cpp.s
 
 Source/Utility/Helpers/jucer_NewFileWizard.o: Source/Utility/Helpers/jucer_NewFileWizard.cpp.o
@@ -675,7 +675,7 @@ Source/Utility/Helpers/jucer_NewFileWizard.o: Source/Utility/Helpers/jucer_NewFi
 
 # target to build an object file
 Source/Utility/Helpers/jucer_NewFileWizard.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/Helpers/jucer_NewFileWizard.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/Helpers/jucer_NewFileWizard.cpp.o
 .PHONY : Source/Utility/Helpers/jucer_NewFileWizard.cpp.o
 
 Source/Utility/Helpers/jucer_NewFileWizard.i: Source/Utility/Helpers/jucer_NewFileWizard.cpp.i
@@ -683,7 +683,7 @@ Source/Utility/Helpers/jucer_NewFileWizard.i: Source/Utility/Helpers/jucer_NewFi
 
 # target to preprocess a source file
 Source/Utility/Helpers/jucer_NewFileWizard.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/Helpers/jucer_NewFileWizard.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/Helpers/jucer_NewFileWizard.cpp.i
 .PHONY : Source/Utility/Helpers/jucer_NewFileWizard.cpp.i
 
 Source/Utility/Helpers/jucer_NewFileWizard.s: Source/Utility/Helpers/jucer_NewFileWizard.cpp.s
@@ -691,7 +691,7 @@ Source/Utility/Helpers/jucer_NewFileWizard.s: Source/Utility/Helpers/jucer_NewFi
 
 # target to generate assembly for a file
 Source/Utility/Helpers/jucer_NewFileWizard.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/Helpers/jucer_NewFileWizard.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/Helpers/jucer_NewFileWizard.cpp.s
 .PHONY : Source/Utility/Helpers/jucer_NewFileWizard.cpp.s
 
 Source/Utility/Helpers/jucer_VersionInfo.o: Source/Utility/Helpers/jucer_VersionInfo.cpp.o
@@ -699,7 +699,7 @@ Source/Utility/Helpers/jucer_VersionInfo.o: Source/Utility/Helpers/jucer_Version
 
 # target to build an object file
 Source/Utility/Helpers/jucer_VersionInfo.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/Helpers/jucer_VersionInfo.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/Helpers/jucer_VersionInfo.cpp.o
 .PHONY : Source/Utility/Helpers/jucer_VersionInfo.cpp.o
 
 Source/Utility/Helpers/jucer_VersionInfo.i: Source/Utility/Helpers/jucer_VersionInfo.cpp.i
@@ -707,7 +707,7 @@ Source/Utility/Helpers/jucer_VersionInfo.i: Source/Utility/Helpers/jucer_Version
 
 # target to preprocess a source file
 Source/Utility/Helpers/jucer_VersionInfo.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/Helpers/jucer_VersionInfo.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/Helpers/jucer_VersionInfo.cpp.i
 .PHONY : Source/Utility/Helpers/jucer_VersionInfo.cpp.i
 
 Source/Utility/Helpers/jucer_VersionInfo.s: Source/Utility/Helpers/jucer_VersionInfo.cpp.s
@@ -715,7 +715,7 @@ Source/Utility/Helpers/jucer_VersionInfo.s: Source/Utility/Helpers/jucer_Version
 
 # target to generate assembly for a file
 Source/Utility/Helpers/jucer_VersionInfo.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/Helpers/jucer_VersionInfo.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/Helpers/jucer_VersionInfo.cpp.s
 .PHONY : Source/Utility/Helpers/jucer_VersionInfo.cpp.s
 
 Source/Utility/PIPs/jucer_PIPGenerator.o: Source/Utility/PIPs/jucer_PIPGenerator.cpp.o
@@ -723,7 +723,7 @@ Source/Utility/PIPs/jucer_PIPGenerator.o: Source/Utility/PIPs/jucer_PIPGenerator
 
 # target to build an object file
 Source/Utility/PIPs/jucer_PIPGenerator.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/PIPs/jucer_PIPGenerator.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/PIPs/jucer_PIPGenerator.cpp.o
 .PHONY : Source/Utility/PIPs/jucer_PIPGenerator.cpp.o
 
 Source/Utility/PIPs/jucer_PIPGenerator.i: Source/Utility/PIPs/jucer_PIPGenerator.cpp.i
@@ -731,7 +731,7 @@ Source/Utility/PIPs/jucer_PIPGenerator.i: Source/Utility/PIPs/jucer_PIPGenerator
 
 # target to preprocess a source file
 Source/Utility/PIPs/jucer_PIPGenerator.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/PIPs/jucer_PIPGenerator.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/PIPs/jucer_PIPGenerator.cpp.i
 .PHONY : Source/Utility/PIPs/jucer_PIPGenerator.cpp.i
 
 Source/Utility/PIPs/jucer_PIPGenerator.s: Source/Utility/PIPs/jucer_PIPGenerator.cpp.s
@@ -739,7 +739,7 @@ Source/Utility/PIPs/jucer_PIPGenerator.s: Source/Utility/PIPs/jucer_PIPGenerator
 
 # target to generate assembly for a file
 Source/Utility/PIPs/jucer_PIPGenerator.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/PIPs/jucer_PIPGenerator.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/PIPs/jucer_PIPGenerator.cpp.s
 .PHONY : Source/Utility/PIPs/jucer_PIPGenerator.cpp.s
 
 Source/Utility/UI/jucer_Icons.o: Source/Utility/UI/jucer_Icons.cpp.o
@@ -747,7 +747,7 @@ Source/Utility/UI/jucer_Icons.o: Source/Utility/UI/jucer_Icons.cpp.o
 
 # target to build an object file
 Source/Utility/UI/jucer_Icons.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/UI/jucer_Icons.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/UI/jucer_Icons.cpp.o
 .PHONY : Source/Utility/UI/jucer_Icons.cpp.o
 
 Source/Utility/UI/jucer_Icons.i: Source/Utility/UI/jucer_Icons.cpp.i
@@ -755,7 +755,7 @@ Source/Utility/UI/jucer_Icons.i: Source/Utility/UI/jucer_Icons.cpp.i
 
 # target to preprocess a source file
 Source/Utility/UI/jucer_Icons.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/UI/jucer_Icons.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/UI/jucer_Icons.cpp.i
 .PHONY : Source/Utility/UI/jucer_Icons.cpp.i
 
 Source/Utility/UI/jucer_Icons.s: Source/Utility/UI/jucer_Icons.cpp.s
@@ -763,7 +763,7 @@ Source/Utility/UI/jucer_Icons.s: Source/Utility/UI/jucer_Icons.cpp.s
 
 # target to generate assembly for a file
 Source/Utility/UI/jucer_Icons.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/UI/jucer_Icons.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/UI/jucer_Icons.cpp.s
 .PHONY : Source/Utility/UI/jucer_Icons.cpp.s
 
 Source/Utility/UI/jucer_JucerTreeViewBase.o: Source/Utility/UI/jucer_JucerTreeViewBase.cpp.o
@@ -771,7 +771,7 @@ Source/Utility/UI/jucer_JucerTreeViewBase.o: Source/Utility/UI/jucer_JucerTreeVi
 
 # target to build an object file
 Source/Utility/UI/jucer_JucerTreeViewBase.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/UI/jucer_JucerTreeViewBase.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/UI/jucer_JucerTreeViewBase.cpp.o
 .PHONY : Source/Utility/UI/jucer_JucerTreeViewBase.cpp.o
 
 Source/Utility/UI/jucer_JucerTreeViewBase.i: Source/Utility/UI/jucer_JucerTreeViewBase.cpp.i
@@ -779,7 +779,7 @@ Source/Utility/UI/jucer_JucerTreeViewBase.i: Source/Utility/UI/jucer_JucerTreeVi
 
 # target to preprocess a source file
 Source/Utility/UI/jucer_JucerTreeViewBase.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/UI/jucer_JucerTreeViewBase.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/UI/jucer_JucerTreeViewBase.cpp.i
 .PHONY : Source/Utility/UI/jucer_JucerTreeViewBase.cpp.i
 
 Source/Utility/UI/jucer_JucerTreeViewBase.s: Source/Utility/UI/jucer_JucerTreeViewBase.cpp.s
@@ -787,7 +787,7 @@ Source/Utility/UI/jucer_JucerTreeViewBase.s: Source/Utility/UI/jucer_JucerTreeVi
 
 # target to generate assembly for a file
 Source/Utility/UI/jucer_JucerTreeViewBase.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/UI/jucer_JucerTreeViewBase.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/UI/jucer_JucerTreeViewBase.cpp.s
 .PHONY : Source/Utility/UI/jucer_JucerTreeViewBase.cpp.s
 
 Source/Utility/UI/jucer_ProjucerLookAndFeel.o: Source/Utility/UI/jucer_ProjucerLookAndFeel.cpp.o
@@ -795,7 +795,7 @@ Source/Utility/UI/jucer_ProjucerLookAndFeel.o: Source/Utility/UI/jucer_ProjucerL
 
 # target to build an object file
 Source/Utility/UI/jucer_ProjucerLookAndFeel.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/UI/jucer_ProjucerLookAndFeel.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/UI/jucer_ProjucerLookAndFeel.cpp.o
 .PHONY : Source/Utility/UI/jucer_ProjucerLookAndFeel.cpp.o
 
 Source/Utility/UI/jucer_ProjucerLookAndFeel.i: Source/Utility/UI/jucer_ProjucerLookAndFeel.cpp.i
@@ -803,7 +803,7 @@ Source/Utility/UI/jucer_ProjucerLookAndFeel.i: Source/Utility/UI/jucer_ProjucerL
 
 # target to preprocess a source file
 Source/Utility/UI/jucer_ProjucerLookAndFeel.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/UI/jucer_ProjucerLookAndFeel.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/UI/jucer_ProjucerLookAndFeel.cpp.i
 .PHONY : Source/Utility/UI/jucer_ProjucerLookAndFeel.cpp.i
 
 Source/Utility/UI/jucer_ProjucerLookAndFeel.s: Source/Utility/UI/jucer_ProjucerLookAndFeel.cpp.s
@@ -811,7 +811,7 @@ Source/Utility/UI/jucer_ProjucerLookAndFeel.s: Source/Utility/UI/jucer_ProjucerL
 
 # target to generate assembly for a file
 Source/Utility/UI/jucer_ProjucerLookAndFeel.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/UI/jucer_ProjucerLookAndFeel.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/UI/jucer_ProjucerLookAndFeel.cpp.s
 .PHONY : Source/Utility/UI/jucer_ProjucerLookAndFeel.cpp.s
 
 Source/Utility/UI/jucer_SlidingPanelComponent.o: Source/Utility/UI/jucer_SlidingPanelComponent.cpp.o
@@ -819,7 +819,7 @@ Source/Utility/UI/jucer_SlidingPanelComponent.o: Source/Utility/UI/jucer_Sliding
 
 # target to build an object file
 Source/Utility/UI/jucer_SlidingPanelComponent.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/UI/jucer_SlidingPanelComponent.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/UI/jucer_SlidingPanelComponent.cpp.o
 .PHONY : Source/Utility/UI/jucer_SlidingPanelComponent.cpp.o
 
 Source/Utility/UI/jucer_SlidingPanelComponent.i: Source/Utility/UI/jucer_SlidingPanelComponent.cpp.i
@@ -827,7 +827,7 @@ Source/Utility/UI/jucer_SlidingPanelComponent.i: Source/Utility/UI/jucer_Sliding
 
 # target to preprocess a source file
 Source/Utility/UI/jucer_SlidingPanelComponent.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/UI/jucer_SlidingPanelComponent.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/UI/jucer_SlidingPanelComponent.cpp.i
 .PHONY : Source/Utility/UI/jucer_SlidingPanelComponent.cpp.i
 
 Source/Utility/UI/jucer_SlidingPanelComponent.s: Source/Utility/UI/jucer_SlidingPanelComponent.cpp.s
@@ -835,7 +835,7 @@ Source/Utility/UI/jucer_SlidingPanelComponent.s: Source/Utility/UI/jucer_Sliding
 
 # target to generate assembly for a file
 Source/Utility/UI/jucer_SlidingPanelComponent.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/UI/jucer_SlidingPanelComponent.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/Source/Utility/UI/jucer_SlidingPanelComponent.cpp.s
 .PHONY : Source/Utility/UI/jucer_SlidingPanelComponent.cpp.s
 
 __/Build/juce_build_tools/juce_build_tools.o: __/Build/juce_build_tools/juce_build_tools.cpp.o
@@ -843,7 +843,7 @@ __/Build/juce_build_tools/juce_build_tools.o: __/Build/juce_build_tools/juce_bui
 
 # target to build an object file
 __/Build/juce_build_tools/juce_build_tools.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/Build/juce_build_tools/juce_build_tools.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/Build/juce_build_tools/juce_build_tools.cpp.o
 .PHONY : __/Build/juce_build_tools/juce_build_tools.cpp.o
 
 __/Build/juce_build_tools/juce_build_tools.i: __/Build/juce_build_tools/juce_build_tools.cpp.i
@@ -851,7 +851,7 @@ __/Build/juce_build_tools/juce_build_tools.i: __/Build/juce_build_tools/juce_bui
 
 # target to preprocess a source file
 __/Build/juce_build_tools/juce_build_tools.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/Build/juce_build_tools/juce_build_tools.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/Build/juce_build_tools/juce_build_tools.cpp.i
 .PHONY : __/Build/juce_build_tools/juce_build_tools.cpp.i
 
 __/Build/juce_build_tools/juce_build_tools.s: __/Build/juce_build_tools/juce_build_tools.cpp.s
@@ -859,7 +859,7 @@ __/Build/juce_build_tools/juce_build_tools.s: __/Build/juce_build_tools/juce_bui
 
 # target to generate assembly for a file
 __/Build/juce_build_tools/juce_build_tools.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/Build/juce_build_tools/juce_build_tools.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/Build/juce_build_tools/juce_build_tools.cpp.s
 .PHONY : __/Build/juce_build_tools/juce_build_tools.cpp.s
 
 __/__/modules/juce_core/juce_core.o: __/__/modules/juce_core/juce_core.mm.o
@@ -867,7 +867,7 @@ __/__/modules/juce_core/juce_core.o: __/__/modules/juce_core/juce_core.mm.o
 
 # target to build an object file
 __/__/modules/juce_core/juce_core.mm.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_core/juce_core.mm.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_core/juce_core.mm.o
 .PHONY : __/__/modules/juce_core/juce_core.mm.o
 
 __/__/modules/juce_core/juce_core.i: __/__/modules/juce_core/juce_core.mm.i
@@ -875,7 +875,7 @@ __/__/modules/juce_core/juce_core.i: __/__/modules/juce_core/juce_core.mm.i
 
 # target to preprocess a source file
 __/__/modules/juce_core/juce_core.mm.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_core/juce_core.mm.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_core/juce_core.mm.i
 .PHONY : __/__/modules/juce_core/juce_core.mm.i
 
 __/__/modules/juce_core/juce_core.s: __/__/modules/juce_core/juce_core.mm.s
@@ -883,7 +883,7 @@ __/__/modules/juce_core/juce_core.s: __/__/modules/juce_core/juce_core.mm.s
 
 # target to generate assembly for a file
 __/__/modules/juce_core/juce_core.mm.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_core/juce_core.mm.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_core/juce_core.mm.s
 .PHONY : __/__/modules/juce_core/juce_core.mm.s
 
 __/__/modules/juce_core/juce_core_CompilationTime.o: __/__/modules/juce_core/juce_core_CompilationTime.cpp.o
@@ -891,7 +891,7 @@ __/__/modules/juce_core/juce_core_CompilationTime.o: __/__/modules/juce_core/juc
 
 # target to build an object file
 __/__/modules/juce_core/juce_core_CompilationTime.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_core/juce_core_CompilationTime.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_core/juce_core_CompilationTime.cpp.o
 .PHONY : __/__/modules/juce_core/juce_core_CompilationTime.cpp.o
 
 __/__/modules/juce_core/juce_core_CompilationTime.i: __/__/modules/juce_core/juce_core_CompilationTime.cpp.i
@@ -899,7 +899,7 @@ __/__/modules/juce_core/juce_core_CompilationTime.i: __/__/modules/juce_core/juc
 
 # target to preprocess a source file
 __/__/modules/juce_core/juce_core_CompilationTime.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_core/juce_core_CompilationTime.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_core/juce_core_CompilationTime.cpp.i
 .PHONY : __/__/modules/juce_core/juce_core_CompilationTime.cpp.i
 
 __/__/modules/juce_core/juce_core_CompilationTime.s: __/__/modules/juce_core/juce_core_CompilationTime.cpp.s
@@ -907,7 +907,7 @@ __/__/modules/juce_core/juce_core_CompilationTime.s: __/__/modules/juce_core/juc
 
 # target to generate assembly for a file
 __/__/modules/juce_core/juce_core_CompilationTime.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_core/juce_core_CompilationTime.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_core/juce_core_CompilationTime.cpp.s
 .PHONY : __/__/modules/juce_core/juce_core_CompilationTime.cpp.s
 
 __/__/modules/juce_cryptography/juce_cryptography.o: __/__/modules/juce_cryptography/juce_cryptography.mm.o
@@ -915,7 +915,7 @@ __/__/modules/juce_cryptography/juce_cryptography.o: __/__/modules/juce_cryptogr
 
 # target to build an object file
 __/__/modules/juce_cryptography/juce_cryptography.mm.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_cryptography/juce_cryptography.mm.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_cryptography/juce_cryptography.mm.o
 .PHONY : __/__/modules/juce_cryptography/juce_cryptography.mm.o
 
 __/__/modules/juce_cryptography/juce_cryptography.i: __/__/modules/juce_cryptography/juce_cryptography.mm.i
@@ -923,7 +923,7 @@ __/__/modules/juce_cryptography/juce_cryptography.i: __/__/modules/juce_cryptogr
 
 # target to preprocess a source file
 __/__/modules/juce_cryptography/juce_cryptography.mm.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_cryptography/juce_cryptography.mm.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_cryptography/juce_cryptography.mm.i
 .PHONY : __/__/modules/juce_cryptography/juce_cryptography.mm.i
 
 __/__/modules/juce_cryptography/juce_cryptography.s: __/__/modules/juce_cryptography/juce_cryptography.mm.s
@@ -931,7 +931,7 @@ __/__/modules/juce_cryptography/juce_cryptography.s: __/__/modules/juce_cryptogr
 
 # target to generate assembly for a file
 __/__/modules/juce_cryptography/juce_cryptography.mm.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_cryptography/juce_cryptography.mm.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_cryptography/juce_cryptography.mm.s
 .PHONY : __/__/modules/juce_cryptography/juce_cryptography.mm.s
 
 __/__/modules/juce_data_structures/juce_data_structures.o: __/__/modules/juce_data_structures/juce_data_structures.mm.o
@@ -939,7 +939,7 @@ __/__/modules/juce_data_structures/juce_data_structures.o: __/__/modules/juce_da
 
 # target to build an object file
 __/__/modules/juce_data_structures/juce_data_structures.mm.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_data_structures/juce_data_structures.mm.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_data_structures/juce_data_structures.mm.o
 .PHONY : __/__/modules/juce_data_structures/juce_data_structures.mm.o
 
 __/__/modules/juce_data_structures/juce_data_structures.i: __/__/modules/juce_data_structures/juce_data_structures.mm.i
@@ -947,7 +947,7 @@ __/__/modules/juce_data_structures/juce_data_structures.i: __/__/modules/juce_da
 
 # target to preprocess a source file
 __/__/modules/juce_data_structures/juce_data_structures.mm.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_data_structures/juce_data_structures.mm.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_data_structures/juce_data_structures.mm.i
 .PHONY : __/__/modules/juce_data_structures/juce_data_structures.mm.i
 
 __/__/modules/juce_data_structures/juce_data_structures.s: __/__/modules/juce_data_structures/juce_data_structures.mm.s
@@ -955,7 +955,7 @@ __/__/modules/juce_data_structures/juce_data_structures.s: __/__/modules/juce_da
 
 # target to generate assembly for a file
 __/__/modules/juce_data_structures/juce_data_structures.mm.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_data_structures/juce_data_structures.mm.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_data_structures/juce_data_structures.mm.s
 .PHONY : __/__/modules/juce_data_structures/juce_data_structures.mm.s
 
 __/__/modules/juce_events/juce_events.o: __/__/modules/juce_events/juce_events.mm.o
@@ -963,7 +963,7 @@ __/__/modules/juce_events/juce_events.o: __/__/modules/juce_events/juce_events.m
 
 # target to build an object file
 __/__/modules/juce_events/juce_events.mm.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_events/juce_events.mm.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_events/juce_events.mm.o
 .PHONY : __/__/modules/juce_events/juce_events.mm.o
 
 __/__/modules/juce_events/juce_events.i: __/__/modules/juce_events/juce_events.mm.i
@@ -971,7 +971,7 @@ __/__/modules/juce_events/juce_events.i: __/__/modules/juce_events/juce_events.m
 
 # target to preprocess a source file
 __/__/modules/juce_events/juce_events.mm.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_events/juce_events.mm.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_events/juce_events.mm.i
 .PHONY : __/__/modules/juce_events/juce_events.mm.i
 
 __/__/modules/juce_events/juce_events.s: __/__/modules/juce_events/juce_events.mm.s
@@ -979,7 +979,7 @@ __/__/modules/juce_events/juce_events.s: __/__/modules/juce_events/juce_events.m
 
 # target to generate assembly for a file
 __/__/modules/juce_events/juce_events.mm.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_events/juce_events.mm.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_events/juce_events.mm.s
 .PHONY : __/__/modules/juce_events/juce_events.mm.s
 
 __/__/modules/juce_graphics/juce_graphics.o: __/__/modules/juce_graphics/juce_graphics.mm.o
@@ -987,7 +987,7 @@ __/__/modules/juce_graphics/juce_graphics.o: __/__/modules/juce_graphics/juce_gr
 
 # target to build an object file
 __/__/modules/juce_graphics/juce_graphics.mm.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_graphics/juce_graphics.mm.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_graphics/juce_graphics.mm.o
 .PHONY : __/__/modules/juce_graphics/juce_graphics.mm.o
 
 __/__/modules/juce_graphics/juce_graphics.i: __/__/modules/juce_graphics/juce_graphics.mm.i
@@ -995,7 +995,7 @@ __/__/modules/juce_graphics/juce_graphics.i: __/__/modules/juce_graphics/juce_gr
 
 # target to preprocess a source file
 __/__/modules/juce_graphics/juce_graphics.mm.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_graphics/juce_graphics.mm.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_graphics/juce_graphics.mm.i
 .PHONY : __/__/modules/juce_graphics/juce_graphics.mm.i
 
 __/__/modules/juce_graphics/juce_graphics.s: __/__/modules/juce_graphics/juce_graphics.mm.s
@@ -1003,7 +1003,7 @@ __/__/modules/juce_graphics/juce_graphics.s: __/__/modules/juce_graphics/juce_gr
 
 # target to generate assembly for a file
 __/__/modules/juce_graphics/juce_graphics.mm.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_graphics/juce_graphics.mm.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_graphics/juce_graphics.mm.s
 .PHONY : __/__/modules/juce_graphics/juce_graphics.mm.s
 
 __/__/modules/juce_graphics/juce_graphics_Harfbuzz.o: __/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.o
@@ -1011,7 +1011,7 @@ __/__/modules/juce_graphics/juce_graphics_Harfbuzz.o: __/__/modules/juce_graphic
 
 # target to build an object file
 __/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.o
 .PHONY : __/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.o
 
 __/__/modules/juce_graphics/juce_graphics_Harfbuzz.i: __/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.i
@@ -1019,7 +1019,7 @@ __/__/modules/juce_graphics/juce_graphics_Harfbuzz.i: __/__/modules/juce_graphic
 
 # target to preprocess a source file
 __/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.i
 .PHONY : __/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.i
 
 __/__/modules/juce_graphics/juce_graphics_Harfbuzz.s: __/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.s
@@ -1027,7 +1027,7 @@ __/__/modules/juce_graphics/juce_graphics_Harfbuzz.s: __/__/modules/juce_graphic
 
 # target to generate assembly for a file
 __/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.s
 .PHONY : __/__/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.s
 
 __/__/modules/juce_graphics/juce_graphics_Sheenbidi.o: __/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.o
@@ -1035,7 +1035,7 @@ __/__/modules/juce_graphics/juce_graphics_Sheenbidi.o: __/__/modules/juce_graphi
 
 # target to build an object file
 __/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.o
 .PHONY : __/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.o
 
 __/__/modules/juce_graphics/juce_graphics_Sheenbidi.i: __/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.i
@@ -1043,7 +1043,7 @@ __/__/modules/juce_graphics/juce_graphics_Sheenbidi.i: __/__/modules/juce_graphi
 
 # target to preprocess a source file
 __/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.i
 .PHONY : __/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.i
 
 __/__/modules/juce_graphics/juce_graphics_Sheenbidi.s: __/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.s
@@ -1051,7 +1051,7 @@ __/__/modules/juce_graphics/juce_graphics_Sheenbidi.s: __/__/modules/juce_graphi
 
 # target to generate assembly for a file
 __/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.s
 .PHONY : __/__/modules/juce_graphics/juce_graphics_Sheenbidi.c.s
 
 __/__/modules/juce_gui_basics/juce_gui_basics.o: __/__/modules/juce_gui_basics/juce_gui_basics.mm.o
@@ -1059,7 +1059,7 @@ __/__/modules/juce_gui_basics/juce_gui_basics.o: __/__/modules/juce_gui_basics/j
 
 # target to build an object file
 __/__/modules/juce_gui_basics/juce_gui_basics.mm.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_gui_basics/juce_gui_basics.mm.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_gui_basics/juce_gui_basics.mm.o
 .PHONY : __/__/modules/juce_gui_basics/juce_gui_basics.mm.o
 
 __/__/modules/juce_gui_basics/juce_gui_basics.i: __/__/modules/juce_gui_basics/juce_gui_basics.mm.i
@@ -1067,7 +1067,7 @@ __/__/modules/juce_gui_basics/juce_gui_basics.i: __/__/modules/juce_gui_basics/j
 
 # target to preprocess a source file
 __/__/modules/juce_gui_basics/juce_gui_basics.mm.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_gui_basics/juce_gui_basics.mm.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_gui_basics/juce_gui_basics.mm.i
 .PHONY : __/__/modules/juce_gui_basics/juce_gui_basics.mm.i
 
 __/__/modules/juce_gui_basics/juce_gui_basics.s: __/__/modules/juce_gui_basics/juce_gui_basics.mm.s
@@ -1075,7 +1075,7 @@ __/__/modules/juce_gui_basics/juce_gui_basics.s: __/__/modules/juce_gui_basics/j
 
 # target to generate assembly for a file
 __/__/modules/juce_gui_basics/juce_gui_basics.mm.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_gui_basics/juce_gui_basics.mm.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_gui_basics/juce_gui_basics.mm.s
 .PHONY : __/__/modules/juce_gui_basics/juce_gui_basics.mm.s
 
 __/__/modules/juce_gui_extra/juce_gui_extra.o: __/__/modules/juce_gui_extra/juce_gui_extra.mm.o
@@ -1083,7 +1083,7 @@ __/__/modules/juce_gui_extra/juce_gui_extra.o: __/__/modules/juce_gui_extra/juce
 
 # target to build an object file
 __/__/modules/juce_gui_extra/juce_gui_extra.mm.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_gui_extra/juce_gui_extra.mm.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_gui_extra/juce_gui_extra.mm.o
 .PHONY : __/__/modules/juce_gui_extra/juce_gui_extra.mm.o
 
 __/__/modules/juce_gui_extra/juce_gui_extra.i: __/__/modules/juce_gui_extra/juce_gui_extra.mm.i
@@ -1091,7 +1091,7 @@ __/__/modules/juce_gui_extra/juce_gui_extra.i: __/__/modules/juce_gui_extra/juce
 
 # target to preprocess a source file
 __/__/modules/juce_gui_extra/juce_gui_extra.mm.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_gui_extra/juce_gui_extra.mm.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_gui_extra/juce_gui_extra.mm.i
 .PHONY : __/__/modules/juce_gui_extra/juce_gui_extra.mm.i
 
 __/__/modules/juce_gui_extra/juce_gui_extra.s: __/__/modules/juce_gui_extra/juce_gui_extra.mm.s
@@ -1099,7 +1099,7 @@ __/__/modules/juce_gui_extra/juce_gui_extra.s: __/__/modules/juce_gui_extra/juce
 
 # target to generate assembly for a file
 __/__/modules/juce_gui_extra/juce_gui_extra.mm.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_gui_extra/juce_gui_extra.mm.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/__/__/modules/juce_gui_extra/juce_gui_extra.mm.s
 .PHONY : __/__/modules/juce_gui_extra/juce_gui_extra.mm.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData1.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData1.cpp.o
@@ -1107,7 +1107,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData1.o: juce_binarydata_Proj
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData1.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData1.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData1.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData1.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData1.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData1.cpp.i
@@ -1115,7 +1115,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData1.i: juce_binarydata_Proj
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData1.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData1.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData1.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData1.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData1.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData1.cpp.s
@@ -1123,7 +1123,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData1.s: juce_binarydata_Proj
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData1.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData1.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData1.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData1.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData10.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData10.cpp.o
@@ -1131,7 +1131,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData10.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData10.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData10.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData10.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData10.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData10.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData10.cpp.i
@@ -1139,7 +1139,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData10.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData10.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData10.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData10.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData10.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData10.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData10.cpp.s
@@ -1147,7 +1147,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData10.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData10.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData10.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData10.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData10.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData11.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData11.cpp.o
@@ -1155,7 +1155,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData11.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData11.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData11.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData11.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData11.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData11.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData11.cpp.i
@@ -1163,7 +1163,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData11.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData11.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData11.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData11.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData11.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData11.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData11.cpp.s
@@ -1171,7 +1171,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData11.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData11.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData11.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData11.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData11.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData12.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData12.cpp.o
@@ -1179,7 +1179,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData12.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData12.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData12.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData12.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData12.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData12.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData12.cpp.i
@@ -1187,7 +1187,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData12.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData12.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData12.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData12.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData12.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData12.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData12.cpp.s
@@ -1195,7 +1195,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData12.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData12.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData12.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData12.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData12.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData13.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData13.cpp.o
@@ -1203,7 +1203,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData13.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData13.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData13.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData13.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData13.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData13.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData13.cpp.i
@@ -1211,7 +1211,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData13.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData13.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData13.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData13.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData13.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData13.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData13.cpp.s
@@ -1219,7 +1219,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData13.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData13.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData13.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData13.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData13.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData14.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData14.cpp.o
@@ -1227,7 +1227,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData14.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData14.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData14.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData14.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData14.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData14.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData14.cpp.i
@@ -1235,7 +1235,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData14.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData14.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData14.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData14.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData14.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData14.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData14.cpp.s
@@ -1243,7 +1243,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData14.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData14.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData14.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData14.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData14.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData15.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData15.cpp.o
@@ -1251,7 +1251,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData15.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData15.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData15.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData15.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData15.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData15.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData15.cpp.i
@@ -1259,7 +1259,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData15.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData15.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData15.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData15.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData15.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData15.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData15.cpp.s
@@ -1267,7 +1267,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData15.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData15.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData15.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData15.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData15.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData16.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData16.cpp.o
@@ -1275,7 +1275,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData16.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData16.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData16.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData16.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData16.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData16.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData16.cpp.i
@@ -1283,7 +1283,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData16.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData16.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData16.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData16.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData16.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData16.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData16.cpp.s
@@ -1291,7 +1291,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData16.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData16.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData16.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData16.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData16.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData17.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData17.cpp.o
@@ -1299,7 +1299,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData17.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData17.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData17.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData17.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData17.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData17.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData17.cpp.i
@@ -1307,7 +1307,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData17.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData17.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData17.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData17.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData17.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData17.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData17.cpp.s
@@ -1315,7 +1315,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData17.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData17.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData17.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData17.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData17.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData18.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData18.cpp.o
@@ -1323,7 +1323,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData18.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData18.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData18.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData18.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData18.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData18.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData18.cpp.i
@@ -1331,7 +1331,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData18.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData18.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData18.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData18.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData18.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData18.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData18.cpp.s
@@ -1339,7 +1339,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData18.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData18.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData18.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData18.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData18.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData19.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData19.cpp.o
@@ -1347,7 +1347,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData19.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData19.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData19.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData19.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData19.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData19.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData19.cpp.i
@@ -1355,7 +1355,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData19.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData19.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData19.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData19.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData19.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData19.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData19.cpp.s
@@ -1363,7 +1363,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData19.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData19.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData19.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData19.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData19.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData2.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData2.cpp.o
@@ -1371,7 +1371,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData2.o: juce_binarydata_Proj
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData2.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData2.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData2.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData2.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData2.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData2.cpp.i
@@ -1379,7 +1379,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData2.i: juce_binarydata_Proj
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData2.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData2.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData2.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData2.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData2.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData2.cpp.s
@@ -1387,7 +1387,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData2.s: juce_binarydata_Proj
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData2.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData2.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData2.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData2.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData20.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData20.cpp.o
@@ -1395,7 +1395,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData20.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData20.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData20.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData20.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData20.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData20.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData20.cpp.i
@@ -1403,7 +1403,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData20.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData20.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData20.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData20.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData20.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData20.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData20.cpp.s
@@ -1411,7 +1411,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData20.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData20.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData20.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData20.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData20.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData21.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData21.cpp.o
@@ -1419,7 +1419,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData21.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData21.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData21.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData21.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData21.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData21.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData21.cpp.i
@@ -1427,7 +1427,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData21.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData21.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData21.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData21.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData21.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData21.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData21.cpp.s
@@ -1435,7 +1435,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData21.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData21.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData21.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData21.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData21.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData22.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData22.cpp.o
@@ -1443,7 +1443,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData22.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData22.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData22.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData22.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData22.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData22.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData22.cpp.i
@@ -1451,7 +1451,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData22.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData22.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData22.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData22.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData22.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData22.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData22.cpp.s
@@ -1459,7 +1459,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData22.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData22.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData22.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData22.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData22.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData23.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData23.cpp.o
@@ -1467,7 +1467,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData23.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData23.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData23.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData23.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData23.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData23.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData23.cpp.i
@@ -1475,7 +1475,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData23.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData23.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData23.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData23.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData23.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData23.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData23.cpp.s
@@ -1483,7 +1483,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData23.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData23.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData23.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData23.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData23.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData24.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData24.cpp.o
@@ -1491,7 +1491,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData24.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData24.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData24.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData24.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData24.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData24.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData24.cpp.i
@@ -1499,7 +1499,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData24.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData24.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData24.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData24.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData24.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData24.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData24.cpp.s
@@ -1507,7 +1507,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData24.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData24.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData24.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData24.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData24.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData25.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData25.cpp.o
@@ -1515,7 +1515,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData25.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData25.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData25.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData25.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData25.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData25.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData25.cpp.i
@@ -1523,7 +1523,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData25.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData25.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData25.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData25.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData25.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData25.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData25.cpp.s
@@ -1531,7 +1531,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData25.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData25.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData25.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData25.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData25.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData26.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData26.cpp.o
@@ -1539,7 +1539,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData26.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData26.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData26.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData26.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData26.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData26.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData26.cpp.i
@@ -1547,7 +1547,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData26.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData26.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData26.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData26.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData26.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData26.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData26.cpp.s
@@ -1555,7 +1555,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData26.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData26.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData26.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData26.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData26.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData27.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData27.cpp.o
@@ -1563,7 +1563,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData27.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData27.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData27.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData27.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData27.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData27.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData27.cpp.i
@@ -1571,7 +1571,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData27.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData27.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData27.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData27.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData27.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData27.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData27.cpp.s
@@ -1579,7 +1579,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData27.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData27.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData27.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData27.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData27.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData28.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData28.cpp.o
@@ -1587,7 +1587,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData28.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData28.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData28.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData28.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData28.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData28.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData28.cpp.i
@@ -1595,7 +1595,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData28.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData28.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData28.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData28.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData28.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData28.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData28.cpp.s
@@ -1603,7 +1603,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData28.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData28.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData28.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData28.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData28.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData29.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData29.cpp.o
@@ -1611,7 +1611,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData29.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData29.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData29.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData29.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData29.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData29.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData29.cpp.i
@@ -1619,7 +1619,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData29.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData29.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData29.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData29.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData29.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData29.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData29.cpp.s
@@ -1627,7 +1627,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData29.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData29.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData29.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData29.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData29.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData3.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData3.cpp.o
@@ -1635,7 +1635,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData3.o: juce_binarydata_Proj
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData3.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData3.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData3.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData3.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData3.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData3.cpp.i
@@ -1643,7 +1643,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData3.i: juce_binarydata_Proj
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData3.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData3.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData3.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData3.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData3.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData3.cpp.s
@@ -1651,7 +1651,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData3.s: juce_binarydata_Proj
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData3.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData3.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData3.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData3.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData30.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData30.cpp.o
@@ -1659,7 +1659,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData30.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData30.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData30.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData30.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData30.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData30.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData30.cpp.i
@@ -1667,7 +1667,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData30.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData30.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData30.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData30.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData30.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData30.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData30.cpp.s
@@ -1675,7 +1675,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData30.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData30.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData30.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData30.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData30.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData31.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData31.cpp.o
@@ -1683,7 +1683,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData31.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData31.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData31.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData31.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData31.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData31.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData31.cpp.i
@@ -1691,7 +1691,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData31.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData31.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData31.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData31.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData31.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData31.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData31.cpp.s
@@ -1699,7 +1699,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData31.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData31.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData31.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData31.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData31.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData32.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData32.cpp.o
@@ -1707,7 +1707,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData32.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData32.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData32.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData32.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData32.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData32.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData32.cpp.i
@@ -1715,7 +1715,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData32.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData32.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData32.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData32.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData32.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData32.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData32.cpp.s
@@ -1723,7 +1723,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData32.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData32.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData32.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData32.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData32.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData33.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData33.cpp.o
@@ -1731,7 +1731,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData33.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData33.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData33.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData33.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData33.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData33.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData33.cpp.i
@@ -1739,7 +1739,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData33.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData33.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData33.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData33.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData33.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData33.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData33.cpp.s
@@ -1747,7 +1747,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData33.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData33.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData33.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData33.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData33.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData34.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData34.cpp.o
@@ -1755,7 +1755,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData34.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData34.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData34.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData34.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData34.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData34.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData34.cpp.i
@@ -1763,7 +1763,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData34.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData34.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData34.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData34.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData34.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData34.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData34.cpp.s
@@ -1771,7 +1771,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData34.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData34.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData34.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData34.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData34.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData35.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData35.cpp.o
@@ -1779,7 +1779,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData35.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData35.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData35.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData35.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData35.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData35.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData35.cpp.i
@@ -1787,7 +1787,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData35.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData35.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData35.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData35.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData35.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData35.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData35.cpp.s
@@ -1795,7 +1795,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData35.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData35.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData35.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData35.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData35.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData36.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData36.cpp.o
@@ -1803,7 +1803,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData36.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData36.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData36.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData36.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData36.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData36.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData36.cpp.i
@@ -1811,7 +1811,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData36.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData36.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData36.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData36.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData36.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData36.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData36.cpp.s
@@ -1819,7 +1819,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData36.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData36.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData36.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData36.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData36.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData37.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData37.cpp.o
@@ -1827,7 +1827,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData37.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData37.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData37.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData37.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData37.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData37.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData37.cpp.i
@@ -1835,7 +1835,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData37.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData37.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData37.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData37.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData37.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData37.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData37.cpp.s
@@ -1843,7 +1843,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData37.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData37.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData37.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData37.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData37.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData38.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData38.cpp.o
@@ -1851,7 +1851,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData38.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData38.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData38.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData38.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData38.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData38.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData38.cpp.i
@@ -1859,7 +1859,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData38.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData38.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData38.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData38.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData38.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData38.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData38.cpp.s
@@ -1867,7 +1867,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData38.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData38.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData38.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData38.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData38.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData39.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData39.cpp.o
@@ -1875,7 +1875,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData39.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData39.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData39.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData39.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData39.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData39.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData39.cpp.i
@@ -1883,7 +1883,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData39.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData39.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData39.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData39.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData39.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData39.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData39.cpp.s
@@ -1891,7 +1891,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData39.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData39.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData39.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData39.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData39.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData4.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData4.cpp.o
@@ -1899,7 +1899,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData4.o: juce_binarydata_Proj
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData4.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData4.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData4.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData4.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData4.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData4.cpp.i
@@ -1907,7 +1907,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData4.i: juce_binarydata_Proj
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData4.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData4.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData4.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData4.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData4.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData4.cpp.s
@@ -1915,7 +1915,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData4.s: juce_binarydata_Proj
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData4.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData4.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData4.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData4.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData40.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData40.cpp.o
@@ -1923,7 +1923,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData40.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData40.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData40.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData40.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData40.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData40.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData40.cpp.i
@@ -1931,7 +1931,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData40.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData40.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData40.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData40.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData40.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData40.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData40.cpp.s
@@ -1939,7 +1939,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData40.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData40.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData40.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData40.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData40.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData41.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData41.cpp.o
@@ -1947,7 +1947,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData41.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData41.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData41.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData41.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData41.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData41.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData41.cpp.i
@@ -1955,7 +1955,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData41.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData41.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData41.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData41.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData41.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData41.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData41.cpp.s
@@ -1963,7 +1963,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData41.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData41.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData41.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData41.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData41.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData42.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData42.cpp.o
@@ -1971,7 +1971,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData42.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData42.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData42.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData42.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData42.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData42.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData42.cpp.i
@@ -1979,7 +1979,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData42.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData42.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData42.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData42.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData42.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData42.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData42.cpp.s
@@ -1987,7 +1987,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData42.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData42.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData42.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData42.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData42.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData43.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData43.cpp.o
@@ -1995,7 +1995,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData43.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData43.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData43.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData43.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData43.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData43.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData43.cpp.i
@@ -2003,7 +2003,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData43.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData43.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData43.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData43.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData43.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData43.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData43.cpp.s
@@ -2011,7 +2011,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData43.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData43.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData43.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData43.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData43.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData44.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData44.cpp.o
@@ -2019,7 +2019,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData44.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData44.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData44.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData44.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData44.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData44.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData44.cpp.i
@@ -2027,7 +2027,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData44.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData44.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData44.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData44.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData44.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData44.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData44.cpp.s
@@ -2035,7 +2035,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData44.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData44.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData44.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData44.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData44.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData45.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData45.cpp.o
@@ -2043,7 +2043,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData45.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData45.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData45.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData45.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData45.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData45.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData45.cpp.i
@@ -2051,7 +2051,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData45.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData45.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData45.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData45.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData45.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData45.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData45.cpp.s
@@ -2059,7 +2059,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData45.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData45.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData45.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData45.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData45.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData46.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData46.cpp.o
@@ -2067,7 +2067,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData46.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData46.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData46.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData46.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData46.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData46.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData46.cpp.i
@@ -2075,7 +2075,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData46.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData46.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData46.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData46.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData46.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData46.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData46.cpp.s
@@ -2083,7 +2083,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData46.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData46.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData46.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData46.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData46.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData47.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData47.cpp.o
@@ -2091,7 +2091,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData47.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData47.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData47.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData47.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData47.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData47.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData47.cpp.i
@@ -2099,7 +2099,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData47.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData47.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData47.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData47.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData47.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData47.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData47.cpp.s
@@ -2107,7 +2107,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData47.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData47.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData47.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData47.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData47.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData48.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData48.cpp.o
@@ -2115,7 +2115,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData48.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData48.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData48.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData48.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData48.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData48.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData48.cpp.i
@@ -2123,7 +2123,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData48.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData48.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData48.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData48.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData48.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData48.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData48.cpp.s
@@ -2131,7 +2131,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData48.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData48.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData48.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData48.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData48.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData49.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData49.cpp.o
@@ -2139,7 +2139,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData49.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData49.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData49.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData49.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData49.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData49.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData49.cpp.i
@@ -2147,7 +2147,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData49.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData49.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData49.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData49.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData49.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData49.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData49.cpp.s
@@ -2155,7 +2155,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData49.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData49.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData49.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData49.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData49.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData5.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData5.cpp.o
@@ -2163,7 +2163,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData5.o: juce_binarydata_Proj
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData5.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData5.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData5.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData5.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData5.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData5.cpp.i
@@ -2171,7 +2171,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData5.i: juce_binarydata_Proj
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData5.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData5.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData5.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData5.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData5.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData5.cpp.s
@@ -2179,7 +2179,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData5.s: juce_binarydata_Proj
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData5.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData5.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData5.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData5.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData50.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData50.cpp.o
@@ -2187,7 +2187,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData50.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData50.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData50.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData50.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData50.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData50.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData50.cpp.i
@@ -2195,7 +2195,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData50.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData50.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData50.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData50.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData50.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData50.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData50.cpp.s
@@ -2203,7 +2203,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData50.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData50.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData50.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData50.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData50.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData51.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData51.cpp.o
@@ -2211,7 +2211,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData51.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData51.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData51.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData51.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData51.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData51.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData51.cpp.i
@@ -2219,7 +2219,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData51.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData51.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData51.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData51.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData51.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData51.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData51.cpp.s
@@ -2227,7 +2227,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData51.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData51.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData51.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData51.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData51.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData52.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData52.cpp.o
@@ -2235,7 +2235,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData52.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData52.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData52.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData52.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData52.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData52.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData52.cpp.i
@@ -2243,7 +2243,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData52.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData52.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData52.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData52.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData52.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData52.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData52.cpp.s
@@ -2251,7 +2251,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData52.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData52.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData52.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData52.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData52.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData53.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData53.cpp.o
@@ -2259,7 +2259,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData53.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData53.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData53.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData53.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData53.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData53.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData53.cpp.i
@@ -2267,7 +2267,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData53.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData53.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData53.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData53.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData53.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData53.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData53.cpp.s
@@ -2275,7 +2275,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData53.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData53.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData53.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData53.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData53.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData54.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData54.cpp.o
@@ -2283,7 +2283,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData54.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData54.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData54.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData54.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData54.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData54.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData54.cpp.i
@@ -2291,7 +2291,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData54.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData54.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData54.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData54.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData54.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData54.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData54.cpp.s
@@ -2299,7 +2299,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData54.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData54.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData54.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData54.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData54.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData55.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData55.cpp.o
@@ -2307,7 +2307,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData55.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData55.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData55.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData55.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData55.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData55.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData55.cpp.i
@@ -2315,7 +2315,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData55.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData55.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData55.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData55.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData55.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData55.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData55.cpp.s
@@ -2323,7 +2323,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData55.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData55.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData55.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData55.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData55.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData56.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData56.cpp.o
@@ -2331,7 +2331,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData56.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData56.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData56.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData56.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData56.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData56.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData56.cpp.i
@@ -2339,7 +2339,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData56.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData56.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData56.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData56.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData56.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData56.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData56.cpp.s
@@ -2347,7 +2347,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData56.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData56.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData56.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData56.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData56.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData57.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData57.cpp.o
@@ -2355,7 +2355,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData57.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData57.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData57.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData57.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData57.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData57.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData57.cpp.i
@@ -2363,7 +2363,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData57.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData57.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData57.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData57.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData57.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData57.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData57.cpp.s
@@ -2371,7 +2371,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData57.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData57.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData57.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData57.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData57.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData58.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData58.cpp.o
@@ -2379,7 +2379,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData58.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData58.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData58.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData58.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData58.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData58.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData58.cpp.i
@@ -2387,7 +2387,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData58.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData58.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData58.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData58.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData58.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData58.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData58.cpp.s
@@ -2395,7 +2395,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData58.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData58.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData58.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData58.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData58.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData59.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData59.cpp.o
@@ -2403,7 +2403,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData59.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData59.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData59.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData59.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData59.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData59.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData59.cpp.i
@@ -2411,7 +2411,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData59.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData59.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData59.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData59.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData59.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData59.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData59.cpp.s
@@ -2419,7 +2419,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData59.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData59.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData59.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData59.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData59.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData6.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData6.cpp.o
@@ -2427,7 +2427,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData6.o: juce_binarydata_Proj
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData6.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData6.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData6.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData6.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData6.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData6.cpp.i
@@ -2435,7 +2435,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData6.i: juce_binarydata_Proj
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData6.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData6.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData6.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData6.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData6.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData6.cpp.s
@@ -2443,7 +2443,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData6.s: juce_binarydata_Proj
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData6.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData6.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData6.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData6.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData60.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData60.cpp.o
@@ -2451,7 +2451,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData60.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData60.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData60.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData60.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData60.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData60.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData60.cpp.i
@@ -2459,7 +2459,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData60.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData60.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData60.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData60.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData60.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData60.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData60.cpp.s
@@ -2467,7 +2467,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData60.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData60.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData60.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData60.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData60.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData61.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData61.cpp.o
@@ -2475,7 +2475,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData61.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData61.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData61.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData61.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData61.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData61.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData61.cpp.i
@@ -2483,7 +2483,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData61.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData61.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData61.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData61.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData61.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData61.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData61.cpp.s
@@ -2491,7 +2491,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData61.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData61.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData61.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData61.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData61.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData62.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData62.cpp.o
@@ -2499,7 +2499,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData62.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData62.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData62.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData62.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData62.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData62.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData62.cpp.i
@@ -2507,7 +2507,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData62.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData62.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData62.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData62.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData62.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData62.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData62.cpp.s
@@ -2515,7 +2515,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData62.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData62.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData62.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData62.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData62.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData63.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData63.cpp.o
@@ -2523,7 +2523,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData63.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData63.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData63.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData63.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData63.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData63.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData63.cpp.i
@@ -2531,7 +2531,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData63.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData63.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData63.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData63.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData63.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData63.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData63.cpp.s
@@ -2539,7 +2539,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData63.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData63.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData63.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData63.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData63.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData64.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData64.cpp.o
@@ -2547,7 +2547,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData64.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData64.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData64.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData64.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData64.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData64.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData64.cpp.i
@@ -2555,7 +2555,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData64.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData64.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData64.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData64.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData64.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData64.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData64.cpp.s
@@ -2563,7 +2563,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData64.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData64.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData64.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData64.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData64.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData65.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData65.cpp.o
@@ -2571,7 +2571,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData65.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData65.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData65.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData65.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData65.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData65.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData65.cpp.i
@@ -2579,7 +2579,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData65.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData65.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData65.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData65.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData65.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData65.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData65.cpp.s
@@ -2587,7 +2587,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData65.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData65.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData65.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData65.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData65.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData66.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData66.cpp.o
@@ -2595,7 +2595,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData66.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData66.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData66.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData66.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData66.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData66.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData66.cpp.i
@@ -2603,7 +2603,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData66.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData66.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData66.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData66.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData66.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData66.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData66.cpp.s
@@ -2611,7 +2611,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData66.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData66.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData66.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData66.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData66.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData67.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData67.cpp.o
@@ -2619,7 +2619,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData67.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData67.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData67.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData67.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData67.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData67.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData67.cpp.i
@@ -2627,7 +2627,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData67.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData67.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData67.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData67.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData67.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData67.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData67.cpp.s
@@ -2635,7 +2635,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData67.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData67.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData67.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData67.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData67.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData68.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData68.cpp.o
@@ -2643,7 +2643,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData68.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData68.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData68.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData68.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData68.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData68.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData68.cpp.i
@@ -2651,7 +2651,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData68.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData68.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData68.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData68.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData68.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData68.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData68.cpp.s
@@ -2659,7 +2659,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData68.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData68.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData68.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData68.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData68.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData69.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData69.cpp.o
@@ -2667,7 +2667,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData69.o: juce_binarydata_Pro
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData69.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData69.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData69.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData69.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData69.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData69.cpp.i
@@ -2675,7 +2675,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData69.i: juce_binarydata_Pro
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData69.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData69.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData69.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData69.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData69.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData69.cpp.s
@@ -2683,7 +2683,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData69.s: juce_binarydata_Pro
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData69.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData69.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData69.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData69.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData7.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData7.cpp.o
@@ -2691,7 +2691,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData7.o: juce_binarydata_Proj
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData7.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData7.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData7.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData7.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData7.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData7.cpp.i
@@ -2699,7 +2699,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData7.i: juce_binarydata_Proj
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData7.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData7.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData7.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData7.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData7.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData7.cpp.s
@@ -2707,7 +2707,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData7.s: juce_binarydata_Proj
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData7.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData7.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData7.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData7.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData8.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData8.cpp.o
@@ -2715,7 +2715,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData8.o: juce_binarydata_Proj
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData8.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData8.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData8.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData8.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData8.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData8.cpp.i
@@ -2723,7 +2723,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData8.i: juce_binarydata_Proj
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData8.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData8.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData8.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData8.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData8.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData8.cpp.s
@@ -2731,7 +2731,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData8.s: juce_binarydata_Proj
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData8.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData8.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData8.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData8.cpp.s
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData9.o: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData9.cpp.o
@@ -2739,7 +2739,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData9.o: juce_binarydata_Proj
 
 # target to build an object file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData9.cpp.o:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData9.cpp.o
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData9.cpp.o
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData9.cpp.o
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData9.i: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData9.cpp.i
@@ -2747,7 +2747,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData9.i: juce_binarydata_Proj
 
 # target to preprocess a source file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData9.cpp.i:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData9.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData9.cpp.i
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData9.cpp.i
 
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData9.s: juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData9.cpp.s
@@ -2755,7 +2755,7 @@ juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData9.s: juce_binarydata_Proj
 
 # target to generate assembly for a file
 juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData9.cpp.s:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData9.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData9.cpp.s
 .PHONY : juce_binarydata_ProjucerData/JuceLibraryCode/BinaryData9.cpp.s
 
 # Help Target
@@ -3104,7 +3104,7 @@ help:
 # No rule that depends on this can have commands that come from listfiles
 # because they might be regenerated.
 cmake_check_build_system:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -P /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles/VerifyGlobs.cmake
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -P /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles/VerifyGlobs.cmake
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
 .PHONY : cmake_check_build_system
 

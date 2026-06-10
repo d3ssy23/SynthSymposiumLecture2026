@@ -36,6 +36,20 @@ cmake --build "${BUILD_DIR}" --config Release --target SimpleSaturator_VST3
 
 echo "==> Plugin build complete."
 
+VST3_SOURCE="${BUILD_DIR}/SimpleSaturator_artefacts/VST3/SimpleSaturator.vst3"
+VST3_INSTALL_DIR="${HOME}/Library/Audio/Plug-Ins/VST3"
+VST3_INSTALLED="${VST3_INSTALL_DIR}/SimpleSaturator.vst3"
+
+if [[ ! -d "${VST3_SOURCE}" ]]; then
+  echo "Error: built VST3 bundle not found at ${VST3_SOURCE}"
+  exit 1
+fi
+
+mkdir -p "${VST3_INSTALL_DIR}"
+rm -rf "${VST3_INSTALLED}"
+cp -R "${VST3_SOURCE}" "${VST3_INSTALLED}"
+echo "==> Installed VST3 to ${VST3_INSTALLED}"
+
 if [[ "${BUILD_HOST}" == "true" ]]; then
   if [[ ! -f "${JUCE_PATH}/CMakeLists.txt" ]]; then
     echo "Error: JUCE root CMakeLists not found at ${JUCE_PATH}"

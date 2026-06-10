@@ -54,10 +54,10 @@ RM = /opt/homebrew/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator
+CMAKE_SOURCE_DIR = /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build
+CMAKE_BINARY_DIR = /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build
 
 #=============================================================================
 # Directory level rules for the build root directory
@@ -178,14 +178,14 @@ JUCE/modules/clean:
 CMakeFiles/SimpleSaturator.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SimpleSaturator.dir/build.make CMakeFiles/SimpleSaturator.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SimpleSaturator.dir/build.make CMakeFiles/SimpleSaturator.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21 "Built target SimpleSaturator"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21 "Built target SimpleSaturator"
 .PHONY : CMakeFiles/SimpleSaturator.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/SimpleSaturator.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles 21
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles 21
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/SimpleSaturator.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles 0
 .PHONY : CMakeFiles/SimpleSaturator.dir/rule
 
 # Convenience name for target.
@@ -195,7 +195,7 @@ SimpleSaturator: CMakeFiles/SimpleSaturator.dir/rule
 # codegen rule for target.
 CMakeFiles/SimpleSaturator.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SimpleSaturator.dir/build.make CMakeFiles/SimpleSaturator.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21 "Finished codegen for target SimpleSaturator"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21 "Finished codegen for target SimpleSaturator"
 .PHONY : CMakeFiles/SimpleSaturator.dir/codegen
 
 # clean rule for target.
@@ -211,14 +211,14 @@ CMakeFiles/SimpleSaturator_All.dir/all: CMakeFiles/SimpleSaturator_Standalone.di
 CMakeFiles/SimpleSaturator_All.dir/all: CMakeFiles/SimpleSaturator_VST3.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SimpleSaturator_All.dir/build.make CMakeFiles/SimpleSaturator_All.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SimpleSaturator_All.dir/build.make CMakeFiles/SimpleSaturator_All.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles --progress-num= "Built target SimpleSaturator_All"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles --progress-num= "Built target SimpleSaturator_All"
 .PHONY : CMakeFiles/SimpleSaturator_All.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/SimpleSaturator_All.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles 49
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles 49
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/SimpleSaturator_All.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles 0
 .PHONY : CMakeFiles/SimpleSaturator_All.dir/rule
 
 # Convenience name for target.
@@ -229,7 +229,7 @@ SimpleSaturator_All: CMakeFiles/SimpleSaturator_All.dir/rule
 CMakeFiles/SimpleSaturator_All.dir/codegen: CMakeFiles/SimpleSaturator_Standalone.dir/all
 CMakeFiles/SimpleSaturator_All.dir/codegen: CMakeFiles/SimpleSaturator_VST3.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SimpleSaturator_All.dir/build.make CMakeFiles/SimpleSaturator_All.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles --progress-num= "Finished codegen for target SimpleSaturator_All"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles --progress-num= "Finished codegen for target SimpleSaturator_All"
 .PHONY : CMakeFiles/SimpleSaturator_All.dir/codegen
 
 # clean rule for target.
@@ -244,14 +244,14 @@ CMakeFiles/SimpleSaturator_All.dir/clean:
 CMakeFiles/SimpleSaturator_Standalone.dir/all: CMakeFiles/SimpleSaturator.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SimpleSaturator_Standalone.dir/build.make CMakeFiles/SimpleSaturator_Standalone.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SimpleSaturator_Standalone.dir/build.make CMakeFiles/SimpleSaturator_Standalone.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles --progress-num=22,23,24,25,26,27,28,29,30,31,32,33,34 "Built target SimpleSaturator_Standalone"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles --progress-num=22,23,24,25,26,27,28,29,30,31,32,33,34 "Built target SimpleSaturator_Standalone"
 .PHONY : CMakeFiles/SimpleSaturator_Standalone.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/SimpleSaturator_Standalone.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles 34
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles 34
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/SimpleSaturator_Standalone.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles 0
 .PHONY : CMakeFiles/SimpleSaturator_Standalone.dir/rule
 
 # Convenience name for target.
@@ -261,7 +261,7 @@ SimpleSaturator_Standalone: CMakeFiles/SimpleSaturator_Standalone.dir/rule
 # codegen rule for target.
 CMakeFiles/SimpleSaturator_Standalone.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SimpleSaturator_Standalone.dir/build.make CMakeFiles/SimpleSaturator_Standalone.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles --progress-num=22,23,24,25,26,27,28,29,30,31,32,33,34 "Finished codegen for target SimpleSaturator_Standalone"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles --progress-num=22,23,24,25,26,27,28,29,30,31,32,33,34 "Finished codegen for target SimpleSaturator_Standalone"
 .PHONY : CMakeFiles/SimpleSaturator_Standalone.dir/codegen
 
 # clean rule for target.
@@ -277,14 +277,14 @@ CMakeFiles/SimpleSaturator_VST3.dir/all: CMakeFiles/SimpleSaturator.dir/all
 CMakeFiles/SimpleSaturator_VST3.dir/all: CMakeFiles/juce_vst3_helper.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SimpleSaturator_VST3.dir/build.make CMakeFiles/SimpleSaturator_VST3.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SimpleSaturator_VST3.dir/build.make CMakeFiles/SimpleSaturator_VST3.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles --progress-num=35,36,37,38,39,40,41,42,43,44,45,46,47 "Built target SimpleSaturator_VST3"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles --progress-num=35,36,37,38,39,40,41,42,43,44,45,46,47 "Built target SimpleSaturator_VST3"
 .PHONY : CMakeFiles/SimpleSaturator_VST3.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/SimpleSaturator_VST3.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles 36
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles 36
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/SimpleSaturator_VST3.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles 0
 .PHONY : CMakeFiles/SimpleSaturator_VST3.dir/rule
 
 # Convenience name for target.
@@ -294,7 +294,7 @@ SimpleSaturator_VST3: CMakeFiles/SimpleSaturator_VST3.dir/rule
 # codegen rule for target.
 CMakeFiles/SimpleSaturator_VST3.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SimpleSaturator_VST3.dir/build.make CMakeFiles/SimpleSaturator_VST3.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles --progress-num=35,36,37,38,39,40,41,42,43,44,45,46,47 "Finished codegen for target SimpleSaturator_VST3"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles --progress-num=35,36,37,38,39,40,41,42,43,44,45,46,47 "Finished codegen for target SimpleSaturator_VST3"
 .PHONY : CMakeFiles/SimpleSaturator_VST3.dir/codegen
 
 # clean rule for target.
@@ -309,14 +309,14 @@ CMakeFiles/SimpleSaturator_VST3.dir/clean:
 CMakeFiles/juce_vst3_helper.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/juce_vst3_helper.dir/build.make CMakeFiles/juce_vst3_helper.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/juce_vst3_helper.dir/build.make CMakeFiles/juce_vst3_helper.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles --progress-num=48,49 "Built target juce_vst3_helper"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles --progress-num=48,49 "Built target juce_vst3_helper"
 .PHONY : CMakeFiles/juce_vst3_helper.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/juce_vst3_helper.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles 2
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles 2
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/juce_vst3_helper.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles 0
 .PHONY : CMakeFiles/juce_vst3_helper.dir/rule
 
 # Convenience name for target.
@@ -326,7 +326,7 @@ juce_vst3_helper: CMakeFiles/juce_vst3_helper.dir/rule
 # codegen rule for target.
 CMakeFiles/juce_vst3_helper.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/juce_vst3_helper.dir/build.make CMakeFiles/juce_vst3_helper.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles --progress-num=48,49 "Finished codegen for target juce_vst3_helper"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles --progress-num=48,49 "Finished codegen for target juce_vst3_helper"
 .PHONY : CMakeFiles/juce_vst3_helper.dir/codegen
 
 # clean rule for target.
@@ -341,7 +341,7 @@ CMakeFiles/juce_vst3_helper.dir/clean:
 # No rule that depends on this can have commands that come from listfiles
 # because they might be regenerated.
 cmake_check_build_system:
-	$(CMAKE_COMMAND) -P /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles/VerifyGlobs.cmake
+	$(CMAKE_COMMAND) -P /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles/VerifyGlobs.cmake
 	$(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
 .PHONY : cmake_check_build_system
 

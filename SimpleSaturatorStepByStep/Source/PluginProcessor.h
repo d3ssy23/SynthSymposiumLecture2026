@@ -43,17 +43,22 @@ public:
 
 private:
     juce::AudioProcessorValueTreeState::ParameterLayout createParameterLayout();
+    static float saturationTypeReturned(float x, int saturationType);
 
     // Step functions (kept separate for live coding / teaching).
     void updateTargetsFromParameters();
-    void copyDrySignal(const juce::AudioBuffer<float>& input, juce::AudioBuffer<float>& dryCopy);
-    void processWetPath(juce::AudioBuffer<float>& buffer);
-    static float saturateSample(float x, float drive);
-    void blendDryWet(juce::AudioBuffer<float>& wetBuffer, const juce::AudioBuffer<float>& dryCopy);
+    void processWetPath(juce::dsp::AudioBlock<float>& block);
+    void blendDryWet(juce::dsp::AudioBlock<float>& block);
+
+    juce::dsp::Gain<float> driveGain;
+    juce::dsp::WaveShaper<float> saturator;
+    juce::dsp::Gain<float> outputGain;
+    juce::dsp::DryWetMixer<float> dryWetMixer;
 
     juce::SmoothedValue<float> driveSmoothed;
     juce::SmoothedValue<float> dryWetSmoothed;
     juce::SmoothedValue<float> outputSmoothed;
+    int currentSaturationType = 0;
 
     JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR(SimpleSaturatorStepByStepAudioProcessor)
 };

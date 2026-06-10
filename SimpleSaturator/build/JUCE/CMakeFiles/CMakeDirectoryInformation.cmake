@@ -3,7 +3,7 @@
 
 # Relative path conversion top directories.
 set(CMAKE_RELATIVE_PATH_TOP_SOURCE "/Users/dessy/JUCE")
-set(CMAKE_RELATIVE_PATH_TOP_BINARY "/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build")
+set(CMAKE_RELATIVE_PATH_TOP_BINARY "/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build")
 
 # Force unix paths in dependencies.
 set(CMAKE_FORCE_UNIX_PATHS 1)

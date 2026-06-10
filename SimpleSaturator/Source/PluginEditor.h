@@ -1,22 +1,21 @@
 #pragma once
 
-#include <JuceHeader.h>
 #include "PluginProcessor.h"
+#include <JuceHeader.h>
 
-class SimpleSaturatorAudioProcessorEditor : public juce::AudioProcessorEditor
-{
+class SimpleSaturatorAudioProcessorEditor : public juce::AudioProcessorEditor {
 public:
-    explicit SimpleSaturatorAudioProcessorEditor(SimpleSaturatorAudioProcessor&);
-    ~SimpleSaturatorAudioProcessorEditor() override = default;
+  explicit SimpleSaturatorAudioProcessorEditor(SimpleSaturatorAudioProcessor &);
+  ~SimpleSaturatorAudioProcessorEditor() override = default;
 
-    void paint(juce::Graphics&) override;
-    void resized() override;
+  void paint(juce::Graphics &) override;
+  void resized() override;
 
 private:
-    // We still use JUCE Generic GUI for the workshop simplicity:
-    // it auto-creates controls from APVTS parameters.
-    juce::GenericAudioProcessorEditor genericEditor;
+  // We still use JUCE Generic GUI for the workshop simplicity:
+  // it auto-creates controls from APVTS parameters.
+  // juce::GenericAudioProcessorEditor genericEditor;
 
-    JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR(SimpleSaturatorAudioProcessorEditor)
+  JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR(
+      SimpleSaturatorAudioProcessorEditor)
 };
-

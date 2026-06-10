@@ -57,7 +57,7 @@ EQUALS = =
 CMAKE_SOURCE_DIR = /Users/dessy/JUCE
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost
+CMAKE_BINARY_DIR = /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost
 
 #=============================================================================
 # Directory level rules for the build root directory
@@ -315,14 +315,14 @@ modules/clean:
 CMakeFiles/juce_lv2_helper.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/juce_lv2_helper.dir/build.make CMakeFiles/juce_lv2_helper.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/juce_lv2_helper.dir/build.make CMakeFiles/juce_lv2_helper.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=99 "Built target juce_lv2_helper"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=99 "Built target juce_lv2_helper"
 .PHONY : CMakeFiles/juce_lv2_helper.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/juce_lv2_helper.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles 1
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles 1
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/juce_lv2_helper.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles 0
 .PHONY : CMakeFiles/juce_lv2_helper.dir/rule
 
 # Convenience name for target.
@@ -332,7 +332,7 @@ juce_lv2_helper: CMakeFiles/juce_lv2_helper.dir/rule
 # codegen rule for target.
 CMakeFiles/juce_lv2_helper.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/juce_lv2_helper.dir/build.make CMakeFiles/juce_lv2_helper.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=99 "Finished codegen for target juce_lv2_helper"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=99 "Finished codegen for target juce_lv2_helper"
 .PHONY : CMakeFiles/juce_lv2_helper.dir/codegen
 
 # clean rule for target.
@@ -347,14 +347,14 @@ CMakeFiles/juce_lv2_helper.dir/clean:
 CMakeFiles/juce_vst3_helper.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/juce_vst3_helper.dir/build.make CMakeFiles/juce_vst3_helper.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/juce_vst3_helper.dir/build.make CMakeFiles/juce_vst3_helper.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=100 "Built target juce_vst3_helper"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=100 "Built target juce_vst3_helper"
 .PHONY : CMakeFiles/juce_vst3_helper.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/juce_vst3_helper.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles 1
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles 1
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/juce_vst3_helper.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles 0
 .PHONY : CMakeFiles/juce_vst3_helper.dir/rule
 
 # Convenience name for target.
@@ -364,7 +364,7 @@ juce_vst3_helper: CMakeFiles/juce_vst3_helper.dir/rule
 # codegen rule for target.
 CMakeFiles/juce_vst3_helper.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/juce_vst3_helper.dir/build.make CMakeFiles/juce_vst3_helper.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=100 "Finished codegen for target juce_vst3_helper"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=100 "Finished codegen for target juce_vst3_helper"
 .PHONY : CMakeFiles/juce_vst3_helper.dir/codegen
 
 # clean rule for target.
@@ -379,14 +379,14 @@ CMakeFiles/juce_vst3_helper.dir/clean:
 extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/all:
 	$(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/depend
 	$(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=1,2,3,4,5,6,7,8 "Built target AudioPerformanceTest"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=1,2,3,4,5,6,7,8 "Built target AudioPerformanceTest"
 .PHONY : extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/all
 
 # Build rule for subdir invocation for target.
 extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles 8
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles 8
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles 0
 .PHONY : extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/rule
 
 # Convenience name for target.
@@ -396,7 +396,7 @@ AudioPerformanceTest: extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTes
 # codegen rule for target.
 extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/build.make extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=1,2,3,4,5,6,7,8 "Finished codegen for target AudioPerformanceTest"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=1,2,3,4,5,6,7,8 "Finished codegen for target AudioPerformanceTest"
 .PHONY : extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/codegen
 
 # clean rule for target.
@@ -411,14 +411,14 @@ extras/AudioPerformanceTest/CMakeFiles/AudioPerformanceTest.dir/clean:
 extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/all: extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/all
 	$(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/depend
 	$(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=9,10,11,12,13,14,15,16,17,18,19,20,21 "Built target AudioPluginHost"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=9,10,11,12,13,14,15,16,17,18,19,20,21 "Built target AudioPluginHost"
 .PHONY : extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/all
 
 # Build rule for subdir invocation for target.
 extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles 17
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles 17
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles 0
 .PHONY : extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/rule
 
 # Convenience name for target.
@@ -428,7 +428,7 @@ AudioPluginHost: extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/rule
 # codegen rule for target.
 extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=9,10,11,12,13,14,15,16,17,18,19,20,21 "Finished codegen for target AudioPluginHost"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=9,10,11,12,13,14,15,16,17,18,19,20,21 "Finished codegen for target AudioPluginHost"
 .PHONY : extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/codegen
 
 # clean rule for target.
@@ -443,14 +443,14 @@ extras/AudioPluginHost/CMakeFiles/AudioPluginHost.dir/clean:
 extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/all:
 	$(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/depend
 	$(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=22,23,24,25 "Built target AudioPluginHostData"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=22,23,24,25 "Built target AudioPluginHostData"
 .PHONY : extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/all
 
 # Build rule for subdir invocation for target.
 extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles 4
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles 4
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles 0
 .PHONY : extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/rule
 
 # Convenience name for target.
@@ -460,7 +460,7 @@ AudioPluginHostData: extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/r
 # codegen rule for target.
 extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/build.make extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=22,23,24,25 "Finished codegen for target AudioPluginHostData"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=22,23,24,25 "Finished codegen for target AudioPluginHostData"
 .PHONY : extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/codegen
 
 # clean rule for target.
@@ -475,14 +475,14 @@ extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/clean:
 extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/all:
 	$(MAKE) $(MAKESILENT) -f extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/build.make extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/depend
 	$(MAKE) $(MAKESILENT) -f extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/build.make extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=26,27 "Built target BinaryBuilder"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=26,27 "Built target BinaryBuilder"
 .PHONY : extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/all
 
 # Build rule for subdir invocation for target.
 extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles 2
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles 2
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles 0
 .PHONY : extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/rule
 
 # Convenience name for target.
@@ -492,7 +492,7 @@ BinaryBuilder: extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/rule
 # codegen rule for target.
 extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/build.make extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=26,27 "Finished codegen for target BinaryBuilder"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=26,27 "Finished codegen for target BinaryBuilder"
 .PHONY : extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/codegen
 
 # clean rule for target.
@@ -507,14 +507,14 @@ extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/clean:
 extras/NetworkGraphicsDemo/CMakeFiles/NetworkGraphicsDemo.dir/all:
 	$(MAKE) $(MAKESILENT) -f extras/NetworkGraphicsDemo/CMakeFiles/NetworkGraphicsDemo.dir/build.make extras/NetworkGraphicsDemo/CMakeFiles/NetworkGraphicsDemo.dir/depend
 	$(MAKE) $(MAKESILENT) -f extras/NetworkGraphicsDemo/CMakeFiles/NetworkGraphicsDemo.dir/build.make extras/NetworkGraphicsDemo/CMakeFiles/NetworkGraphicsDemo.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=28,29,30,31,32,33,34,35,36,37 "Built target NetworkGraphicsDemo"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=28,29,30,31,32,33,34,35,36,37 "Built target NetworkGraphicsDemo"
 .PHONY : extras/NetworkGraphicsDemo/CMakeFiles/NetworkGraphicsDemo.dir/all
 
 # Build rule for subdir invocation for target.
 extras/NetworkGraphicsDemo/CMakeFiles/NetworkGraphicsDemo.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles 10
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles 10
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/NetworkGraphicsDemo/CMakeFiles/NetworkGraphicsDemo.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles 0
 .PHONY : extras/NetworkGraphicsDemo/CMakeFiles/NetworkGraphicsDemo.dir/rule
 
 # Convenience name for target.
@@ -524,7 +524,7 @@ NetworkGraphicsDemo: extras/NetworkGraphicsDemo/CMakeFiles/NetworkGraphicsDemo.d
 # codegen rule for target.
 extras/NetworkGraphicsDemo/CMakeFiles/NetworkGraphicsDemo.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f extras/NetworkGraphicsDemo/CMakeFiles/NetworkGraphicsDemo.dir/build.make extras/NetworkGraphicsDemo/CMakeFiles/NetworkGraphicsDemo.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=28,29,30,31,32,33,34,35,36,37 "Finished codegen for target NetworkGraphicsDemo"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=28,29,30,31,32,33,34,35,36,37 "Finished codegen for target NetworkGraphicsDemo"
 .PHONY : extras/NetworkGraphicsDemo/CMakeFiles/NetworkGraphicsDemo.dir/codegen
 
 # clean rule for target.
@@ -539,14 +539,14 @@ extras/NetworkGraphicsDemo/CMakeFiles/NetworkGraphicsDemo.dir/clean:
 extras/Projucer/CMakeFiles/Projucer.dir/all: extras/Projucer/CMakeFiles/ProjucerData.dir/all
 	$(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/depend
 	$(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55 "Built target Projucer"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55 "Built target Projucer"
 .PHONY : extras/Projucer/CMakeFiles/Projucer.dir/all
 
 # Build rule for subdir invocation for target.
 extras/Projucer/CMakeFiles/Projucer.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles 49
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles 49
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/Projucer/CMakeFiles/Projucer.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles 0
 .PHONY : extras/Projucer/CMakeFiles/Projucer.dir/rule
 
 # Convenience name for target.
@@ -556,7 +556,7 @@ Projucer: extras/Projucer/CMakeFiles/Projucer.dir/rule
 # codegen rule for target.
 extras/Projucer/CMakeFiles/Projucer.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/Projucer.dir/build.make extras/Projucer/CMakeFiles/Projucer.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55 "Finished codegen for target Projucer"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55 "Finished codegen for target Projucer"
 .PHONY : extras/Projucer/CMakeFiles/Projucer.dir/codegen
 
 # clean rule for target.
@@ -571,14 +571,14 @@ extras/Projucer/CMakeFiles/Projucer.dir/clean:
 extras/Projucer/CMakeFiles/ProjucerData.dir/all:
 	$(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/depend
 	$(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86 "Built target ProjucerData"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86 "Built target ProjucerData"
 .PHONY : extras/Projucer/CMakeFiles/ProjucerData.dir/all
 
 # Build rule for subdir invocation for target.
 extras/Projucer/CMakeFiles/ProjucerData.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles 31
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles 31
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/Projucer/CMakeFiles/ProjucerData.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles 0
 .PHONY : extras/Projucer/CMakeFiles/ProjucerData.dir/rule
 
 # Convenience name for target.
@@ -588,7 +588,7 @@ ProjucerData: extras/Projucer/CMakeFiles/ProjucerData.dir/rule
 # codegen rule for target.
 extras/Projucer/CMakeFiles/ProjucerData.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f extras/Projucer/CMakeFiles/ProjucerData.dir/build.make extras/Projucer/CMakeFiles/ProjucerData.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86 "Finished codegen for target ProjucerData"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86 "Finished codegen for target ProjucerData"
 .PHONY : extras/Projucer/CMakeFiles/ProjucerData.dir/codegen
 
 # clean rule for target.
@@ -603,14 +603,14 @@ extras/Projucer/CMakeFiles/ProjucerData.dir/clean:
 extras/UnitTestRunner/CMakeFiles/UnitTestRunner.dir/all:
 	$(MAKE) $(MAKESILENT) -f extras/UnitTestRunner/CMakeFiles/UnitTestRunner.dir/build.make extras/UnitTestRunner/CMakeFiles/UnitTestRunner.dir/depend
 	$(MAKE) $(MAKESILENT) -f extras/UnitTestRunner/CMakeFiles/UnitTestRunner.dir/build.make extras/UnitTestRunner/CMakeFiles/UnitTestRunner.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=87,88,89,90,91,92,93,94,95,96,97,98 "Built target UnitTestRunner"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=87,88,89,90,91,92,93,94,95,96,97,98 "Built target UnitTestRunner"
 .PHONY : extras/UnitTestRunner/CMakeFiles/UnitTestRunner.dir/all
 
 # Build rule for subdir invocation for target.
 extras/UnitTestRunner/CMakeFiles/UnitTestRunner.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles 12
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles 12
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 extras/UnitTestRunner/CMakeFiles/UnitTestRunner.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles 0
 .PHONY : extras/UnitTestRunner/CMakeFiles/UnitTestRunner.dir/rule
 
 # Convenience name for target.
@@ -620,7 +620,7 @@ UnitTestRunner: extras/UnitTestRunner/CMakeFiles/UnitTestRunner.dir/rule
 # codegen rule for target.
 extras/UnitTestRunner/CMakeFiles/UnitTestRunner.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f extras/UnitTestRunner/CMakeFiles/UnitTestRunner.dir/build.make extras/UnitTestRunner/CMakeFiles/UnitTestRunner.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=87,88,89,90,91,92,93,94,95,96,97,98 "Finished codegen for target UnitTestRunner"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=87,88,89,90,91,92,93,94,95,96,97,98 "Finished codegen for target UnitTestRunner"
 .PHONY : extras/UnitTestRunner/CMakeFiles/UnitTestRunner.dir/codegen
 
 # clean rule for target.
@@ -635,7 +635,7 @@ extras/UnitTestRunner/CMakeFiles/UnitTestRunner.dir/clean:
 # No rule that depends on this can have commands that come from listfiles
 # because they might be regenerated.
 cmake_check_build_system:
-	$(CMAKE_COMMAND) -P /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles/VerifyGlobs.cmake
+	$(CMAKE_COMMAND) -P /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles/VerifyGlobs.cmake
 	$(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
 .PHONY : cmake_check_build_system
 

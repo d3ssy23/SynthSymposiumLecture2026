@@ -53,10 +53,10 @@ RM = /opt/homebrew/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator
+CMAKE_SOURCE_DIR = /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build
+CMAKE_BINARY_DIR = /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/SimpleSaturator.dir/depend.make
@@ -70,44 +70,44 @@ include CMakeFiles/SimpleSaturator.dir/progress.make
 include CMakeFiles/SimpleSaturator.dir/flags.make
 
 SimpleSaturator_artefacts/JuceLibraryCode/JuceHeader.h: SimpleSaturator_artefacts/JuceLibraryCode/Defs.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating SimpleSaturator_artefacts/JuceLibraryCode/JuceHeader.h"
-	JUCE/tools/extras/Build/juceaide/juceaide_artefacts/Custom/juceaide header /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/SimpleSaturator_artefacts/JuceLibraryCode//Defs.txt /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/SimpleSaturator_artefacts/JuceLibraryCode/JuceHeader.h
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating SimpleSaturator_artefacts/JuceLibraryCode/JuceHeader.h"
+	JUCE/tools/extras/Build/juceaide/juceaide_artefacts/Custom/juceaide header /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/SimpleSaturator_artefacts/JuceLibraryCode//Defs.txt /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/SimpleSaturator_artefacts/JuceLibraryCode/JuceHeader.h
 
 CMakeFiles/SimpleSaturator.dir/codegen:
 .PHONY : CMakeFiles/SimpleSaturator.dir/codegen
 
 CMakeFiles/SimpleSaturator.dir/Source/PluginProcessor.cpp.o: CMakeFiles/SimpleSaturator.dir/flags.make
-CMakeFiles/SimpleSaturator.dir/Source/PluginProcessor.cpp.o: /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/Source/PluginProcessor.cpp
+CMakeFiles/SimpleSaturator.dir/Source/PluginProcessor.cpp.o: /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/Source/PluginProcessor.cpp
 CMakeFiles/SimpleSaturator.dir/Source/PluginProcessor.cpp.o: CMakeFiles/SimpleSaturator.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/SimpleSaturator.dir/Source/PluginProcessor.cpp.o"
-	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SimpleSaturator.dir/Source/PluginProcessor.cpp.o -MF CMakeFiles/SimpleSaturator.dir/Source/PluginProcessor.cpp.o.d -o CMakeFiles/SimpleSaturator.dir/Source/PluginProcessor.cpp.o -c /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/Source/PluginProcessor.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/SimpleSaturator.dir/Source/PluginProcessor.cpp.o"
+	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SimpleSaturator.dir/Source/PluginProcessor.cpp.o -MF CMakeFiles/SimpleSaturator.dir/Source/PluginProcessor.cpp.o.d -o CMakeFiles/SimpleSaturator.dir/Source/PluginProcessor.cpp.o -c /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/Source/PluginProcessor.cpp
 
 CMakeFiles/SimpleSaturator.dir/Source/PluginProcessor.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/SimpleSaturator.dir/Source/PluginProcessor.cpp.i"
-	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/Source/PluginProcessor.cpp > CMakeFiles/SimpleSaturator.dir/Source/PluginProcessor.cpp.i
+	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/Source/PluginProcessor.cpp > CMakeFiles/SimpleSaturator.dir/Source/PluginProcessor.cpp.i
 
 CMakeFiles/SimpleSaturator.dir/Source/PluginProcessor.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/SimpleSaturator.dir/Source/PluginProcessor.cpp.s"
-	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/Source/PluginProcessor.cpp -o CMakeFiles/SimpleSaturator.dir/Source/PluginProcessor.cpp.s
+	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/Source/PluginProcessor.cpp -o CMakeFiles/SimpleSaturator.dir/Source/PluginProcessor.cpp.s
 
 CMakeFiles/SimpleSaturator.dir/Source/PluginEditor.cpp.o: CMakeFiles/SimpleSaturator.dir/flags.make
-CMakeFiles/SimpleSaturator.dir/Source/PluginEditor.cpp.o: /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/Source/PluginEditor.cpp
+CMakeFiles/SimpleSaturator.dir/Source/PluginEditor.cpp.o: /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/Source/PluginEditor.cpp
 CMakeFiles/SimpleSaturator.dir/Source/PluginEditor.cpp.o: CMakeFiles/SimpleSaturator.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/SimpleSaturator.dir/Source/PluginEditor.cpp.o"
-	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SimpleSaturator.dir/Source/PluginEditor.cpp.o -MF CMakeFiles/SimpleSaturator.dir/Source/PluginEditor.cpp.o.d -o CMakeFiles/SimpleSaturator.dir/Source/PluginEditor.cpp.o -c /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/Source/PluginEditor.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/SimpleSaturator.dir/Source/PluginEditor.cpp.o"
+	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SimpleSaturator.dir/Source/PluginEditor.cpp.o -MF CMakeFiles/SimpleSaturator.dir/Source/PluginEditor.cpp.o.d -o CMakeFiles/SimpleSaturator.dir/Source/PluginEditor.cpp.o -c /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/Source/PluginEditor.cpp
 
 CMakeFiles/SimpleSaturator.dir/Source/PluginEditor.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/SimpleSaturator.dir/Source/PluginEditor.cpp.i"
-	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/Source/PluginEditor.cpp > CMakeFiles/SimpleSaturator.dir/Source/PluginEditor.cpp.i
+	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/Source/PluginEditor.cpp > CMakeFiles/SimpleSaturator.dir/Source/PluginEditor.cpp.i
 
 CMakeFiles/SimpleSaturator.dir/Source/PluginEditor.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/SimpleSaturator.dir/Source/PluginEditor.cpp.s"
-	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/Source/PluginEditor.cpp -o CMakeFiles/SimpleSaturator.dir/Source/PluginEditor.cpp.s
+	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/Source/PluginEditor.cpp -o CMakeFiles/SimpleSaturator.dir/Source/PluginEditor.cpp.s
 
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_processors/juce_audio_processors_ara.cpp.o: CMakeFiles/SimpleSaturator.dir/flags.make
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_processors/juce_audio_processors_ara.cpp.o: /Users/dessy/JUCE/modules/juce_audio_processors/juce_audio_processors_ara.cpp
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_processors/juce_audio_processors_ara.cpp.o: CMakeFiles/SimpleSaturator.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_processors/juce_audio_processors_ara.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_processors/juce_audio_processors_ara.cpp.o"
 	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_processors/juce_audio_processors_ara.cpp.o -MF CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_processors/juce_audio_processors_ara.cpp.o.d -o CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_processors/juce_audio_processors_ara.cpp.o -c /Users/dessy/JUCE/modules/juce_audio_processors/juce_audio_processors_ara.cpp
 
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_processors/juce_audio_processors_ara.cpp.i: cmake_force
@@ -121,7 +121,7 @@ CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_processors/ju
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.o: CMakeFiles/SimpleSaturator.dir/flags.make
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.o: /Users/dessy/JUCE/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.o: CMakeFiles/SimpleSaturator.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.o"
 	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.o -MF CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.o.d -o CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.o -c /Users/dessy/JUCE/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp
 
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.i: cmake_force
@@ -135,7 +135,7 @@ CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_processors/ju
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_processors/juce_audio_processors.mm.o: CMakeFiles/SimpleSaturator.dir/flags.make
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_processors/juce_audio_processors.mm.o: /Users/dessy/JUCE/modules/juce_audio_processors/juce_audio_processors.mm
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_processors/juce_audio_processors.mm.o: CMakeFiles/SimpleSaturator.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_processors/juce_audio_processors.mm.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_processors/juce_audio_processors.mm.o"
 	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_processors/juce_audio_processors.mm.o -MF CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_processors/juce_audio_processors.mm.o.d -o CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_processors/juce_audio_processors.mm.o -c /Users/dessy/JUCE/modules/juce_audio_processors/juce_audio_processors.mm
 
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_processors/juce_audio_processors.mm.i: cmake_force
@@ -149,7 +149,7 @@ CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_processors/ju
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_gui_extra/juce_gui_extra.mm.o: CMakeFiles/SimpleSaturator.dir/flags.make
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_gui_extra/juce_gui_extra.mm.o: /Users/dessy/JUCE/modules/juce_gui_extra/juce_gui_extra.mm
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_gui_extra/juce_gui_extra.mm.o: CMakeFiles/SimpleSaturator.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_gui_extra/juce_gui_extra.mm.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_gui_extra/juce_gui_extra.mm.o"
 	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_gui_extra/juce_gui_extra.mm.o -MF CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_gui_extra/juce_gui_extra.mm.o.d -o CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_gui_extra/juce_gui_extra.mm.o -c /Users/dessy/JUCE/modules/juce_gui_extra/juce_gui_extra.mm
 
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_gui_extra/juce_gui_extra.mm.i: cmake_force
@@ -163,7 +163,7 @@ CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_gui_extra/juce_gui_
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_gui_basics/juce_gui_basics.mm.o: CMakeFiles/SimpleSaturator.dir/flags.make
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_gui_basics/juce_gui_basics.mm.o: /Users/dessy/JUCE/modules/juce_gui_basics/juce_gui_basics.mm
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_gui_basics/juce_gui_basics.mm.o: CMakeFiles/SimpleSaturator.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_gui_basics/juce_gui_basics.mm.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_gui_basics/juce_gui_basics.mm.o"
 	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_gui_basics/juce_gui_basics.mm.o -MF CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_gui_basics/juce_gui_basics.mm.o.d -o CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_gui_basics/juce_gui_basics.mm.o -c /Users/dessy/JUCE/modules/juce_gui_basics/juce_gui_basics.mm
 
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_gui_basics/juce_gui_basics.mm.i: cmake_force
@@ -177,7 +177,7 @@ CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_gui_basics/juce_gui
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.o: CMakeFiles/SimpleSaturator.dir/flags.make
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.o: /Users/dessy/JUCE/modules/juce_graphics/juce_graphics_Harfbuzz.cpp
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.o: CMakeFiles/SimpleSaturator.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.o"
 	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.o -MF CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.o.d -o CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.o -c /Users/dessy/JUCE/modules/juce_graphics/juce_graphics_Harfbuzz.cpp
 
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.i: cmake_force
@@ -191,7 +191,7 @@ CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_graphics/juce_graph
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_graphics/juce_graphics_Sheenbidi.c.o: CMakeFiles/SimpleSaturator.dir/flags.make
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_graphics/juce_graphics_Sheenbidi.c.o: /Users/dessy/JUCE/modules/juce_graphics/juce_graphics_Sheenbidi.c
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_graphics/juce_graphics_Sheenbidi.c.o: CMakeFiles/SimpleSaturator.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building C object CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_graphics/juce_graphics_Sheenbidi.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building C object CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_graphics/juce_graphics_Sheenbidi.c.o"
 	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_graphics/juce_graphics_Sheenbidi.c.o -MF CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_graphics/juce_graphics_Sheenbidi.c.o.d -o CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_graphics/juce_graphics_Sheenbidi.c.o -c /Users/dessy/JUCE/modules/juce_graphics/juce_graphics_Sheenbidi.c
 
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_graphics/juce_graphics_Sheenbidi.c.i: cmake_force
@@ -205,7 +205,7 @@ CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_graphics/juce_graph
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_graphics/juce_graphics.mm.o: CMakeFiles/SimpleSaturator.dir/flags.make
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_graphics/juce_graphics.mm.o: /Users/dessy/JUCE/modules/juce_graphics/juce_graphics.mm
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_graphics/juce_graphics.mm.o: CMakeFiles/SimpleSaturator.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_graphics/juce_graphics.mm.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_graphics/juce_graphics.mm.o"
 	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_graphics/juce_graphics.mm.o -MF CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_graphics/juce_graphics.mm.o.d -o CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_graphics/juce_graphics.mm.o -c /Users/dessy/JUCE/modules/juce_graphics/juce_graphics.mm
 
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_graphics/juce_graphics.mm.i: cmake_force
@@ -219,7 +219,7 @@ CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_graphics/juce_graph
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_events/juce_events.mm.o: CMakeFiles/SimpleSaturator.dir/flags.make
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_events/juce_events.mm.o: /Users/dessy/JUCE/modules/juce_events/juce_events.mm
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_events/juce_events.mm.o: CMakeFiles/SimpleSaturator.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_events/juce_events.mm.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_events/juce_events.mm.o"
 	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_events/juce_events.mm.o -MF CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_events/juce_events.mm.o.d -o CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_events/juce_events.mm.o -c /Users/dessy/JUCE/modules/juce_events/juce_events.mm
 
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_events/juce_events.mm.i: cmake_force
@@ -233,7 +233,7 @@ CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_events/juce_events.
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_core/juce_core_CompilationTime.cpp.o: CMakeFiles/SimpleSaturator.dir/flags.make
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_core/juce_core_CompilationTime.cpp.o: /Users/dessy/JUCE/modules/juce_core/juce_core_CompilationTime.cpp
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_core/juce_core_CompilationTime.cpp.o: CMakeFiles/SimpleSaturator.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_core/juce_core_CompilationTime.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_core/juce_core_CompilationTime.cpp.o"
 	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_core/juce_core_CompilationTime.cpp.o -MF CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_core/juce_core_CompilationTime.cpp.o.d -o CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_core/juce_core_CompilationTime.cpp.o -c /Users/dessy/JUCE/modules/juce_core/juce_core_CompilationTime.cpp
 
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_core/juce_core_CompilationTime.cpp.i: cmake_force
@@ -247,7 +247,7 @@ CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_core/juce_core_Comp
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_core/juce_core.mm.o: CMakeFiles/SimpleSaturator.dir/flags.make
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_core/juce_core.mm.o: /Users/dessy/JUCE/modules/juce_core/juce_core.mm
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_core/juce_core.mm.o: CMakeFiles/SimpleSaturator.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_core/juce_core.mm.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_core/juce_core.mm.o"
 	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_core/juce_core.mm.o -MF CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_core/juce_core.mm.o.d -o CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_core/juce_core.mm.o -c /Users/dessy/JUCE/modules/juce_core/juce_core.mm
 
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_core/juce_core.mm.i: cmake_force
@@ -261,7 +261,7 @@ CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_core/juce_core.mm.s
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_data_structures/juce_data_structures.mm.o: CMakeFiles/SimpleSaturator.dir/flags.make
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_data_structures/juce_data_structures.mm.o: /Users/dessy/JUCE/modules/juce_data_structures/juce_data_structures.mm
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_data_structures/juce_data_structures.mm.o: CMakeFiles/SimpleSaturator.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_data_structures/juce_data_structures.mm.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_data_structures/juce_data_structures.mm.o"
 	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_data_structures/juce_data_structures.mm.o -MF CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_data_structures/juce_data_structures.mm.o.d -o CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_data_structures/juce_data_structures.mm.o -c /Users/dessy/JUCE/modules/juce_data_structures/juce_data_structures.mm
 
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_data_structures/juce_data_structures.mm.i: cmake_force
@@ -275,7 +275,7 @@ CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_data_structures/juc
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_basics/juce_audio_basics.mm.o: CMakeFiles/SimpleSaturator.dir/flags.make
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_basics/juce_audio_basics.mm.o: /Users/dessy/JUCE/modules/juce_audio_basics/juce_audio_basics.mm
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_basics/juce_audio_basics.mm.o: CMakeFiles/SimpleSaturator.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_basics/juce_audio_basics.mm.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_basics/juce_audio_basics.mm.o"
 	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_basics/juce_audio_basics.mm.o -MF CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_basics/juce_audio_basics.mm.o.d -o CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_basics/juce_audio_basics.mm.o -c /Users/dessy/JUCE/modules/juce_audio_basics/juce_audio_basics.mm
 
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_basics/juce_audio_basics.mm.i: cmake_force
@@ -289,7 +289,7 @@ CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_basics/juce_a
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_utils/juce_audio_utils.mm.o: CMakeFiles/SimpleSaturator.dir/flags.make
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_utils/juce_audio_utils.mm.o: /Users/dessy/JUCE/modules/juce_audio_utils/juce_audio_utils.mm
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_utils/juce_audio_utils.mm.o: CMakeFiles/SimpleSaturator.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_utils/juce_audio_utils.mm.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_utils/juce_audio_utils.mm.o"
 	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_utils/juce_audio_utils.mm.o -MF CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_utils/juce_audio_utils.mm.o.d -o CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_utils/juce_audio_utils.mm.o -c /Users/dessy/JUCE/modules/juce_audio_utils/juce_audio_utils.mm
 
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_utils/juce_audio_utils.mm.i: cmake_force
@@ -303,7 +303,7 @@ CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_utils/juce_au
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_formats/juce_audio_formats.mm.o: CMakeFiles/SimpleSaturator.dir/flags.make
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_formats/juce_audio_formats.mm.o: /Users/dessy/JUCE/modules/juce_audio_formats/juce_audio_formats.mm
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_formats/juce_audio_formats.mm.o: CMakeFiles/SimpleSaturator.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_formats/juce_audio_formats.mm.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_formats/juce_audio_formats.mm.o"
 	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_formats/juce_audio_formats.mm.o -MF CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_formats/juce_audio_formats.mm.o.d -o CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_formats/juce_audio_formats.mm.o -c /Users/dessy/JUCE/modules/juce_audio_formats/juce_audio_formats.mm
 
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_formats/juce_audio_formats.mm.i: cmake_force
@@ -317,7 +317,7 @@ CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_formats/juce_
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_devices/juce_audio_devices.mm.o: CMakeFiles/SimpleSaturator.dir/flags.make
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_devices/juce_audio_devices.mm.o: /Users/dessy/JUCE/modules/juce_audio_devices/juce_audio_devices.mm
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_devices/juce_audio_devices.mm.o: CMakeFiles/SimpleSaturator.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_devices/juce_audio_devices.mm.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_devices/juce_audio_devices.mm.o"
 	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_devices/juce_audio_devices.mm.o -MF CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_devices/juce_audio_devices.mm.o.d -o CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_devices/juce_audio_devices.mm.o -c /Users/dessy/JUCE/modules/juce_audio_devices/juce_audio_devices.mm
 
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_devices/juce_audio_devices.mm.i: cmake_force
@@ -331,7 +331,7 @@ CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_audio_devices/juce_
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_dsp/juce_dsp.mm.o: CMakeFiles/SimpleSaturator.dir/flags.make
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_dsp/juce_dsp.mm.o: /Users/dessy/JUCE/modules/juce_dsp/juce_dsp.mm
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_dsp/juce_dsp.mm.o: CMakeFiles/SimpleSaturator.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_dsp/juce_dsp.mm.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_dsp/juce_dsp.mm.o"
 	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_dsp/juce_dsp.mm.o -MF CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_dsp/juce_dsp.mm.o.d -o CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_dsp/juce_dsp.mm.o -c /Users/dessy/JUCE/modules/juce_dsp/juce_dsp.mm
 
 CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_dsp/juce_dsp.mm.i: cmake_force
@@ -388,7 +388,7 @@ SimpleSaturator_artefacts/libSimpleSaturator_SharedCode.a: CMakeFiles/SimpleSatu
 SimpleSaturator_artefacts/libSimpleSaturator_SharedCode.a: CMakeFiles/SimpleSaturator.dir/Users/dessy/JUCE/modules/juce_dsp/juce_dsp.mm.o
 SimpleSaturator_artefacts/libSimpleSaturator_SharedCode.a: CMakeFiles/SimpleSaturator.dir/build.make
 SimpleSaturator_artefacts/libSimpleSaturator_SharedCode.a: CMakeFiles/SimpleSaturator.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Linking CXX static library SimpleSaturator_artefacts/libSimpleSaturator_SharedCode.a"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Linking CXX static library SimpleSaturator_artefacts/libSimpleSaturator_SharedCode.a"
 	$(CMAKE_COMMAND) -P CMakeFiles/SimpleSaturator.dir/cmake_clean_target.cmake
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/SimpleSaturator.dir/link.txt --verbose=$(VERBOSE)
 
@@ -401,6 +401,6 @@ CMakeFiles/SimpleSaturator.dir/clean:
 .PHONY : CMakeFiles/SimpleSaturator.dir/clean
 
 CMakeFiles/SimpleSaturator.dir/depend: SimpleSaturator_artefacts/JuceLibraryCode/JuceHeader.h
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build/CMakeFiles/SimpleSaturator.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build/CMakeFiles/SimpleSaturator.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/SimpleSaturator.dir/depend
 

@@ -56,7 +56,7 @@ EQUALS = =
 CMAKE_SOURCE_DIR = /Users/dessy/JUCE
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost
+CMAKE_BINARY_DIR = /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost
 
 # Include any dependencies generated for this target.
 include extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/depend.make
@@ -70,8 +70,8 @@ include extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/progress.make
 include extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/flags.make
 
 extras/BinaryBuilder/BinaryBuilder_artefacts/JuceLibraryCode/JuceHeader.h: extras/BinaryBuilder/BinaryBuilder_artefacts/JuceLibraryCode/Defs.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating BinaryBuilder_artefacts/JuceLibraryCode/JuceHeader.h"
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/extras/BinaryBuilder && ../../tools/extras/Build/juceaide/juceaide_artefacts/Custom/juceaide header /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/extras/BinaryBuilder/BinaryBuilder_artefacts/JuceLibraryCode//Defs.txt /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/extras/BinaryBuilder/BinaryBuilder_artefacts/JuceLibraryCode/JuceHeader.h
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating BinaryBuilder_artefacts/JuceLibraryCode/JuceHeader.h"
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/extras/BinaryBuilder && ../../tools/extras/Build/juceaide/juceaide_artefacts/Custom/juceaide header /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/extras/BinaryBuilder/BinaryBuilder_artefacts/JuceLibraryCode//Defs.txt /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/extras/BinaryBuilder/BinaryBuilder_artefacts/JuceLibraryCode/JuceHeader.h
 
 extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/codegen:
 .PHONY : extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/codegen
@@ -79,44 +79,44 @@ extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/codegen:
 extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/Source/Main.cpp.o: extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/flags.make
 extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/Source/Main.cpp.o: /Users/dessy/JUCE/extras/BinaryBuilder/Source/Main.cpp
 extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/Source/Main.cpp.o: extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/Source/Main.cpp.o"
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/extras/BinaryBuilder && /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/Source/Main.cpp.o -MF CMakeFiles/BinaryBuilder.dir/Source/Main.cpp.o.d -o CMakeFiles/BinaryBuilder.dir/Source/Main.cpp.o -c /Users/dessy/JUCE/extras/BinaryBuilder/Source/Main.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/Source/Main.cpp.o"
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/extras/BinaryBuilder && /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/Source/Main.cpp.o -MF CMakeFiles/BinaryBuilder.dir/Source/Main.cpp.o.d -o CMakeFiles/BinaryBuilder.dir/Source/Main.cpp.o -c /Users/dessy/JUCE/extras/BinaryBuilder/Source/Main.cpp
 
 extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/Source/Main.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/BinaryBuilder.dir/Source/Main.cpp.i"
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/extras/BinaryBuilder && /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/dessy/JUCE/extras/BinaryBuilder/Source/Main.cpp > CMakeFiles/BinaryBuilder.dir/Source/Main.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/extras/BinaryBuilder && /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/dessy/JUCE/extras/BinaryBuilder/Source/Main.cpp > CMakeFiles/BinaryBuilder.dir/Source/Main.cpp.i
 
 extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/Source/Main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/BinaryBuilder.dir/Source/Main.cpp.s"
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/extras/BinaryBuilder && /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/dessy/JUCE/extras/BinaryBuilder/Source/Main.cpp -o CMakeFiles/BinaryBuilder.dir/Source/Main.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/extras/BinaryBuilder && /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/dessy/JUCE/extras/BinaryBuilder/Source/Main.cpp -o CMakeFiles/BinaryBuilder.dir/Source/Main.cpp.s
 
 extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core_CompilationTime.cpp.o: extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/flags.make
 extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core_CompilationTime.cpp.o: /Users/dessy/JUCE/modules/juce_core/juce_core_CompilationTime.cpp
 extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core_CompilationTime.cpp.o: extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core_CompilationTime.cpp.o"
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/extras/BinaryBuilder && /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core_CompilationTime.cpp.o -MF CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core_CompilationTime.cpp.o.d -o CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core_CompilationTime.cpp.o -c /Users/dessy/JUCE/modules/juce_core/juce_core_CompilationTime.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core_CompilationTime.cpp.o"
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/extras/BinaryBuilder && /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core_CompilationTime.cpp.o -MF CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core_CompilationTime.cpp.o.d -o CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core_CompilationTime.cpp.o -c /Users/dessy/JUCE/modules/juce_core/juce_core_CompilationTime.cpp
 
 extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core_CompilationTime.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core_CompilationTime.cpp.i"
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/extras/BinaryBuilder && /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/dessy/JUCE/modules/juce_core/juce_core_CompilationTime.cpp > CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core_CompilationTime.cpp.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/extras/BinaryBuilder && /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/dessy/JUCE/modules/juce_core/juce_core_CompilationTime.cpp > CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core_CompilationTime.cpp.i
 
 extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core_CompilationTime.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core_CompilationTime.cpp.s"
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/extras/BinaryBuilder && /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/dessy/JUCE/modules/juce_core/juce_core_CompilationTime.cpp -o CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core_CompilationTime.cpp.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/extras/BinaryBuilder && /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/dessy/JUCE/modules/juce_core/juce_core_CompilationTime.cpp -o CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core_CompilationTime.cpp.s
 
 extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core.mm.o: extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/flags.make
 extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core.mm.o: /Users/dessy/JUCE/modules/juce_core/juce_core.mm
 extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core.mm.o: extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core.mm.o"
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/extras/BinaryBuilder && /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core.mm.o -MF CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core.mm.o.d -o CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core.mm.o -c /Users/dessy/JUCE/modules/juce_core/juce_core.mm
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core.mm.o"
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/extras/BinaryBuilder && /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core.mm.o -MF CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core.mm.o.d -o CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core.mm.o -c /Users/dessy/JUCE/modules/juce_core/juce_core.mm
 
 extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core.mm.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core.mm.i"
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/extras/BinaryBuilder && /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/dessy/JUCE/modules/juce_core/juce_core.mm > CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core.mm.i
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/extras/BinaryBuilder && /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/dessy/JUCE/modules/juce_core/juce_core.mm > CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core.mm.i
 
 extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core.mm.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core.mm.s"
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/extras/BinaryBuilder && /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/dessy/JUCE/modules/juce_core/juce_core.mm -o CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core.mm.s
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/extras/BinaryBuilder && /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/dessy/JUCE/modules/juce_core/juce_core.mm -o CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core.mm.s
 
 # Object files for target BinaryBuilder
 BinaryBuilder_OBJECTS = \
@@ -132,18 +132,18 @@ extras/BinaryBuilder/BinaryBuilder_artefacts/BinaryBuilder: extras/BinaryBuilder
 extras/BinaryBuilder/BinaryBuilder_artefacts/BinaryBuilder: extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/__/__/modules/juce_core/juce_core.mm.o
 extras/BinaryBuilder/BinaryBuilder_artefacts/BinaryBuilder: extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/build.make
 extras/BinaryBuilder/BinaryBuilder_artefacts/BinaryBuilder: extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Linking CXX executable BinaryBuilder_artefacts/BinaryBuilder"
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/extras/BinaryBuilder && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/BinaryBuilder.dir/link.txt --verbose=$(VERBOSE)
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Linking CXX executable BinaryBuilder_artefacts/BinaryBuilder"
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/extras/BinaryBuilder && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/BinaryBuilder.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
 extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/build: extras/BinaryBuilder/BinaryBuilder_artefacts/BinaryBuilder
 .PHONY : extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/build
 
 extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/clean:
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/extras/BinaryBuilder && $(CMAKE_COMMAND) -P CMakeFiles/BinaryBuilder.dir/cmake_clean.cmake
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/extras/BinaryBuilder && $(CMAKE_COMMAND) -P CMakeFiles/BinaryBuilder.dir/cmake_clean.cmake
 .PHONY : extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/clean
 
 extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/depend: extras/BinaryBuilder/BinaryBuilder_artefacts/JuceLibraryCode/JuceHeader.h
-	cd /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /Users/dessy/JUCE /Users/dessy/JUCE/extras/BinaryBuilder /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/extras/BinaryBuilder /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /Users/dessy/JUCE /Users/dessy/JUCE/extras/BinaryBuilder /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/extras/BinaryBuilder /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : extras/BinaryBuilder/CMakeFiles/BinaryBuilder.dir/depend
 

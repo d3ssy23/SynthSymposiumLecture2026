@@ -1,5 +1,5 @@
 extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData1.cpp.o: \
-  /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/extras/AudioPluginHost/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData1.cpp \
+  /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/extras/AudioPluginHost/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData1.cpp \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/usr/include/c++/v1/cstring \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/usr/include/c++/v1/__config \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/usr/include/c++/v1/__config_site \
@@ -54,4 +54,4 @@ extras/AudioPluginHost/CMakeFiles/AudioPluginHostData.dir/juce_binarydata_AudioP
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/usr/include/sys/_types/_intptr_t.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/usr/include/sys/_types/_uintptr_t.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk/usr/include/_strings.h \
-  /Users/dessy/Devlopement/Juce-Developement/DSaturator/SimpleSaturator/build-audiopluginhost/extras/AudioPluginHost/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData.h
+  /Users/dessy/Devlopement/Juce-Developement/SymposiumLecture2026/SimpleSaturator/build-audiopluginhost/extras/AudioPluginHost/juce_binarydata_AudioPluginHostData/JuceLibraryCode/BinaryData.h
