@@ -5,9 +5,7 @@ project(SimpleSaturator VERSION 0.1.0)
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
-# Keep this minimal for live teaching.
-# Prefer using a JUCE source tree (passed as JUCE_SOURCE_DIR by build.sh),
-# and only fall back to find_package if JUCE_SOURCE_DIR is not provided.
+
 if (DEFINED JUCE_SOURCE_DIR AND EXISTS "${JUCE_SOURCE_DIR}/CMakeLists.txt")
     add_subdirectory("${JUCE_SOURCE_DIR}" JUCE)
 else()
